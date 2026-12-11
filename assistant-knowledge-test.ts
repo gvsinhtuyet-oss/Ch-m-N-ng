@@ -4,6 +4,7 @@ import knowledge from './src/data/assistantKnowledge.json';
 import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from "./src/data/grade1Assistant";
 import type { ExplorationHotspot, Station } from "./src/types";
 import { GRADE_ONE_EXTENSION, getGradeOneExtension } from "./src/data/grade1AssistantExtension";
+import { coachGradeOneWriting, startGradeOneWriting } from "./src/services/GradeOneWritingCoach";
 import guides from './src/data/assistantStationGuides.json';
 import {ALL_25_STATIONS} from './src/data/allStations';
 import {DANANG_ASSISTANT_LEXICON} from './src/data/danangAssistantLexicon';
@@ -418,4 +419,27 @@ test('grade 1 extension answers its 50 cards and aliases, while protecting the c
   const schedule = ask('Cầu Sông Hàn quay lúc mấy giờ?', { grade: 1 });
   assert.equal(schedule.found, false);
   assert.match(schedule.answer, /chưa có lịch quay mới nhất/);
+});
+
+test('grade 1 writing coach guides the child one step at a time and notices a concrete revision', () => {
+  for (const card of GRADE_ONE_ASSISTANT) {
+    assert.match(startGradeOneWriting(card.stationId) ?? '', /1–2 câu/);
+  }
+  const station = 'g1-station-4';
+  const retry = coachGradeOneWriting(station, 'choose', 'Em không biết.');
+  assert.equal(retry.step, 'choose');
+  const detail = coachGradeOneWriting(station, 'choose', 'Cái hào.');
+  assert.equal(detail.step, 'detail');
+  assert.match(detail.reply, /“hào”/);
+  const prompt = coachGradeOneWriting(station, detail.step, 'Nằm quanh thành.');
+  assert.equal(prompt.step, 'draft');
+  const draft = 'em nhớ cái hào nằm quanh thành';
+  const review = coachGradeOneWriting(station, prompt.step, draft);
+  assert.equal(review.step, 'review');
+  assert.match(review.reply, /chi tiết “hào”/);
+  assert.match(review.reply, /thành “E”/);
+  const revision = coachGradeOneWriting(station, review.step, 'Em nhớ cái hào nằm quanh thành.', draft);
+  assert.match(revision.reply, /đã sửa được chữ hoa/);
+  assert.match(coachGradeOneWriting(station, 'draft', 'Em thấy cái hào').reply, /dấu chấm sau “hào”/);
+  assert.match(coachGradeOneWriting(station, 'draft', 'Em nhớ cái hào. hào nằm quanh thành.').reply, /thành “H”/);
 });

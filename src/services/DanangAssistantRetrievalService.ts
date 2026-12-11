@@ -480,7 +480,7 @@ const MUSEUM_FEE_SOURCE = {
  url:'https://cttdt.danangportal.gov.vn/vi/web/dng/w/muc-thu-phi-tham-quan-cac-cong-trinh-van-hoa-thuoc-bao-tang-da-nang-va-bao-tang-dieu-khac-cham-da-nang',
 };
 
-function childSafetyResponse(rawQuery:string):AssistantRetrievalResult|null {
+export function childSafetyResponse(rawQuery:string):AssistantRetrievalResult|null {
  const q=normalizeForSearch(rawQuery);
  const respond=(answer:string)=>makeResult('help',normalizeDanangDialect(rawQuery),answer,'high');
  // Safety takes precedence over challenge mode. Never ask for identifying data.

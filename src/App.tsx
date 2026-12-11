@@ -7,7 +7,7 @@ import { backgroundMusic } from './services/BackgroundMusic';
 import { audioService } from './services/AudioService';
 import { AppBackground } from './components/common/AppBackground';
 import React, { useState, useEffect, lazy, Suspense } from 'react';
-import { AppProvider, useApp } from './contexts/AppContext';
+import { AppProvider, useApp, type AppView } from './contexts/AppContext';
 import { Header } from './components/common/Header';
 import { Footer } from './components/common/Footer';
 import { LandingView } from './features/landing/LandingView';
@@ -40,7 +40,7 @@ function LandingWithAssistant({ unavailable }: { unavailable: React.ReactNode })
 }
 
 const AppContent: React.FC = () => {
-  const { currentUser, role, currentView, currentStation, currentAssistantHotspot, currentStage, currentGrade, setCurrentGrade, openStation, isOnline, closeStation, exitPresentationMode } = useApp();
+  const { currentUser, role, currentView, currentStation, currentAssistantHotspot, currentStage, currentGrade, setCurrentGrade, setCurrentStage, setCurrentView, openStation, isOnline, closeStation, exitPresentationMode } = useApp();
   const [assistantOpenRequest, setAssistantOpenRequest] = useState(0);
   const [experienceAssistantRole,setExperienceAssistantRole]=useState<'teacher'|'admin'>('teacher');
   useEffect(()=>{
@@ -129,6 +129,17 @@ const AppContent: React.FC = () => {
       </div>;
 
   if (!currentUser || currentView === 'landing') return <LandingWithAssistant unavailable={assistantUnavailable} />;
+  const studentAssistantProps = role === 'student' ? {
+    studentId: currentUser.id,
+    studentPage: currentView.startsWith('student-') ? currentView as Extract<AppView, `student-${string}`> : undefined,
+    onOpenStudentStation: openStation,
+    onStudentNavigate: (page: Extract<AppView, `student-${string}`>) => {
+      if (page === 'student-journey' && currentView === 'station-view') closeStation();
+      else setCurrentView(page);
+    },
+    onStudentReviewStation: currentView === 'station-view' ? () => setCurrentStage(1) : undefined,
+  } : {};
+
 
   // If in Presentation Mode, render full-screen projection without header/footer
   if (currentView === 'presentation-view' && currentStation && (role === 'teacher' || role === 'admin')) {
@@ -155,7 +166,7 @@ const AppContent: React.FC = () => {
       {currentView !== 'student-journey' && currentView !== 'station-view' && <Footer />}
 
       {(role === 'student' || role === 'teacher' || role === 'admin') && currentUser && currentView !== 'presentation-view' && (
-        <FeatureLoadBoundary fallback={assistantUnavailable}><Suspense fallback={assistantLoading}><DanangAssistantChat openRequestId={assistantOpenRequest} storageScope={currentUser?role+':'+currentUser.id:''} currentGrade={currentGrade} onOpenStudentStation={role === 'student' ? openStation : undefined} onOpenTeacherStation={role === 'student' ? undefined : station=>{setCurrentGrade(station.grade);openStation(station,1);}} docked={currentView === 'student-journey'} audience={assistantAudience} stage={currentView === 'station-view' ? currentStage : undefined} compactGame={currentView === 'station-view' && (currentStage === 1 || currentStage === 2)} station={currentView === 'station-view' ? currentStation : null} hotspot={currentView === 'station-view' ? currentAssistantHotspot : null} /></Suspense></FeatureLoadBoundary>
+        <FeatureLoadBoundary fallback={assistantUnavailable}><Suspense fallback={assistantLoading}><DanangAssistantChat openRequestId={assistantOpenRequest} storageScope={currentUser?role+':'+currentUser.id:''} currentGrade={currentGrade} {...studentAssistantProps} onOpenTeacherStation={role === 'student' ? undefined : station=>{setCurrentGrade(station.grade);openStation(station,1);}} docked={currentView === 'student-journey'} audience={assistantAudience} stage={currentView === 'station-view' ? currentStage : undefined} compactGame={currentView === 'station-view' && (currentStage === 1 || currentStage === 2)} station={currentView === 'station-view' ? currentStation : null} hotspot={currentView === 'station-view' ? currentAssistantHotspot : null} /></Suspense></FeatureLoadBoundary>
       )}
 
       {storageWarning && (

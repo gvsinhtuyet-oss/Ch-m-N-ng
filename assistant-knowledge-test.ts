@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import knowledge from './src/data/assistantKnowledge.json';
 import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from "./src/data/grade1Assistant";
+import type { ExplorationHotspot, Station } from "./src/types";
 import guides from './src/data/assistantStationGuides.json';
 import {ALL_25_STATIONS} from './src/data/allStations';
 import {DANANG_ASSISTANT_LEXICON} from './src/data/danangAssistantLexicon';
@@ -372,11 +373,11 @@ test('reviewed topics support grade 2 teacher activities and preserve assessment
 test('grade 1 suggestions answer all 25 lesson questions and protect the challenge', () => {
   assert.equal(GRADE_ONE_ASSISTANT.length, 5);
   for (const card of GRADE_ONE_ASSISTANT) {
-    const station = ALL_25_STATIONS.find(item => item.id === card.stationId);
+    const station: Station | undefined = ALL_25_STATIONS.find(item => item.id === card.stationId);
     assert.ok(station);
     assert.equal(card.questions.length, 5);
     for (const item of card.questions) {
-      const hotspot = station.hotspots.find(point => point.id === item.pointId);
+      const hotspot: ExplorationHotspot | undefined = station.hotspots.find(point => point.id === item.pointId);
       assert.ok(hotspot, item.pointId);
       assert.equal(ask(item.query, { station, hotspot, stage: 1 }).answer, item.answer);
       assert.equal(ask(item.query, { grade: 1 }).answer, item.answer);

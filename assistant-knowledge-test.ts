@@ -462,3 +462,57 @@ test('grade 1 writing coach guides short and unaccented replies, helps when stuc
   assert.deepEqual(ambiguity.state.choices, ['bánh tráng', 'bánh đập']);
   assert.match(coachGradeOneWriting('g1-station-5', { step: 'draft' }, 'Em nho banh trang an cung mi Quang.').reply, /điều mình muốn kể|chi tiết/);
 });
+
+
+test('grade 1 accepts typed paraphrases across all five stations and offers useful clarification', () => {
+  const cases: Array<[number, string, RegExp]> = [
+    [3, 'Đà nẵng có nhiều suối ko', /Có nhé.*Suối Tiên.*Suối Lương.*Suối Mơ/],
+    [3, 'da nang co suoi nao dep k', /Suối Tiên.*Suối Lương/],
+    [3, 'ke ten vai con suoi voi', /Suối Lương/],
+    [3, 'co may con suoi o da nang', /chưa có số lượng chính xác/],
+    [3, 'suoi tien o cho nao', /Quế Sơn Trung/],
+    [3, 'o dau co suoi luong', /Hải Vân/],
+    [3, 'suoi mo nam o xa nao', /Hà Nha.*Bà Nà/],
+    [3, 'thac hoa phu thanh o cho nao', /Hòa Vang/],
+    [3, 'suoi tien co gi dep', /rừng cây xanh/],
+    [3, 'nuoc suoi o dau ra', /nước mưa/],
+    [5, 'bánh tráng ăn với mì quảng hả', /có thể ăn kèm mì Quảng/],
+    [5, 'trong to mi quang co nhung thu gi', /sợi mì, tôm, thịt, trứng/],
+    [5, 'mi quang lam bang bot gi', /bột gạo/],
+    [5, 'cao lau mon cua dau', /Hội An/],
+    [2, 'choi bit mat bat de lam sao', /di chuyển trong khu vực chơi/],
+    [2, 'tai sao choi bit mat bat de phai nghe', /không nhìn thấy/],
+    [2, 'em muon biet luat choi keo co', /hai đầu dây/],
+    [2, 'sao phai doi luot', /thay phiên nhau/],
+    [4, 'hao dung lam gi', /khó tiến đến sát tường/],
+    [4, 'hao o cho nao', /bên ngoài tường/],
+    [4, 'thanh dien hai nam dau', /Hải Châu/],
+    [4, 'nguyen tri phuong co cong gi', /chỉ huy/],
+    [1, 'duong di hoc co nhung gi', /hàng cây.*cây cầu/],
+    [1, 'em gioi thieu ngoi truong the nao', /tên trường/],
+    [1, 'lam sao de san truong sach', /thùng rác/],
+    [1, 'que huong nghia la gi', /nơi em sống/],
+  ];
+  const getStation = (index: number): Station | undefined => ALL_25_STATIONS.find(item => item.id === 'g1-station-' + index);
+  for (const [index, query, expected] of cases) {
+    const station = getStation(index);
+    const result = ask(query, { station, hotspot: station?.hotspots[0], stage: 1 });
+    assert.equal(result.found, true, query);
+    assert.match(result.answer, expected, query);
+  }
+  const station = getStation(3);
+  const broad = ask('Đà nẵng có nhiều suối ko', { station, stage: 1 });
+  assert.equal(broad.choices?.length, 2);
+  for (const option of broad.choices ?? []) assert.equal(ask(option.query, { station, stage: 1 }).found, true);
+  assert.equal(ask('Đà nẵng có nhiều suối ko', { station, stage: 2 }).layer, 'help');
+  assert.equal(ask('Đà nẵng có nhiều suối ko', { grade: 1 }).found, true);
+  assert.equal(ask('mấy giờ mở cửa Suối Tiên', { station }).found, false);
+  assert.equal(ask('suoi', { station }).choices?.length, 2);
+  assert.match(ask('o dau vay', { station, previousQuery: 'Suối Lương có gì?' }).answer, /Hải Vân/);
+  const food = getStation(5);
+  const clarification = ask('banh', { station: food });
+  assert.match(clarification.answer, /bánh tráng hay bánh đập/);
+  assert.equal(clarification.choices?.length, 2);
+  for (const option of clarification.choices ?? []) assert.equal(ask(option.query, { station: food }).found, true);
+  assert.match(ask('lambda kỳ diệu là gì', { station }).answer, /chưa có câu trả lời chắc/);
+});

@@ -35,7 +35,7 @@ test('recovery snapshot contains the current assistant module contract and isola
    'src/features/teacher/TeacherAssistantLessonPanel.tsx': '1dcc9624dcff8ecd5496531ae90007e689bacfb2bf999a1d51352b4cc3b54df3',
    'src/services/AssistantLearningEngine.ts': 'c8843af022cf28c65f5c2de0e7f8338f45e7207c157b14a9fbb3b92645373636',
    'src/App.tsx': '46adbf68cdf94a96c8efb4f14c634461c2bcec89872556650cc8864829f2f1b8',
-   'src/components/common/DanangAssistantChat.tsx': '6911029887af9ee3128c58cca18eac0380decf7b8929112cbccbed3e546299d5',
+   'src/components/common/DanangAssistantChat.tsx': '29a1cb54c3648cf0094fc5ec5fa9f1a651ebcabecaab7801a4b1ad5975ec0285',
    'src/data/assistantLearningProfiles.json': 'cb1c9229ae2fb7eb1881d249dc10df203fabfe5ac6ab77fd22c81b646201f920',
    'src/utils/assistantPosition.ts': '3ca568981112ae255ae68e3303ee8f3b13cd07d1860a31a7579cae8c36e8e11b',
    'src/features/teacher/GddpTeacherLookup.tsx': '84a2d4f593ba981f3ce688dcb8d4d099399851b6ad958fa4403fe52f9a65bcbe',

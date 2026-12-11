@@ -1,3 +1,4 @@
+import type { GradeOneQuestionChoice } from '../../data/grade1AssistantQuestions';
 import { GRADE_ONE_PAGE_INTROS, getGradeOneReviewQuestion, getGradeOneStationGuide, gradeOneStationWelcome, type StudentAssistantPage } from '../../data/grade1AssistantNavigation';
 import { progressService } from '../../services/ProgressService';
 import { unlockedStage } from '../../features/stations/stageAccess';
@@ -54,6 +55,7 @@ interface ChatMessage {
   id: string;
   role: 'assistant' | 'student';
   text: string;
+  choices?: GradeOneQuestionChoice[];
   relatedStationTitle?: string;
   sources?: {label:string;url?:string}[];
   teachingExample?: string;
@@ -461,11 +463,17 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
         id: `a-${Date.now()}`,
         role: 'assistant',
         text: result.answer,
+        choices: result.choices,
         relatedStationTitle: result.relatedStationTitle,
         task:result.task,practice:result.practice,pendingTask:result.pendingTask,topic:result.topic, found:result.found, sources: result.sources, teachingExample: result.teachingExample, followUp: result.followUp,
       });
     } catch {
-      append({ id: `error-${Date.now()}`, role: 'assistant', text: 'Mình chưa đọc được nội dung này. Bạn thử hỏi lại hoặc chọn một câu hỏi gợi ý nhé!' });
+      append({
+        id: `error-${Date.now()}`, role: 'assistant',
+        text: gradeOne ? 'Mình chưa mở được câu trả lời. Em bấm Thử lại nhé.' : 'Mình chưa đọc được nội dung này. Bạn thử hỏi lại hoặc chọn một câu hỏi gợi ý nhé!',
+        choices: gradeOne && !gradeOneChallenge && maskStudentPrivateQuestion(question) === question
+          ? [{ label: 'Thử lại', query: question }] : undefined,
+      });
     } finally {
       if(epoch===chatEpoch.current){lookupLock.current = false;setLookupBusy(false);}
     }
@@ -641,6 +649,15 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
 
                     {isAdmin&&message.adminPage&&<button type="button" onClick={()=>{window.dispatchEvent(new CustomEvent('cham-admin-open-page',{detail:{page:message.adminPage}}));setOpen(false);}} className="mt-2 min-h-11 rounded-xl bg-indigo-700 px-3 py-2 text-sm font-bold text-white">Mở trang liên quan</button>}
                     {isTeacher&&message.role==='assistant'&&message.id!=='welcome'&&!message.lessons&&<button type="button" aria-label="Sao chép kèm nguồn" onClick={()=>void copyAnswer(message)} className="mt-2 min-h-11 rounded-lg border border-sky-200 px-3 py-2 text-xs font-bold text-sky-800">{copiedMessage===message.id?'Đã sao chép':'Sao chép'}</button>}
+                    {!gradeOneChallenge && !writingActive && message.id === latestAnswer?.id && message.choices?.length ? (
+                      <div className="mt-2 flex flex-wrap gap-1.5" aria-label="Chọn câu hỏi tiếp">
+                        {message.choices.map(option => <button key={option.query} type="button"
+                          onClick={() => void ask(option.query)} disabled={lookupBusy}
+                          className="min-h-11 rounded-xl border border-sky-200 bg-sky-50 px-2.5 text-xs font-bold text-sky-900">
+                          {option.label}
+                        </button>)}
+                      </div>
+                    ) : null}
                     {message.ai && <p className="mt-2 text-[11px] text-amber-800">AI tham khảo</p>}
                     {isTeacher&&(message.teachingExample||message.followUp)&&<details className="mt-2 border-t border-slate-100 pt-2 text-sm"><summary className="cursor-pointer py-1 text-xs font-semibold text-sky-800">Gợi ý dạy học</summary>{message.teachingExample&&<p className="mt-2">{message.teachingExample}</p>}{message.followUp&&<p className="mt-2">Hỏi thêm: {message.followUp}</p>}</details>}
                     {!isTeacher&&message.followUp && <p className="mt-2"><strong>{isTeacher?'Hỏi thêm học sinh: ':'Em thử nghĩ thêm: '}</strong>{message.followUp}</p>}

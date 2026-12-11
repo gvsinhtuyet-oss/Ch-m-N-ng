@@ -1,3 +1,4 @@
+import { getGradeOneExtension } from '../../data/grade1AssistantExtension';
 import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from '../../data/grade1Assistant';
 import {staffAssistantAnswer,type StaffAssistantPage} from '../../services/StaffAssistantAnswers';
 import {isExperienceMode} from '../../services/ExperienceMode';
@@ -161,6 +162,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   // The parent keeps the request ID, so the first tap is not lost on slow networks.
   useEffect(() => { if (openRequestId > 0) setOpen(true); }, [openRequestId]);
   const [showSuggestions,setShowSuggestions]=useState(true);
+  const [showGradeOneExtension, setShowGradeOneExtension] = useState(false);
   const panelRef=useRef<HTMLElement|null>(null);
   const launcherRef=useRef<HTMLDivElement|null>(null);
   const inputRef=useRef<HTMLTextAreaElement|null>(null);
@@ -291,7 +293,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
     lookupLock.current=false;
     setLookupBusy(false);
     setLessonPanel(null);
-    practiceCounts.current={};setShowSuggestions(true);
+    practiceCounts.current={};setShowSuggestions(true);setShowGradeOneExtension(false);
     setMessages([{ id: 'welcome', role: 'assistant', text: welcome }]);
     setInput('');
     return()=>{chatEpoch.current++;};
@@ -304,9 +306,13 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   const context = useMemo(() => ({ station, hotspot, stations: ALL_25_STATIONS, audience:audience==='admin'?'teacher' as const:audience, stage, grade:currentGrade || station?.grade }), [station, hotspot, audience, stage, currentGrade]);
   const latestAnswer=messages.filter(m=>m.role==='assistant'&&m.id!=='welcome').slice(-1)[0];
   const gradeOne = audience === 'student' && (station?.grade ?? currentGrade) === 1;
+  const canShowExtension = gradeOne && Boolean(station) && stage !== 2;
+  const extensionVisible = canShowExtension && showGradeOneExtension;
   const suggestedPrompts: AssistantSuggestion[] = gradeOne && stage !== 2
     ? station
-      ? getGradeOneQuestions(station.id, hotspot?.id)
+      ? extensionVisible
+        ? getGradeOneExtension(station.id, hotspot?.id)
+        : getGradeOneQuestions(station.id, hotspot?.id)
       : GRADE_ONE_ASSISTANT.map(card => ({
           label: card.label, query: card.invitation, invitationStationId: card.stationId,
         }))
@@ -362,7 +368,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
     if(ownSpeechActive.current){ownSpeechActive.current=false;audioService.stopNarration();setSpokenMessageId(null);}
     setSpeechError('');
     if(aiLock.current||lookupLock.current)return;
-    practiceCounts.current={};setShowSuggestions(true);if(menuRef.current)menuRef.current.open=false;setCopiedMessage('');setCopyError('');setInput('');
+    practiceCounts.current={};setShowSuggestions(true);setShowGradeOneExtension(false);if(menuRef.current)menuRef.current.open=false;setCopiedMessage('');setCopyError('');setInput('');
     setMessages([{id:'welcome',role:'assistant',text:welcome}]);
   };
 
@@ -601,15 +607,22 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
             <div ref={endRef} />
           </div>
 
-          {showSuggestions && gradeOne && <div key={hotspot?.id ?? station?.id ?? 'grade-one-home'}
-            role="group" aria-label={station ? 'Câu hỏi gợi ý lớp 1' : 'Khám phá 5 trạm lớp 1'}
-            className="flex min-w-0 shrink-0 gap-1.5 overflow-x-auto overscroll-x-contain border-t border-sky-100 bg-white px-3 py-1">
-            {suggestedPrompts.map(item => <button key={item.label} type="button"
-              aria-label={item.query} title={item.query} disabled={lookupBusy}
-              onClick={() => selectSuggestion(item)}
-              className="min-h-11 shrink-0 whitespace-nowrap rounded-xl px-2 text-xs font-semibold text-sky-900 hover:bg-sky-100 focus-visible:bg-sky-100">
-              <span className="rounded-xl bg-sky-50 px-2 py-1.5">{item.invitationStationId ? item.query : item.label}</span>
-            </button>)}
+          {showSuggestions && gradeOne && <div className="flex min-w-0 shrink-0 border-t border-sky-100 bg-white">
+            <div key={`${hotspot?.id ?? station?.id ?? 'grade-one-home'}:${extensionVisible}`}
+              role="group" aria-label={extensionVisible ? 'Câu hỏi mở rộng lớp 1' : station ? 'Câu hỏi gợi ý lớp 1' : 'Khám phá 5 trạm lớp 1'}
+              className="flex min-w-0 flex-1 gap-1.5 overflow-x-auto overscroll-x-contain px-3 py-1">
+              {suggestedPrompts.map(item => <button key={item.label} type="button"
+                aria-label={item.query} title={item.query} disabled={lookupBusy}
+                onClick={() => selectSuggestion(item)}
+                className="min-h-11 shrink-0 whitespace-nowrap rounded-xl px-2 text-xs font-semibold text-sky-900 hover:bg-sky-100 focus-visible:bg-sky-100">
+                <span className="rounded-xl bg-sky-50 px-2 py-1.5">{item.invitationStationId ? item.query : item.label}</span>
+              </button>)}
+            </div>
+            {canShowExtension && <button type="button" aria-pressed={extensionVisible}
+              onClick={() => setShowGradeOneExtension(value => !value)}
+              className="min-h-11 shrink-0 whitespace-nowrap border-l border-sky-100 bg-sky-50 px-2.5 text-xs font-bold text-sky-900 hover:bg-sky-100">
+              {extensionVisible ? 'Câu trong bài' : 'Hỏi thêm'}
+            </button>}
           </div>}
 
           <form

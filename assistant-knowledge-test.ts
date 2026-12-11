@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import knowledge from './src/data/assistantKnowledge.json';
 import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from "./src/data/grade1Assistant";
 import type { ExplorationHotspot, Station } from "./src/types";
+import { GRADE_ONE_EXTENSION, getGradeOneExtension } from "./src/data/grade1AssistantExtension";
 import guides from './src/data/assistantStationGuides.json';
 import {ALL_25_STATIONS} from './src/data/allStations';
 import {DANANG_ASSISTANT_LEXICON} from './src/data/danangAssistantLexicon';
@@ -387,4 +388,34 @@ test('grade 1 suggestions answer all 25 lesson questions and protect the challen
       assert.equal(getGradeOneQuestions(station.id, item.pointId)[0].pointId, item.pointId);
     }
   }
+});
+
+test('grade 1 extension answers its 50 cards and aliases, while protecting the challenge and current lesson', () => {
+  assert.equal(Object.keys(GRADE_ONE_EXTENSION).length, 5);
+  for (const [stationId, cards] of Object.entries(GRADE_ONE_EXTENSION)) {
+    const station: Station | undefined = ALL_25_STATIONS.find(value => value.id === stationId);
+    assert.ok(station);
+    assert.equal(cards.length, 10);
+    assert.deepEqual(new Set(cards.map(card => card.pointId)), new Set(station.hotspots.map(point => point.id)));
+    for (const card of cards) {
+      assert.equal(getGradeOneExtension(stationId, card.pointId)[0].pointId, card.pointId);
+      for (const phrase of [card.query, ...card.aliases]) {
+        const answer = ask(phrase, { station, stage: 1, audience: 'student' });
+        assert.equal(answer.answer, card.answer, phrase);
+        assert.equal(answer.relatedStationId, stationId);
+        assert.ok(answer.sources?.length);
+      }
+      const challenge = ask(card.query, { station, stage: 2, audience: 'student' });
+      assert.equal(challenge.layer, 'help');
+      assert.notEqual(challenge.answer, card.answer);
+    }
+  }
+
+  const food = GRADE_ONE_EXTENSION['g1-station-5'][3];
+  assert.equal(ask('Cho em hỏi soi mi quang lam bang chi?', { grade: 1 }).answer, food.answer);
+  assert.notEqual(ask(food.query, { grade: 2 }).answer, food.answer);
+  assert.notEqual(ask(food.query, { station: ALL_25_STATIONS.find(value => value.id === 'g1-station-3') }).answer, food.answer);
+  const schedule = ask('Cầu Sông Hàn quay lúc mấy giờ?', { grade: 1 });
+  assert.equal(schedule.found, false);
+  assert.match(schedule.answer, /chưa có lịch quay mới nhất/);
 });

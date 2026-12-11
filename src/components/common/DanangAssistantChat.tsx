@@ -1,3 +1,4 @@
+import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from '../../data/grade1Assistant';
 import {staffAssistantAnswer,type StaffAssistantPage} from '../../services/StaffAssistantAnswers';
 import {isExperienceMode} from '../../services/ExperienceMode';
 import {audioService} from '../../services/AudioService';
@@ -37,6 +38,7 @@ interface Props {
   storageScope?: string;
   currentGrade?: number;
   onOpenTeacherStation?: (station: Station) => void;
+  onOpenStudentStation?: (station: Station) => void;
 }
 
 interface ChatMessage {
@@ -44,6 +46,7 @@ interface ChatMessage {
   role: 'assistant' | 'student';
   text: string;
   relatedStationTitle?: string;
+  openStationId?: string;
   sources?: {label:string;url?:string}[];
   teachingExample?: string;
   followUp?: string;
@@ -78,6 +81,7 @@ export function maskStudentPrivateQuestion(question:string):string {
 export interface AssistantSuggestion {
   label:string;
   query:string;
+  invitationStationId?: string;
   draft?:boolean;
   adminPage?:'assistant-qa'|'effectiveness'|'reports'|'content'|'theme';
 }
@@ -148,7 +152,7 @@ const AssistantEmblem=({className}:{className?:string})=>(
   </svg>
 );
 
-export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot = null, compactGame = false, docked = false, hideLauncher = false, audience = 'student', stage, currentGrade, onOpenTeacherStation, storageScope = '', openRequestId = 0 }) => {
+export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot = null, compactGame = false, docked = false, hideLauncher = false, audience = 'student', stage, currentGrade, onOpenTeacherStation, onOpenStudentStation, storageScope = '', openRequestId = 0 }) => {
   const isTeacher = audience !== 'student';
   const isAdmin = audience === 'admin';
   const welcome = isAdmin ? isExperienceMode()?'Chào anh/chị! Mình hỗ trợ báo cáo số liệu giả định, xem kết quả lớp và kiểm định chatbot trong không gian trải nghiệm.':'Chào anh/chị! Mình có thể giúp tìm các mục quản trị, kiểm định trợ lý và xem báo cáo đã xác thực.' : isTeacher ? 'Chào thầy/cô! Em hỗ trợ tìm học liệu và gợi ý hoạt động dạy học.' : WELCOME;
@@ -299,7 +303,14 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
 
   const context = useMemo(() => ({ station, hotspot, stations: ALL_25_STATIONS, audience:audience==='admin'?'teacher' as const:audience, stage, grade:currentGrade || station?.grade }), [station, hotspot, audience, stage, currentGrade]);
   const latestAnswer=messages.filter(m=>m.role==='assistant'&&m.id!=='welcome').slice(-1)[0];
-  const suggestedPrompts=buildAssistantFollowUps({
+  const gradeOne = audience === 'student' && (station?.grade ?? currentGrade) === 1;
+  const suggestedPrompts: AssistantSuggestion[] = gradeOne && stage !== 2
+    ? station
+      ? getGradeOneQuestions(station.id, hotspot?.id)
+      : GRADE_ONE_ASSISTANT.map(card => ({
+          label: card.label, query: card.invitation, invitationStationId: card.stationId,
+        }))
+    : buildAssistantFollowUps({
     audience,stage,topic:latestAnswer?.topic,stationTitle:station?.titleVi,hotspotTitle:hotspot?.titleVi,
     unknown:latestAnswer?.found===false,
   });
@@ -393,6 +404,23 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
     }
     setInput('');
   };
+  const selectSuggestion = (item: AssistantSuggestion) => {
+    if (item.invitationStationId) {
+      const card = GRADE_ONE_ASSISTANT.find(entry => entry.stationId === item.invitationStationId);
+      if (!card) return;
+      append({ id: `q-${Date.now()}`, role: 'student', text: item.query });
+      append({ id: `a-${Date.now()}`, role: 'assistant', text: card.introduction, openStationId: card.stationId });
+    } else if (item.adminPage) {
+      window.dispatchEvent(new CustomEvent('cham-admin-open-page', { detail: { page: item.adminPage } }));
+      setOpen(false);
+    } else if (item.draft) {
+      setInput(item.query);
+      inputRef.current?.focus();
+    } else {
+      void ask(item.query);
+    }
+  };
+
   const requestAi=async(question:string,fallback?:string)=>{
     if(aiLock.current||!aiAvailable||!isTeacher)return;
     aiLock.current=true;
@@ -541,6 +569,14 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
 
                     {isAdmin&&message.adminPage&&<button type="button" onClick={()=>{window.dispatchEvent(new CustomEvent('cham-admin-open-page',{detail:{page:message.adminPage}}));setOpen(false);}} className="mt-2 min-h-11 rounded-xl bg-indigo-700 px-3 py-2 text-sm font-bold text-white">Mở trang liên quan</button>}
                     {isTeacher&&message.role==='assistant'&&message.id!=='welcome'&&!message.lessons&&<button type="button" aria-label="Sao chép kèm nguồn" onClick={()=>void copyAnswer(message)} className="mt-2 min-h-11 rounded-lg border border-sky-200 px-3 py-2 text-xs font-bold text-sky-800">{copiedMessage===message.id?'Đã sao chép':'Sao chép'}</button>}
+                    {message.openStationId && onOpenStudentStation && <button type="button"
+                      onClick={() => {
+                        const target = ALL_25_STATIONS.find(item => item.id === message.openStationId);
+                        if (target) { setOpen(false); onOpenStudentStation(target); }
+                      }}
+                      className="mt-2 min-h-11 rounded-xl bg-sky-800 px-3 py-2 text-xs font-bold text-white">
+                      Vào khám phá
+                    </button>}
                     {message.ai && <p className="mt-2 text-[11px] text-amber-800">AI tham khảo</p>}
                     {isTeacher&&(message.teachingExample||message.followUp)&&<details className="mt-2 border-t border-slate-100 pt-2 text-sm"><summary className="cursor-pointer py-1 text-xs font-semibold text-sky-800">Gợi ý dạy học</summary>{message.teachingExample&&<p className="mt-2">{message.teachingExample}</p>}{message.followUp&&<p className="mt-2">Hỏi thêm: {message.followUp}</p>}</details>}
                     {!isTeacher&&message.followUp && <p className="mt-2"><strong>{isTeacher?'Hỏi thêm học sinh: ':'Em thử nghĩ thêm: '}</strong>{message.followUp}</p>}
@@ -557,11 +593,24 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
               <div role="status" aria-live="polite">{speechError&&<p className="text-sm text-amber-800">{speechError}</p>}{copyError&&<p className="text-sm text-amber-800">{copyError}</p>}{(aiBusy || lookupBusy) && <p className="text-sm text-sky-800">Đang trả lời…</p>}</div>
             </div>
 
-             {showSuggestions&&<div className="mt-4 flex flex-wrap gap-2" aria-label="Gợi ý hỏi tiếp theo">
-               {suggestedPrompts.slice(0,3).map(item=><button key={item.label} type="button" disabled={aiBusy||lookupBusy} onClick={()=>{if(item.adminPage){window.dispatchEvent(new CustomEvent('cham-admin-open-page',{detail:{page:item.adminPage}}));setOpen(false);}else if(item.draft){setInput(item.query);inputRef.current?.focus();}else void ask(item.query);}} className="min-h-11 rounded-2xl border border-sky-100 bg-white px-3 py-2 text-xs font-semibold text-sky-800 transition hover:border-sky-200 hover:bg-sky-50 disabled:opacity-40">{item.label}</button>)}
+             {showSuggestions && !gradeOne && <div className="mt-4 flex flex-wrap gap-2" aria-label="Gợi ý hỏi tiếp theo">
+               {suggestedPrompts.slice(0,3).map(item => <button key={item.label} type="button" disabled={aiBusy || lookupBusy}
+                 onClick={() => selectSuggestion(item)}
+                 className="min-h-11 rounded-2xl border border-sky-100 bg-white px-3 py-2 text-xs font-semibold text-sky-800 transition hover:border-sky-200 hover:bg-sky-50 disabled:opacity-40">{item.label}</button>)}
              </div>}
             <div ref={endRef} />
           </div>
+
+          {showSuggestions && gradeOne && <div key={hotspot?.id ?? station?.id ?? 'grade-one-home'}
+            role="group" aria-label={station ? 'Câu hỏi gợi ý lớp 1' : 'Khám phá 5 trạm lớp 1'}
+            className="flex min-w-0 shrink-0 gap-1.5 overflow-x-auto overscroll-x-contain border-t border-sky-100 bg-white px-3 py-1">
+            {suggestedPrompts.map(item => <button key={item.label} type="button"
+              aria-label={item.query} title={item.query} disabled={lookupBusy}
+              onClick={() => selectSuggestion(item)}
+              className="min-h-11 shrink-0 whitespace-nowrap rounded-xl px-2 text-xs font-semibold text-sky-900 hover:bg-sky-100 focus-visible:bg-sky-100">
+              <span className="rounded-xl bg-sky-50 px-2 py-1.5">{item.invitationStationId ? item.query : item.label}</span>
+            </button>)}
+          </div>}
 
           <form
             onSubmit={event => {

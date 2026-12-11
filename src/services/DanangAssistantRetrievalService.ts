@@ -1,6 +1,7 @@
+import { GRADE_ONE_TYPED_ANSWERS, gradeOneClarification, type GradeOneQuestionChoice } from '../data/grade1AssistantQuestions';
 import { getGradeOneStationGuide } from '../data/grade1AssistantNavigation';
 import { GRADE_ONE_EXTENSION } from '../data/grade1AssistantExtension';
-import { GRADE_ONE_ASSISTANT } from '../data/grade1Assistant';
+import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from '../data/grade1Assistant';
 import {splitAssistantSentences} from './AssistantSentenceSplitter';
 import {handleLearningRequest,adaptLearningResult,detectLearningTask,type LearningTask,type PracticeQuestion} from './AssistantLearningEngine';
 import knowledge from '../data/assistantKnowledge.json';
@@ -38,6 +39,7 @@ export interface AssistantRetrievalContext {
 }
 
 export interface AssistantRetrievalResult {
+  choices?: GradeOneQuestionChoice[];
   task?: LearningTask;
   practice?: PracticeQuestion;
   pendingTask?: LearningTask;
@@ -550,6 +552,11 @@ function dienHaiHistoricalResponse(rawQuery:string,context:AssistantRetrievalCon
 
 export function retrieveDanangAssistantAnswer(rawQuery:string, context:AssistantRetrievalContext={}):AssistantRetrievalResult {
   const query=rawQuery.trim().slice(0,context.audience==='teacher'?600:220);
+  const gradeOne = context.audience !== 'teacher' && (context.station?.grade ?? context.grade) === 1;
+  const gradeOneKey = gradeOne ? normalizeForSearch(query)
+    .replace(/\b(?:ko|khongg|hok|hong|k|kh)\b/g, 'khong')
+    .replace(/^(?:cho em hoi|em muon biet|ban oi|tro ly oi) /, '')
+    .replace(/ (?:a|ha|nhe|nha|vay)$/, '') : '';
   // Child protection has precedence even when a challenge is on screen.
   if(context.audience!=='teacher'){
    const safety=childSafetyResponse(query);
@@ -565,11 +572,10 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
     }
     return retrieveSingleAnswer(query,context);
   }
-  if (context.audience !== 'teacher' && (context.station?.grade ?? context.grade) === 1) {
-    const key = normalizeForSearch(query);
+  if (gradeOne) {
     const cards = GRADE_ONE_ASSISTANT.filter(card => !context.station || card.stationId === context.station.id);
     for (const card of cards) {
-      const match = card.questions.find(item => normalizeForSearch(item.query) === key);
+      const match = card.questions.find(item => normalizeForSearch(item.query) === gradeOneKey);
       if (match) return makeResult('station', normalizeDanangDialect(query), match.answer, 'high', {
         sources: [{ label: 'Học liệu lớp 1 · ' + card.label }],
         relatedStationId: card.stationId,
@@ -600,19 +606,37 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
   // Time-sensitive visit facts must be handled before fuzzy station passages.
   const visitor=visitorInformationResponse(query,context);
   if(visitor)return visitor;
-  if (context.audience !== 'teacher' && (context.station?.grade ?? context.grade) === 1) {
-    const key = normalizeForSearch(query)
-      .replace(/^(?:cho em hoi|em muon biet|ban oi|tro ly oi) /, '')
-      .replace(/ (?:a|nhe|nha|vay)$/, '');
+  if (gradeOne) {
     const cards = context.station ? [[context.station.id, GRADE_ONE_EXTENSION[context.station.id] ?? []] as const] : Object.entries(GRADE_ONE_EXTENSION);
     for (const [stationId, questions] of cards) {
-      const match = questions.find(item => [item.query, ...item.aliases].some(phrase => normalizeForSearch(phrase) === key));
+      const match = questions.find(item => [item.query, ...item.aliases].some(phrase => normalizeForSearch(phrase) === gradeOneKey));
       if (!match) continue;
       const lesson = GRADE_ONE_ASSISTANT.find(card => card.stationId === stationId);
       return makeResult('station', normalizeDanangDialect(query), match.answer, 'high', {
         sources: match.sources.length ? match.sources : [{ label: 'Gợi ý mở rộng từ học liệu lớp 1 · ' + lesson?.label }],
         topic: match.label,
         relatedStationId: stationId,
+      });
+    }
+    const clarification = gradeOneClarification(context.station?.id, gradeOneKey);
+    if (clarification) return makeResult('unknown', normalizeDanangDialect(query), clarification.answer, 'low', { choices: clarification.choices });
+
+    const locationFollowUp = /^(?:(?:no|noi do|o do) )?(?:o dau|o cho nao|nam dau|o xa nao|o phuong nao)$/.test(gradeOneKey);
+    const previousPlaces = locationFollowUp
+      ? [...new Set(normalizeForSearch(context.previousQuery ?? '').match(/\b(?:suoi tien|suoi luong|suoi mo|thac hoa phu thanh|thac o o|thac grang|thanh dien hai|cao lau)\b/g))]
+      : [];
+    const typedKey = previousPlaces.length === 1 ? `${previousPlaces[0]} ${gradeOneKey}` : gradeOneKey;
+    const typedGroups = Object.entries(GRADE_ONE_TYPED_ANSWERS)
+      .sort(([a], [b]) => Number(b === context.station?.id) - Number(a === context.station?.id));
+    for (const [stationId, rules] of typedGroups) {
+      const match = rules.find(rule => (!rule.contextual || stationId === context.station?.id) && rule.match.test(typedKey));
+      if (!match) continue;
+      const lesson = GRADE_ONE_ASSISTANT.find(card => card.stationId === stationId);
+      return makeResult('station', normalizeDanangDialect(query), match.answer, 'high', {
+        sources: [{ label: 'Chủ đề học liệu lớp 1 · ' + lesson?.label }],
+        relatedStationId: stationId,
+        topic: lesson?.label,
+        choices: match.choices,
       });
     }
   }
@@ -628,8 +652,18 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
     sources: reviewed.sources, topic: reviewed.topic,
   });
   const learning=handleLearningRequest(query,context);
-  if(learning)return learning;
-  return adaptLearningResult(retrieveLegacyAnswer(query,context),query,context);
+  const result = learning ?? adaptLearningResult(retrieveLegacyAnswer(query,context),query,context);
+  if (!gradeOne || result.found || result.pendingTask) return result;
+  const choices = context.station
+    ? getGradeOneQuestions(context.station.id, context.hotspot?.id).slice(0, 2).map(({ label, query }) => ({ label, query }))
+    : [];
+  return {
+    ...result,
+    answer: choices.length
+      ? 'Mình chưa có câu trả lời chắc cho câu này. Em có thể chọn một câu dưới đây để tìm hiểu tiếp nhé.'
+      : 'Mình chưa tìm được câu trả lời chắc. Em muốn mở một trạm trong danh sách hay thử hỏi về một điều khác?',
+    choices,
+  };
 }
 function retrieveLegacyAnswer(rawQuery:string, context:AssistantRetrievalContext={}):AssistantRetrievalResult {
   // Keep assessment protection ahead of composition and every retrieval layer.

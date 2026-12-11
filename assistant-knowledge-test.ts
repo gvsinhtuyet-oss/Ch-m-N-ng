@@ -1,3 +1,4 @@
+import { getGradeOneStationGuide, getGradeOneReviewQuestion } from "./src/data/grade1AssistantNavigation";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import knowledge from './src/data/assistantKnowledge.json';
@@ -421,25 +422,43 @@ test('grade 1 extension answers its 50 cards and aliases, while protecting the c
   assert.match(schedule.answer, /chưa có lịch quay mới nhất/);
 });
 
-test('grade 1 writing coach guides the child one step at a time and notices a concrete revision', () => {
+test('grade 1 writing coach guides short and unaccented replies, helps when stuck, and notices revisions', () => {
   for (const card of GRADE_ONE_ASSISTANT) {
     assert.match(startGradeOneWriting(card.stationId) ?? '', /1–2 câu/);
+    const guide = getGradeOneStationGuide(card.stationId);
+    assert.ok(guide?.challenge && guide.checkIn && guide.finish);
+    assert.ok(getGradeOneReviewQuestion(card.stationId, card.label)?.options.length === 2);
   }
   const station = 'g1-station-4';
-  const retry = coachGradeOneWriting(station, 'choose', 'Em không biết.');
-  assert.equal(retry.step, 'choose');
-  const detail = coachGradeOneWriting(station, 'choose', 'Cái hào.');
-  assert.equal(detail.step, 'detail');
-  assert.match(detail.reply, /“hào”/);
-  const prompt = coachGradeOneWriting(station, detail.step, 'Nằm quanh thành.');
-  assert.equal(prompt.step, 'draft');
+  const retry = coachGradeOneWriting(station, { step: 'choose' }, 'em khong nho');
+  assert.equal(retry.state.step, 'choose');
+  assert.ok(retry.state.canReviewLesson);
+  assert.equal(retry.state.choices?.length, 2);
+
+  const detail = coachGradeOneWriting(station, { step: 'choose' }, 'cai hao');
+  assert.equal(detail.state.step, 'detail');
+  assert.match(detail.reply, /“hào thành”/);
+  const prompt = coachGradeOneWriting(station, detail.state, 'quanh thanh');
+  assert.equal(prompt.state.step, 'draft');
+  const cannotReviewWord = coachGradeOneWriting(station, prompt.state, 'cai hao');
+  assert.equal(cannotReviewWord.state.step, 'draft');
   const draft = 'em nhớ cái hào nằm quanh thành';
-  const review = coachGradeOneWriting(station, prompt.step, draft);
-  assert.equal(review.step, 'review');
-  assert.match(review.reply, /chi tiết “hào”/);
+  const review = coachGradeOneWriting(station, prompt.state, draft);
+  assert.equal(review.state.step, 'review');
+  assert.match(review.reply, /chi tiết “hào thành”/);
   assert.match(review.reply, /thành “E”/);
-  const revision = coachGradeOneWriting(station, review.step, 'Em nhớ cái hào nằm quanh thành.', draft);
-  assert.match(revision.reply, /đã sửa được chữ hoa/);
-  assert.match(coachGradeOneWriting(station, 'draft', 'Em thấy cái hào').reply, /dấu chấm sau “hào”/);
-  assert.match(coachGradeOneWriting(station, 'draft', 'Em nhớ cái hào. hào nằm quanh thành.').reply, /thành “H”/);
+  assert.match(coachGradeOneWriting(station, review.state, 'Em nhớ cái hào nằm quanh thành.').reply, /đã sửa được chữ hoa/);
+  assert.match(coachGradeOneWriting(station, { step: 'draft' }, 'Em thấy cái hào').reply, /dấu chấm/);
+  assert.match(coachGradeOneWriting(station, { step: 'draft' }, 'Em nhớ cái hào.hào nằm quanh thành.').reply, /thành “H”/);
+
+  for (const input of ['banh trang', 'bánh trang', 'banh trng']) {
+    const snack = coachGradeOneWriting('g1-station-5', { step: 'choose' }, input);
+    assert.equal(snack.state.topic, 'bánh tráng');
+    assert.match(snack.reply, /ăn cùng món gì/);
+    assert.match(coachGradeOneWriting('g1-station-5', snack.state, 'mi quang').reply, /Đúng rồi/);
+  }
+  const ambiguity = coachGradeOneWriting('g1-station-5', { step: 'choose' }, 'bánh đập và bánh tráng');
+  assert.equal(ambiguity.state.step, 'choose');
+  assert.deepEqual(ambiguity.state.choices, ['bánh tráng', 'bánh đập']);
+  assert.match(coachGradeOneWriting('g1-station-5', { step: 'draft' }, 'Em nho banh trang an cung mi Quang.').reply, /điều mình muốn kể|chi tiết/);
 });

@@ -1,4 +1,7 @@
-import { coachGradeOneWriting, startGradeOneWriting, type WritingStep } from '../../services/GradeOneWritingCoach';
+import { GRADE_ONE_PAGE_INTROS, getGradeOneReviewQuestion, getGradeOneStationGuide, gradeOneStationWelcome, type StudentAssistantPage } from '../../data/grade1AssistantNavigation';
+import { progressService } from '../../services/ProgressService';
+import { unlockedStage } from '../../features/stations/stageAccess';
+import { coachGradeOneWriting, startGradeOneWriting, type WritingState } from '../../services/GradeOneWritingCoach';
 import { getGradeOneExtension } from '../../data/grade1AssistantExtension';
 import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from '../../data/grade1Assistant';
 import {staffAssistantAnswer,type StaffAssistantPage} from '../../services/StaffAssistantAnswers';
@@ -6,7 +9,7 @@ import {isExperienceMode} from '../../services/ExperienceMode';
 import {audioService} from '../../services/AudioService';
 import {constrainAssistantPosition, type AssistantPosition} from '../../utils/assistantPosition';
 import React, { useEffect, useMemo, useRef, useState, lazy, Suspense } from 'react';
-import { MapPin, Send, MoreHorizontal, Plus, X, Volume2, Square } from 'lucide-react';
+import { ChevronRight, MapPin, Send, MoreHorizontal, Plus, X, Volume2, Square } from 'lucide-react';
 import {detectLearningTask,type PracticeQuestion,type LearningTask} from '../../services/AssistantLearningEngine';
 import {AssistantPracticeCard} from './AssistantPracticeCard';
 const EffectivenessPanel = lazy(() => import('./AssistantEffectivenessPanel'));
@@ -40,7 +43,11 @@ interface Props {
   storageScope?: string;
   currentGrade?: number;
   onOpenTeacherStation?: (station: Station) => void;
-  onOpenStudentStation?: (station: Station) => void;
+  onOpenStudentStation?: (station: Station, initialStage?: 1 | 2 | 3 | 4) => void;
+  studentPage?: StudentAssistantPage;
+  studentId?: string;
+  onStudentNavigate?: (page: StudentAssistantPage) => void;
+  onStudentReviewStation?: () => void;
 }
 
 interface ChatMessage {
@@ -48,7 +55,6 @@ interface ChatMessage {
   role: 'assistant' | 'student';
   text: string;
   relatedStationTitle?: string;
-  openStationId?: string;
   sources?: {label:string;url?:string}[];
   teachingExample?: string;
   followUp?: string;
@@ -154,17 +160,39 @@ const AssistantEmblem=({className}:{className?:string})=>(
   </svg>
 );
 
-export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot = null, compactGame = false, docked = false, hideLauncher = false, audience = 'student', stage, currentGrade, onOpenTeacherStation, onOpenStudentStation, storageScope = '', openRequestId = 0 }) => {
+export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot = null, compactGame = false, docked = false, hideLauncher = false, audience = 'student', stage, currentGrade, onOpenTeacherStation, onOpenStudentStation, studentPage, studentId, onStudentNavigate, onStudentReviewStation, storageScope = '', openRequestId = 0 }) => {
   const isTeacher = audience !== 'student';
   const isAdmin = audience === 'admin';
-  const welcome = isAdmin ? isExperienceMode()?'Chào anh/chị! Mình hỗ trợ báo cáo số liệu giả định, xem kết quả lớp và kiểm định chatbot trong không gian trải nghiệm.':'Chào anh/chị! Mình có thể giúp tìm các mục quản trị, kiểm định trợ lý và xem báo cáo đã xác thực.' : isTeacher ? 'Chào thầy/cô! Em hỗ trợ tìm học liệu và gợi ý hoạt động dạy học.' : WELCOME;
+  const gradeOne = audience === 'student' && (station?.grade ?? currentGrade) === 1;
+  const onGradeOneHome = gradeOne && !station && Boolean(onOpenStudentStation) && (!studentPage || studentPage === 'student-journey');
+  const gradeOneChallenge = gradeOne && stage === 2;
+  const stationGuide = station ? getGradeOneStationGuide(station.id) : undefined;
+  const gradeOneWelcome = gradeOneChallenge ? stationGuide?.challenge ?? 'Em đang ở chặng Thử thách. Mình sẽ giúp em nhớ lại chỗ cần quan sát.'
+    : station ? gradeOneStationWelcome(station.id, station.titleVi)
+    : GRADE_ONE_PAGE_INTROS[studentPage ?? 'student-journey'];
+  const welcome = gradeOne ? gradeOneWelcome : isAdmin ? isExperienceMode()?'Chào anh/chị! Mình hỗ trợ báo cáo số liệu giả định, xem kết quả lớp và kiểm định chatbot trong không gian trải nghiệm.':'Chào anh/chị! Mình có thể giúp tìm các mục quản trị, kiểm định trợ lý và xem báo cáo đã xác thực.' : isTeacher ? 'Chào thầy/cô! Em hỗ trợ tìm học liệu và gợi ý hoạt động dạy học.' : WELCOME;
   const [open, setOpen] = useState(false);
   // Header/station shortcuts can be tapped before this lazy-loaded module mounts.
   // The parent keeps the request ID, so the first tap is not lost on slow networks.
   useEffect(() => { if (openRequestId > 0) setOpen(true); }, [openRequestId]);
+  const [progressRevision, setProgressRevision] = useState(0);
+  useEffect(() => {
+    if (!gradeOne || !studentId) return;
+    const refresh = () => setProgressRevision(value => value + 1);
+    window.addEventListener('cham-progress-changed', refresh);
+    return () => window.removeEventListener('cham-progress-changed', refresh);
+  }, [gradeOne, studentId]);
+  const studentProgress = useMemo(() => gradeOne && studentId
+    ? ALL_25_STATIONS.filter(item => item.grade === 1).map(item => ({ station: item, progress: progressService.getStationProgress(studentId, item.id) }))
+    : [], [gradeOne, studentId, progressRevision]);
+  const complete = studentProgress.some(item => item.station.id === station?.id && (item.progress.stationCompleted || item.progress.stampReceived));
+  const resume = studentProgress.filter(({progress}) => !(progress.stationCompleted || progress.stampReceived)
+    && (progress.exploredHotspotIds.length || progress.stage1Completed || progress.stage2Completed || progress.stage3Completed))
+    .sort((a,b) => String(b.progress.lastVisitedAt ?? '').localeCompare(String(a.progress.lastVisitedAt ?? '')))[0];
+  const nextStation = studentProgress.find(item => !(item.progress.stationCompleted || item.progress.stampReceived));
   const [showSuggestions,setShowSuggestions]=useState(true);
   const [showGradeOneExtension, setShowGradeOneExtension] = useState(false);
-  const [writing, setWriting] = useState<{ step: WritingStep; draft?: string } | null>(null);
+  const [writing, setWriting] = useState<WritingState | null>(null);
   const panelRef=useRef<HTMLElement|null>(null);
   const launcherRef=useRef<HTMLDivElement|null>(null);
   const inputRef=useRef<HTMLTextAreaElement|null>(null);
@@ -302,12 +330,11 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   }, [station?.id, welcome, storageScope, currentGrade]);
 
   useEffect(() => {
-    if (open) endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    if (open && messages.length > 1) endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }, [messages, open, showSuggestions]);
 
   const context = useMemo(() => ({ station, hotspot, stations: ALL_25_STATIONS, audience:audience==='admin'?'teacher' as const:audience, stage, grade:currentGrade || station?.grade }), [station, hotspot, audience, stage, currentGrade]);
   const latestAnswer=messages.filter(m=>m.role==='assistant'&&m.id!=='welcome').slice(-1)[0];
-  const gradeOne = audience === 'student' && (station?.grade ?? currentGrade) === 1;
   const canShowExtension = gradeOne && Boolean(station) && stage !== 2;
   const extensionVisible = canShowExtension && showGradeOneExtension;
   const writingPrompt = canShowExtension && station ? startGradeOneWriting(station.id) : null;
@@ -320,13 +347,19 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
       : GRADE_ONE_ASSISTANT.map(card => ({
           label: card.label, query: card.invitation, invitationStationId: card.stationId,
         }))
+    : gradeOneChallenge && stationGuide ? [
+        { label: stationGuide.challengeLabel, query: 'Em nên quan sát gì?' },
+        { label: 'Tìm chỗ xem lại', query: 'Em ôn lại bài ở đâu?' },
+      ]
     : buildAssistantFollowUps({
-    audience,stage,topic:latestAnswer?.topic,stationTitle:station?.titleVi,hotspotTitle:hotspot?.titleVi,
-    unknown:latestAnswer?.found===false,
-  });
+        audience,stage,topic:latestAnswer?.topic,stationTitle:station?.titleVi,hotspotTitle:hotspot?.titleVi,
+        unknown:latestAnswer?.found===false,
+      });
 
   const append = (message: ChatMessage) => {
-    setMessages(current => [...current, message].slice(-MAX_VISIBLE_MESSAGES));
+    setMessages(current => gradeOne && current[0]?.id === 'welcome'
+      ? [current[0], ...[...current.slice(1), message].slice(-(MAX_VISIBLE_MESSAGES - 1))]
+      : [...current, message].slice(-MAX_VISIBLE_MESSAGES));
     if(message.role==='assistant')setShowSuggestions(true);
   };
 
@@ -379,6 +412,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   const beginWriting = () => {
     if (!writingPrompt) return;
     setWriting({ step: 'choose' });
+    setShowSuggestions(true);
     setInput('');
     append({ id: `write-${Date.now()}`, role: 'assistant', text: writingPrompt });
   };
@@ -395,8 +429,8 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
         append({ id: `write-a-${Date.now()}`, role: 'assistant', text: safeReply?.answer ??
           'Em hãy kể điều em thấy hoặc nghe trong bài. Những thông tin riêng tư em có thể trao đổi với thầy cô hoặc người thân nhé.' });
       } else {
-        const result = coachGradeOneWriting(station.id, writing.step, question, writing.draft);
-        setWriting({ step: result.step, draft: result.step === 'review' ? question : undefined });
+        const result = coachGradeOneWriting(station.id, writing, question);
+        setWriting(result.state);
         append({ id: `write-a-${Date.now()}`, role: 'assistant', text: result.reply });
       }
       setInput('');
@@ -439,10 +473,8 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   };
   const selectSuggestion = (item: AssistantSuggestion) => {
     if (item.invitationStationId) {
-      const card = GRADE_ONE_ASSISTANT.find(entry => entry.stationId === item.invitationStationId);
-      if (!card) return;
-      append({ id: `q-${Date.now()}`, role: 'student', text: item.query });
-      append({ id: `a-${Date.now()}`, role: 'assistant', text: card.introduction, openStationId: card.stationId });
+      const target = ALL_25_STATIONS.find(entry => entry.id === item.invitationStationId);
+      if (target && onOpenStudentStation) { setOpen(false); onOpenStudentStation(target); }
     } else if (item.adminPage) {
       window.dispatchEvent(new CustomEvent('cham-admin-open-page', { detail: { page: item.adminPage } }));
       setOpen(false);
@@ -563,7 +595,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
               <button type="button" onClick={()=>setOpen(false)} className="flex h-11 w-9 shrink-0 items-center justify-center rounded-full text-white/85 hover:bg-white/10" aria-label="Đóng trợ lý"><X className="h-5 w-5"/></button>
             </div>
           </header>
-          <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain bg-gradient-to-b from-sky-50/70 to-white px-3.5 py-4 sm:px-4">
+          <div key={gradeOne ? (studentPage ?? station?.id) : undefined} className="min-h-0 flex-1 overflow-y-auto overscroll-contain bg-gradient-to-b from-sky-50/70 to-white px-3.5 py-4 sm:px-4">
             <div className="space-y-3">
               {messages.map(message => (
                 <div
@@ -576,7 +608,14 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                         : message.id==='welcome'?'max-w-full border border-sky-100 bg-sky-100/80 text-slate-700':'max-w-[98%] rounded-bl-md border border-slate-100 bg-white text-slate-800 shadow-sm'
                     }`}
                   >
-                    <p className="whitespace-pre-wrap"><SimpleBold text={message.text} /></p>
+                    <div className="flex items-start gap-1.5">
+                      <p className="min-w-0 flex-1 whitespace-pre-wrap"><SimpleBold text={message.text} /></p>
+                      {gradeOne && message.id === 'welcome' && <button type="button" onClick={() => readAnswer(message)}
+                        aria-label={spokenMessageId === message.id ? 'Dừng đọc' : 'Nghe lời chào'}
+                        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-sky-200 bg-white text-sky-800">
+                        {spokenMessageId === message.id ? <Square className="h-4 w-4" aria-hidden="true" /> : <Volume2 className="h-4 w-4" aria-hidden="true" />}
+                      </button>}
+                    </div>
                     {message.lessons && message.lessons.length > 0 && <div className="mt-3 space-y-2">
                       {message.lessons.map(hit => hit.kind === 'integration' ? <article key={'integration:'+hit.record.id} className="rounded-xl border border-emerald-200 bg-emerald-50 p-3">
                         <p className="font-bold text-emerald-950">{hit.record.lesson}</p>
@@ -591,7 +630,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                       </article>)}
                       <details className="text-[11px] text-slate-500"><summary className="cursor-pointer py-1">Nguồn học liệu</summary><p>{message.catalogSource}</p></details>
                     </div>}
-                    {message.practice && <AssistantPracticeCard practice={message.practice} onNext={()=>void ask(`Hỏi em câu tiếp theo về ${message.practice!.topic}`,message.practice!.topic)} />}
+                    {message.practice && <AssistantPracticeCard practice={message.practice} onNext={message.id.startsWith('station-quiz-') ? undefined : ()=>void ask(`Hỏi em câu tiếp theo về ${message.practice!.topic}`,message.practice!.topic)} />}
                     {message.role==='assistant'&&message.id!=='welcome'&&!message.lessons&&<button
                       type="button" onClick={()=>readAnswer(message)}
                       aria-label={spokenMessageId===message.id?'Dừng đọc câu trả lời':'Nghe đọc câu trả lời'}
@@ -602,14 +641,6 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
 
                     {isAdmin&&message.adminPage&&<button type="button" onClick={()=>{window.dispatchEvent(new CustomEvent('cham-admin-open-page',{detail:{page:message.adminPage}}));setOpen(false);}} className="mt-2 min-h-11 rounded-xl bg-indigo-700 px-3 py-2 text-sm font-bold text-white">Mở trang liên quan</button>}
                     {isTeacher&&message.role==='assistant'&&message.id!=='welcome'&&!message.lessons&&<button type="button" aria-label="Sao chép kèm nguồn" onClick={()=>void copyAnswer(message)} className="mt-2 min-h-11 rounded-lg border border-sky-200 px-3 py-2 text-xs font-bold text-sky-800">{copiedMessage===message.id?'Đã sao chép':'Sao chép'}</button>}
-                    {message.openStationId && onOpenStudentStation && <button type="button"
-                      onClick={() => {
-                        const target = ALL_25_STATIONS.find(item => item.id === message.openStationId);
-                        if (target) { setOpen(false); onOpenStudentStation(target); }
-                      }}
-                      className="mt-2 min-h-11 rounded-xl bg-sky-800 px-3 py-2 text-xs font-bold text-white">
-                      Vào khám phá
-                    </button>}
                     {message.ai && <p className="mt-2 text-[11px] text-amber-800">AI tham khảo</p>}
                     {isTeacher&&(message.teachingExample||message.followUp)&&<details className="mt-2 border-t border-slate-100 pt-2 text-sm"><summary className="cursor-pointer py-1 text-xs font-semibold text-sky-800">Gợi ý dạy học</summary>{message.teachingExample&&<p className="mt-2">{message.teachingExample}</p>}{message.followUp&&<p className="mt-2">Hỏi thêm: {message.followUp}</p>}</details>}
                     {!isTeacher&&message.followUp && <p className="mt-2"><strong>{isTeacher?'Hỏi thêm học sinh: ':'Em thử nghĩ thêm: '}</strong>{message.followUp}</p>}
@@ -622,7 +653,55 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                     )}
                   </div>
                 </div>
-              ))}
+              )).flatMap((bubble, index) => {
+                if (messages[index].id !== 'welcome' || !gradeOne) return [bubble];
+                return [bubble, <React.Fragment key="grade-one-welcome-actions">
+                  {onGradeOneHome && <div role="group" aria-label="Khám phá 5 trạm lớp 1" className="grid gap-1.5">
+                    {suggestedPrompts.map(item => <button key={item.label} type="button" onClick={() => selectSuggestion(item)}
+                      className="flex min-h-11 w-full items-center justify-between gap-2 rounded-xl border border-sky-200 bg-white px-3 py-2 text-left text-sm font-semibold text-sky-900 hover:bg-sky-50">
+                      <span>{item.query}</span><ChevronRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                    </button>)}
+                  </div>}
+                  {station && !gradeOneChallenge && (stage === 3 || stage === 4) && <div className="space-y-1.5">
+                    <p className="text-sm text-sky-950">{stage === 3 ? stationGuide?.checkIn
+                      : complete ? `Em đã hoàn thành trạm ${station.titleVi}! ${stationGuide?.finish ?? ''}`
+                      : `Em đang ở chặng Dấu ấn hành trình. ${stationGuide?.finish ?? ''}`}</p>
+                    <div className="flex flex-wrap gap-1.5">
+                      {stage === 3 && writingPrompt && <button type="button" onClick={beginWriting}
+                        className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Gợi ý cho em cách kể</button>}
+                      {stage === 3 && onStudentReviewStation && <button type="button"
+                        onClick={() => { setOpen(false); onStudentReviewStation(); }}
+                        className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Ôn lại bài</button>}
+                      {stage === 4 && complete && onStudentNavigate && <>
+                        <button type="button" onClick={() => { setOpen(false); onStudentNavigate('student-passport'); }} className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Xem dấu ấn</button>
+                        <button type="button" onClick={() => {
+                          const practice = getGradeOneReviewQuestion(station.id, station.titleVi);
+                          if (practice) { setWriting(null); append({ id: `station-quiz-${Date.now()}`, role: 'assistant', text: 'Em thử nhớ lại một điều trong bài nhé!', practice }); }
+                        }} className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Đố em một câu</button>
+                        <button type="button" onClick={() => { setOpen(false); onStudentNavigate('student-journey'); }} className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Chọn trạm khác</button>
+                      </>}
+                    </div>
+                  </div>}
+                  {!station && !onGradeOneHome && onStudentNavigate && <div className="flex flex-wrap gap-1.5">
+                    {resume && studentPage !== 'student-memories' && onOpenStudentStation && <button type="button" onClick={() => {
+                      setOpen(false); onOpenStudentStation(resume.station, ([1, 2, 3, 4] as const)[unlockedStage(resume.progress) - 1] ?? 1);
+                    }} className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Học tiếp</button>}
+                    {studentPage === 'student-passport' && <button type="button" onClick={() => setOpen(false)}
+                      className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Xem dấu đã nhận</button>}
+                    {studentPage === 'student-maps' && <button type="button" onClick={() => setOpen(false)}
+                      className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Tìm trạm trên bản đồ</button>}
+                    {studentPage === 'student-memories' && <button type="button" onClick={() => setOpen(false)}
+                      className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Xem kỷ niệm</button>}
+                    {(studentPage === 'student-passport' || studentPage === 'student-maps') && nextStation && !resume && onOpenStudentStation &&
+                      <button type="button" onClick={() => { setOpen(false); onOpenStudentStation(nextStation.station); }}
+                        className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">{studentPage === 'student-passport' ? 'Tìm trạm chưa học' : 'Thử trạm ' + nextStation.station.titleVi}</button>}
+                    {studentPage === 'student-memories' && <button type="button" onClick={() =>
+                      append({ id: `memory-guide-${Date.now()}`, role: 'assistant', text: 'Em chọn một hình ảnh em nhớ. Thử nói “Em nhớ nhất là…”, rồi kể thêm hình ảnh đó có gì thú vị nhé.' })}
+                      className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Gợi ý cho em cách kể</button>}
+                    <button type="button" onClick={() => { setOpen(false); onStudentNavigate('student-journey'); }} className="min-h-11 rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Về danh sách trạm</button>
+                  </div>}
+                </React.Fragment>];
+              })}
               <div role="status" aria-live="polite">{speechError&&<p className="text-sm text-amber-800">{speechError}</p>}{copyError&&<p className="text-sm text-amber-800">{copyError}</p>}{(aiBusy || lookupBusy) && <p className="text-sm text-sky-800">Đang trả lời…</p>}</div>
             </div>
 
@@ -631,6 +710,12 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                  onClick={() => selectSuggestion(item)}
                  className="min-h-11 rounded-2xl border border-sky-100 bg-white px-3 py-2 text-xs font-semibold text-sky-800 transition hover:border-sky-200 hover:bg-sky-50 disabled:opacity-40">{item.label}</button>)}
              </div>}
+            {writingActive && writing && (writing.choices?.length || writing.canReviewLesson) && <div className="mt-2 flex flex-wrap gap-1.5" aria-label="Gợi ý kể">
+              {writing.choices?.map(choice => <button key={choice} type="button" onClick={() => void ask(choice)}
+                className="min-h-11 rounded-xl border border-sky-100 bg-white px-3 text-sm font-semibold text-sky-900">{choice}</button>)}
+              {writing.canReviewLesson && onStudentReviewStation && <button type="button" onClick={() => { setOpen(false); onStudentReviewStation(); }}
+                className="min-h-11 rounded-xl border border-sky-100 bg-white px-3 text-sm font-semibold text-sky-900">Xem lại bài</button>}
+            </div>}
             <div ref={endRef} />
           </div>
 
@@ -643,7 +728,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
               className="min-h-11 shrink-0 whitespace-nowrap rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Sửa bài</button>}
           </div>}
 
-          {showSuggestions && gradeOne && !writingActive && <div className="flex min-w-0 shrink-0 border-t border-sky-100 bg-white">
+          {showSuggestions && gradeOne && station && !writingActive && <div className="flex min-w-0 shrink-0 border-t border-sky-100 bg-white">
             <div key={`${hotspot?.id ?? station?.id ?? 'grade-one-home'}:${extensionVisible}`}
               role="group" aria-label={extensionVisible ? 'Câu hỏi mở rộng lớp 1' : station ? 'Câu hỏi gợi ý lớp 1' : 'Khám phá 5 trạm lớp 1'}
               className="flex min-w-0 flex-1 gap-1.5 overflow-x-auto overscroll-x-contain px-3 py-1">
@@ -673,7 +758,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
             className="shrink-0 border-t border-sky-50 bg-white/90 p-3 pb-[max(12px,env(safe-area-inset-bottom))]"
           >
             <div className="flex items-end gap-1 rounded-[22px] border border-sky-100 bg-sky-50/40 p-1.5 focus-within:border-sky-300 focus-within:ring-2 focus-within:ring-sky-50">
-              <button type="button" aria-label="Hiện gợi ý nhanh" aria-expanded={showSuggestions} onClick={()=>setShowSuggestions(value=>!value)} className="flex h-11 w-9 shrink-0 items-center justify-center rounded-full text-sky-700 hover:bg-sky-100"><Plus className={`h-4 w-4 transition-transform ${showSuggestions?'rotate-45':''}`}/></button>
+              {(!gradeOne || station) && <button type="button" aria-label="Hiện gợi ý nhanh" aria-expanded={showSuggestions} onClick={()=>setShowSuggestions(value=>!value)} className="flex h-11 w-9 shrink-0 items-center justify-center rounded-full text-sky-700 hover:bg-sky-100"><Plus className={`h-4 w-4 transition-transform ${showSuggestions?'rotate-45':''}`}/></button>}
               <textarea
                 ref={inputRef}
                 value={input}

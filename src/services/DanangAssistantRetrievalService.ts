@@ -1,3 +1,4 @@
+import { getGradeOneStationGuide } from '../data/grade1AssistantNavigation';
 import { GRADE_ONE_EXTENSION } from '../data/grade1AssistantExtension';
 import { GRADE_ONE_ASSISTANT } from '../data/grade1Assistant';
 import {splitAssistantSentences} from './AssistantSentenceSplitter';
@@ -554,7 +555,16 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
    const safety=childSafetyResponse(query);
    if(safety)return safety;
   }
-  if(context.stage===2 && context.audience!=='teacher')return retrieveSingleAnswer(query,context);
+  if (context.stage === 2 && context.audience !== 'teacher') {
+    const guide = context.station ? getGradeOneStationGuide(context.station.id) : undefined;
+    const key = normalizeForSearch(query);
+    if (guide && key === 'em nen quan sat gi') return makeResult('help', normalizeDanangDialect(query), guide.challenge, 'high');
+    if (guide && key === 'em on lai bai o dau') {
+      return makeResult('help', normalizeDanangDialect(query),
+        `Em có thể mở lại Chặng 1 của trạm ${context.station?.titleVi} để xem hình hoặc nghe đoạn giới thiệu liên quan. Sau đó em tự chọn đáp án nhé!`, 'high');
+    }
+    return retrieveSingleAnswer(query,context);
+  }
   if (context.audience !== 'teacher' && (context.station?.grade ?? context.grade) === 1) {
     const key = normalizeForSearch(query);
     const cards = GRADE_ONE_ASSISTANT.filter(card => !context.station || card.stationId === context.station.id);

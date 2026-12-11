@@ -188,7 +188,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   const complete = studentProgress.some(item => item.station.id === station?.id && (item.progress.stationCompleted || item.progress.stampReceived));
   const resume = studentProgress.filter(({progress}) => !(progress.stationCompleted || progress.stampReceived)
     && (progress.exploredHotspotIds.length || progress.stage1Completed || progress.stage2Completed || progress.stage3Completed))
-    .sort((a,b) => b.progress.lastVisitedAt.localeCompare(a.progress.lastVisitedAt))[0];
+    .sort((a,b) => String(b.progress.lastVisitedAt ?? '').localeCompare(String(a.progress.lastVisitedAt ?? '')))[0];
   const nextStation = studentProgress.find(item => !(item.progress.stationCompleted || item.progress.stampReceived));
   const [showSuggestions,setShowSuggestions]=useState(true);
   const [showGradeOneExtension, setShowGradeOneExtension] = useState(false);

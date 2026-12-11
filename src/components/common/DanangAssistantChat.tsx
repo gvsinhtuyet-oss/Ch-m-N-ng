@@ -56,6 +56,7 @@ interface ChatMessage {
   role: 'assistant' | 'student';
   text: string;
   choices?: GradeOneQuestionChoice[];
+  canExpand?: boolean;
   relatedStationTitle?: string;
   sources?: {label:string;url?:string}[];
   teachingExample?: string;
@@ -74,6 +75,16 @@ interface ChatMessage {
 
 const WELCOME =
   'Chào em! Mình là Trợ lý khám phá nè. Em muốn kể chuyện hay cùng mình tìm hiểu điều gì hôm nay? 😊';
+
+const STUDENT_EXPANSION_NOTICE = 'Kho kiến thức không giới hạn lượt. Lớp 1 chưa dùng AI trực tuyến.';
+
+export function assistantAiLimitNotice(status: number, error?: unknown) {
+  if (status !== 429) return null;
+  const hourlyLimit = typeof error === 'string' ? error.match(/^Đã đạt (\d+) lượt AI mở rộng trong giờ này\./) : null;
+  return hourlyLimit
+    ? `Đã dùng hết ${hourlyLimit[1]} lượt AI trong giờ này. Thầy cô có thể hỏi tiếp bằng kho kiến thức hoặc thử lại vào giờ sau.`
+    : 'AI mở rộng đang bận. Thầy cô vẫn có thể dùng kho kiến thức và thử AI sau.';
+}
 
 const MAX_VISIBLE_MESSAGES = 10;
 
@@ -462,8 +473,11 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
       append({
         id: `a-${Date.now()}`,
         role: 'assistant',
-        text: result.answer,
+        text: result.canExpand && !extensionVisible
+          ? `${result.answer} Em có thể bấm **Mở rộng** để xem thêm câu hỏi về trạm này.`
+          : result.answer,
         choices: result.choices,
+        canExpand: result.canExpand,
         relatedStationTitle: result.relatedStationTitle,
         task:result.task,practice:result.practice,pendingTask:result.pendingTask,topic:result.topic, found:result.found, sources: result.sources, teachingExample: result.teachingExample, followUp: result.followUp,
       });
@@ -504,9 +518,14 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
     const history=messages.filter(m=>m.id!=='welcome').slice(-6).map(m=>({role:m.role==='student'?'user':'assistant',text:m.text.slice(0,1200)}));
     try{
       const response=await fetch('/api/education-assistant',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,history}),signal:controller.signal});
-      const result=await response.json();
-      if(!response.ok||typeof result.answer!=='string')throw Error('AI unavailable');
+      const result=await response.json().catch(() => null);
       if(activeAi.current!==controller)return;
+      const limitNotice = assistantAiLimitNotice(response.status, result?.error);
+      if (limitNotice) {
+        append({id:`ai-limit-${Date.now()}`,role:'assistant',text:limitNotice});
+        return;
+      }
+      if(!response.ok||typeof result?.answer!=='string')throw Error('AI unavailable');
       append({id:`ai-a-${Date.now()}`,role:'assistant',text:result.answer,ai:true});
     }catch{
       if(activeAi.current===controller)append({id:`ai-e-${Date.now()}`,role:'assistant',text:fallback || 'AI mở rộng hiện chưa kết nối được. Thầy cô vẫn có thể tra cứu kho kiến thức có nguồn.'});
@@ -649,7 +668,17 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
 
                     {isAdmin&&message.adminPage&&<button type="button" onClick={()=>{window.dispatchEvent(new CustomEvent('cham-admin-open-page',{detail:{page:message.adminPage}}));setOpen(false);}} className="mt-2 min-h-11 rounded-xl bg-indigo-700 px-3 py-2 text-sm font-bold text-white">Mở trang liên quan</button>}
                     {isTeacher&&message.role==='assistant'&&message.id!=='welcome'&&!message.lessons&&<button type="button" aria-label="Sao chép kèm nguồn" onClick={()=>void copyAnswer(message)} className="mt-2 min-h-11 rounded-lg border border-sky-200 px-3 py-2 text-xs font-bold text-sky-800">{copiedMessage===message.id?'Đã sao chép':'Sao chép'}</button>}
-                    {!gradeOneChallenge && !writingActive && message.id === latestAnswer?.id && message.choices?.length ? (
+                    {canShowExtension && !writingActive && !extensionVisible && message.id === latestAnswer?.id && message.canExpand && (
+                      <div className="mt-2 space-y-1">
+                        <button type="button" onClick={() => { setShowGradeOneExtension(true); setShowSuggestions(true); }}
+                          className="min-h-11 rounded-xl bg-sky-100 px-3 text-xs font-bold text-sky-900">
+                          Mở rộng
+                        </button>
+                        <p className="text-xs text-slate-600">{STUDENT_EXPANSION_NOTICE}</p>
+                      </div>
+                    )}
+                    {!gradeOneChallenge && !writingActive && message.id === latestAnswer?.id
+                      && (!message.canExpand || extensionVisible) && message.choices?.length ? (
                       <div className="mt-2 flex flex-wrap gap-1.5" aria-label="Chọn câu hỏi tiếp">
                         {message.choices.map(option => <button key={option.query} type="button"
                           onClick={() => void ask(option.query)} disabled={lookupBusy}
@@ -766,6 +795,12 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
               {extensionVisible ? 'Câu trong bài' : 'Mở rộng'}
             </button>}
           </div>}
+
+          {extensionVisible && showSuggestions && !writingActive && (
+            <p role="status" className="shrink-0 border-t border-sky-50 bg-white px-3 py-1 text-[11px] leading-snug text-slate-600">
+              {STUDENT_EXPANSION_NOTICE}
+            </p>
+          )}
 
           <form
             onSubmit={event => {

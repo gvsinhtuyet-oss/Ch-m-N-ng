@@ -514,5 +514,10 @@ test('grade 1 accepts typed paraphrases across all five stations and offers usef
   assert.match(clarification.answer, /bánh tráng hay bánh đập/);
   assert.equal(clarification.choices?.length, 2);
   for (const option of clarification.choices ?? []) assert.equal(ask(option.query, { station: food }).found, true);
-  assert.match(ask('lambda kỳ diệu là gì', { station }).answer, /chưa có câu trả lời chắc/);
+  const unknown = ask('lambda kỳ diệu là gì', { station });
+  assert.match(unknown.answer, /chưa có câu trả lời chắc/);
+  assert.equal(unknown.canExpand, true);
+  assert.equal(ask('suoi', { station }).canExpand, undefined);
+  assert.equal(ask('mấy giờ mở cửa Suối Tiên', { station }).canExpand, true);
+  assert.equal(ask('lambda kỳ diệu là gì', { station, stage: 2 }).canExpand, undefined);
 });

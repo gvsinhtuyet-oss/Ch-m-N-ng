@@ -4,7 +4,7 @@ import React from 'react';
 import {readFileSync} from 'node:fs';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {constrainAssistantPosition,compactAssistantPosition} from './src/utils/assistantPosition';
-import {DanangAssistantChat,buildAssistantFollowUps,maskStudentPrivateQuestion} from './src/components/common/DanangAssistantChat';
+import {DanangAssistantChat,assistantAiLimitNotice,buildAssistantFollowUps,maskStudentPrivateQuestion} from './src/components/common/DanangAssistantChat';
 
 test('dragged assistant stays fully visible on phone and desktop, including after rotation',()=>{
  for(const [width,height] of [[390,844],[844,390],[1920,1080]]){
@@ -108,4 +108,11 @@ test('pupil transcript hides sensitive input before retention but preserves ordi
  assert.equal(maskStudentPrivateQuestion('Gọi em ở 0901234567'),'Em đã nhập thông tin riêng tư (đã ẩn để bảo vệ em).');
  assert.equal(maskStudentPrivateQuestion('Thành Điện Hải được xây năm 1813?'),'Thành Điện Hải được xây năm 1813?');
 
+});
+
+
+test('AI quota notices distinguish exhausted hourly quota from a busy server',()=>{
+ assert.match(assistantAiLimitNotice(429,'Đã đạt 10 lượt AI mở rộng trong giờ này. Tra cứu kiến thức tại máy vẫn sử dụng được.') ?? '',/hết 10 lượt.*giờ sau/);
+ assert.match(assistantAiLimitNotice(429,'AI đang bận, vui lòng thử lại sau.') ?? '',/đang bận/);
+ assert.equal(assistantAiLimitNotice(503,'AI mở rộng chưa được kích hoạt.'),null);
 });

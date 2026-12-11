@@ -763,7 +763,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
             {canShowExtension && <button type="button" aria-pressed={extensionVisible}
               onClick={() => setShowGradeOneExtension(value => !value)}
               className="min-h-11 shrink-0 whitespace-nowrap border-l border-sky-100 bg-sky-50 px-2.5 text-xs font-bold text-sky-900 hover:bg-sky-100">
-              {extensionVisible ? 'Câu trong bài' : 'Hỏi thêm'}
+              {extensionVisible ? 'Câu trong bài' : 'Mở rộng'}
             </button>}
           </div>}
 
@@ -787,7 +787,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                   }
                 }}
                 rows={1}
-                placeholder={writingActive ? 'Em kể hoặc viết ở đây…' : isTeacher ? 'Tìm bài hoặc hỏi nội dung…' : 'Em muốn hỏi điều gì?'}
+                placeholder={writingActive ? 'Em kể hoặc viết ở đây…' : isTeacher ? 'Tìm bài hoặc hỏi nội dung…' : extensionVisible ? 'Em muốn tìm hiểu thêm điều gì?' : 'Em muốn hỏi điều gì?'}
                 className="max-h-24 min-h-11 min-w-0 flex-1 resize-none bg-transparent px-1 py-2.5 text-base text-slate-800 outline-none placeholder:text-slate-400"
                 aria-label="Nhập câu hỏi"
               />

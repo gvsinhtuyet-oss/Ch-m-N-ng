@@ -1,3 +1,4 @@
+import { GRADE_ONE_ASSISTANT } from '../data/grade1Assistant';
 import {splitAssistantSentences} from './AssistantSentenceSplitter';
 import {handleLearningRequest,adaptLearningResult,detectLearningTask,type LearningTask,type PracticeQuestion} from './AssistantLearningEngine';
 import knowledge from '../data/assistantKnowledge.json';
@@ -549,6 +550,18 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
    if(safety)return safety;
   }
   if(context.stage===2 && context.audience!=='teacher')return retrieveSingleAnswer(query,context);
+  if (context.audience !== 'teacher' && (context.station?.grade ?? context.grade) === 1) {
+    const key = normalizeForSearch(query);
+    const cards = GRADE_ONE_ASSISTANT.filter(card => !context.station || card.stationId === context.station.id);
+    for (const card of cards) {
+      const match = card.questions.find(item => normalizeForSearch(item.query) === key);
+      if (match) return makeResult('station', normalizeDanangDialect(query), match.answer, 'high', {
+        sources: [{ label: 'Học liệu lớp 1 · ' + card.label }],
+        relatedStationId: card.stationId,
+        topic: card.label,
+      });
+    }
+  }
   // Resolve each explicit question in order, carrying the topic of the preceding answer.
   const parts = query.split(/[?？;]+/).map(part => part.trim()).filter(Boolean);
   if (parts.length > 1) {

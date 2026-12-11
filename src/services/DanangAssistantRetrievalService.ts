@@ -40,6 +40,7 @@ export interface AssistantRetrievalContext {
 
 export interface AssistantRetrievalResult {
   choices?: GradeOneQuestionChoice[];
+  canExpand?: boolean;
   task?: LearningTask;
   practice?: PracticeQuestion;
   pendingTask?: LearningTask;
@@ -605,7 +606,9 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
   }
   // Time-sensitive visit facts must be handled before fuzzy station passages.
   const visitor=visitorInformationResponse(query,context);
-  if(visitor)return visitor;
+  if (visitor) return gradeOne && context.station && !visitor.found
+    ? { ...visitor, canExpand: true, choices: getGradeOneQuestions(context.station.id, context.hotspot?.id).slice(0, 2) }
+    : visitor;
   if (gradeOne) {
     const cards = context.station ? [[context.station.id, GRADE_ONE_EXTENSION[context.station.id] ?? []] as const] : Object.entries(GRADE_ONE_EXTENSION);
     for (const [stationId, questions] of cards) {
@@ -660,9 +663,10 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
   return {
     ...result,
     answer: choices.length
-      ? 'Mình chưa có câu trả lời chắc cho câu này. Em có thể chọn một câu dưới đây để tìm hiểu tiếp nhé.'
+      ? 'Mình chưa có câu trả lời chắc cho câu này.'
       : 'Mình chưa tìm được câu trả lời chắc. Em muốn mở một trạm trong danh sách hay thử hỏi về một điều khác?',
     choices,
+    canExpand: Boolean(context.station && choices.length),
   };
 }
 function retrieveLegacyAnswer(rawQuery:string, context:AssistantRetrievalContext={}):AssistantRetrievalResult {

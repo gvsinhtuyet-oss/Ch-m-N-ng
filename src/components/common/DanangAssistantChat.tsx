@@ -1,3 +1,4 @@
+import { coachGradeOneWriting, startGradeOneWriting, type WritingStep } from '../../services/GradeOneWritingCoach';
 import { getGradeOneExtension } from '../../data/grade1AssistantExtension';
 import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from '../../data/grade1Assistant';
 import {staffAssistantAnswer,type StaffAssistantPage} from '../../services/StaffAssistantAnswers';
@@ -17,7 +18,7 @@ const TeacherLessonPanel = lazy(() => import('../../features/teacher/TeacherAssi
 import { ALL_25_STATIONS } from '../../data/allStations';
 import { ExplorationHotspot, Station } from '../../types';
 import {
-  retrieveDanangAssistantAnswer,
+  childSafetyResponse, retrieveDanangAssistantAnswer,
 } from '../../services/DanangAssistantRetrievalService';
 
 // Keep this rule with its consumer: incremental sync can serve a legacy helper.
@@ -163,6 +164,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   useEffect(() => { if (openRequestId > 0) setOpen(true); }, [openRequestId]);
   const [showSuggestions,setShowSuggestions]=useState(true);
   const [showGradeOneExtension, setShowGradeOneExtension] = useState(false);
+  const [writing, setWriting] = useState<{ step: WritingStep; draft?: string } | null>(null);
   const panelRef=useRef<HTMLElement|null>(null);
   const launcherRef=useRef<HTMLDivElement|null>(null);
   const inputRef=useRef<HTMLTextAreaElement|null>(null);
@@ -293,7 +295,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
     lookupLock.current=false;
     setLookupBusy(false);
     setLessonPanel(null);
-    practiceCounts.current={};setShowSuggestions(true);setShowGradeOneExtension(false);
+    practiceCounts.current={};setShowSuggestions(true);setShowGradeOneExtension(false);setWriting(null);
     setMessages([{ id: 'welcome', role: 'assistant', text: welcome }]);
     setInput('');
     return()=>{chatEpoch.current++;};
@@ -308,6 +310,8 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   const gradeOne = audience === 'student' && (station?.grade ?? currentGrade) === 1;
   const canShowExtension = gradeOne && Boolean(station) && stage !== 2;
   const extensionVisible = canShowExtension && showGradeOneExtension;
+  const writingPrompt = canShowExtension && station ? startGradeOneWriting(station.id) : null;
+  const writingActive = Boolean(writingPrompt && writing);
   const suggestedPrompts: AssistantSuggestion[] = gradeOne && stage !== 2
     ? station
       ? extensionVisible
@@ -368,13 +372,36 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
     if(ownSpeechActive.current){ownSpeechActive.current=false;audioService.stopNarration();setSpokenMessageId(null);}
     setSpeechError('');
     if(aiLock.current||lookupLock.current)return;
-    practiceCounts.current={};setShowSuggestions(true);setShowGradeOneExtension(false);if(menuRef.current)menuRef.current.open=false;setCopiedMessage('');setCopyError('');setInput('');
+    practiceCounts.current={};setShowSuggestions(true);setShowGradeOneExtension(false);setWriting(null);if(menuRef.current)menuRef.current.open=false;setCopiedMessage('');setCopyError('');setInput('');
     setMessages([{id:'welcome',role:'assistant',text:welcome}]);
+  };
+
+  const beginWriting = () => {
+    if (!writingPrompt) return;
+    setWriting({ step: 'choose' });
+    setInput('');
+    append({ id: `write-${Date.now()}`, role: 'assistant', text: writingPrompt });
   };
 
   const ask = async (rawQuestion: string, practiceTopic?: string) => {
     const question = rawQuestion.trim();
     if (!question || aiLock.current || lookupLock.current) return;
+
+    if (station && writing && writingActive) {
+      const shownQuestion = maskStudentPrivateQuestion(question);
+      const safeReply = childSafetyResponse(question);
+      append({ id: `write-q-${Date.now()}`, role: 'student', text: shownQuestion });
+      if (safeReply || shownQuestion !== question) {
+        append({ id: `write-a-${Date.now()}`, role: 'assistant', text: safeReply?.answer ??
+          'Em hãy kể điều em thấy hoặc nghe trong bài. Những thông tin riêng tư em có thể trao đổi với thầy cô hoặc người thân nhé.' });
+      } else {
+        const result = coachGradeOneWriting(station.id, writing.step, question, writing.draft);
+        setWriting({ step: result.step, draft: result.step === 'review' ? question : undefined });
+        append({ id: `write-a-${Date.now()}`, role: 'assistant', text: result.reply });
+      }
+      setInput('');
+      return;
+    }
 
     const epoch=chatEpoch.current;
     setShowSuggestions(false);
@@ -521,7 +548,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
             <div className="flex items-center gap-2.5">
               <button type="button" onClick={()=>setOpen(false)} aria-label="Thu gọn Trợ lý Khám phá" title="Thu gọn Trợ lý Khám phá" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/10 hover:bg-white/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"><AssistantEmblem className="h-8 w-8"/></button>
               <div className="min-w-0 flex-1">
-                <h2 className="truncate text-[15px] font-bold tracking-tight">Trợ lý Khám phá</h2><p className="text-[10px] font-semibold text-sky-100">{isAdmin?'Hỗ trợ Quản trị':isTeacher?'Hỗ trợ Giáo viên':'Đồng hành Học sinh'}</p>
+                <h2 className="truncate text-[15px] font-bold tracking-tight">Trợ lý Khám phá</h2><p className="text-[10px] font-semibold text-sky-100">{writingActive?'Cùng em kể và viết':isAdmin?'Hỗ trợ Quản trị':isTeacher?'Hỗ trợ Giáo viên':'Đồng hành Học sinh'}</p>
                 {(currentGrade||station?.grade)&&<p className="mt-0.5 truncate text-[11px] text-sky-100">Lớp {currentGrade||station?.grade}{station?' · '+(hotspot?.titleVi?.replace(/^\d+\.\s*/,'')||station.titleVi):''}</p>}
               </div>
               <details ref={menuRef} className="relative shrink-0">
@@ -607,10 +634,23 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
             <div ref={endRef} />
           </div>
 
-          {showSuggestions && gradeOne && <div className="flex min-w-0 shrink-0 border-t border-sky-100 bg-white">
+          {writingActive && <div role="group" aria-label="Kể và viết"
+            className="flex min-w-0 shrink-0 gap-1 overflow-x-auto border-t border-sky-100 bg-white px-3 py-1">
+            <button type="button" onClick={() => { setWriting(null); setInput(''); }}
+              className="min-h-11 shrink-0 whitespace-nowrap rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Hỏi về trạm</button>
+            {writing?.draft && <button type="button"
+              onClick={() => { setInput(writing.draft ?? ''); inputRef.current?.focus(); }}
+              className="min-h-11 shrink-0 whitespace-nowrap rounded-xl bg-sky-50 px-3 text-xs font-bold text-sky-900">Sửa bài</button>}
+          </div>}
+
+          {showSuggestions && gradeOne && !writingActive && <div className="flex min-w-0 shrink-0 border-t border-sky-100 bg-white">
             <div key={`${hotspot?.id ?? station?.id ?? 'grade-one-home'}:${extensionVisible}`}
               role="group" aria-label={extensionVisible ? 'Câu hỏi mở rộng lớp 1' : station ? 'Câu hỏi gợi ý lớp 1' : 'Khám phá 5 trạm lớp 1'}
               className="flex min-w-0 flex-1 gap-1.5 overflow-x-auto overscroll-x-contain px-3 py-1">
+              {writingPrompt && <button type="button" onClick={beginWriting}
+                className="min-h-11 shrink-0 whitespace-nowrap rounded-xl px-2 text-xs font-bold text-sky-900 hover:bg-sky-100">
+                <span className="rounded-xl bg-sky-100 px-2 py-1.5">Kể và viết</span>
+              </button>}
               {suggestedPrompts.map(item => <button key={item.label} type="button"
                 aria-label={item.query} title={item.query} disabled={lookupBusy}
                 onClick={() => selectSuggestion(item)}
@@ -645,7 +685,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                   }
                 }}
                 rows={1}
-                placeholder={isTeacher ? 'Tìm bài hoặc hỏi nội dung…' : 'Em muốn hỏi điều gì?'}
+                placeholder={writingActive ? 'Em kể hoặc viết ở đây…' : isTeacher ? 'Tìm bài hoặc hỏi nội dung…' : 'Em muốn hỏi điều gì?'}
                 className="max-h-24 min-h-11 min-w-0 flex-1 resize-none bg-transparent px-1 py-2.5 text-base text-slate-800 outline-none placeholder:text-slate-400"
                 aria-label="Nhập câu hỏi"
               />

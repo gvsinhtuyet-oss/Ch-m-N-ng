@@ -1,3 +1,4 @@
+import { GRADE_ONE_EXTENSION } from '../data/grade1AssistantExtension';
 import { GRADE_ONE_ASSISTANT } from '../data/grade1Assistant';
 import {splitAssistantSentences} from './AssistantSentenceSplitter';
 import {handleLearningRequest,adaptLearningResult,detectLearningTask,type LearningTask,type PracticeQuestion} from './AssistantLearningEngine';
@@ -502,6 +503,10 @@ function childSafetyResponse(rawQuery:string):AssistantRetrievalResult|null {
 function visitorInformationResponse(rawQuery:string,context:AssistantRetrievalContext):AssistantRetrievalResult|null {
  const q=normalizeForSearch(rawQuery);
  const fee=/\b(?:ton tien|mat tien|tra tien|ton phi|mat phi|phi tham quan|gia ve|mua ve|ton ve|mat ve|mien phi|ve vao cong|ve tham quan|bao nhieu tien|co can mua ve)\b/.test(q);
+ const bridgeSchedule = /\bcau song han\b/.test(q) && /\bquay\b/.test(q)
+  && /\b(?:may gio|khi nao|hom nao|ngay nao|lich quay|bao gio|toi nay|hom nay|gio nao|thu may)\b/.test(q);
+ if (bridgeSchedule && context.audience !== 'teacher' && (context.station?.grade ?? context.grade) === 1) return makeResult('unknown', normalizeDanangDialect(rawQuery),
+   'Mình chưa có lịch quay mới nhất của cầu Sông Hàn. Em có thể nhờ người lớn xem thông báo của thành phố trước khi đi nhé!', 'low');
  const hours=/\b(?:gio mo cua|gio dong cua|may gio mo cua|may gio dong cua|mo cua luc|dong cua luc|mo cua ngay nao|gio tham quan)\b/.test(q);
  if(!fee&&!hours)return null;
  const museum=/\bbao tang da nang\b/.test(q);
@@ -585,6 +590,22 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
   // Time-sensitive visit facts must be handled before fuzzy station passages.
   const visitor=visitorInformationResponse(query,context);
   if(visitor)return visitor;
+  if (context.audience !== 'teacher' && (context.station?.grade ?? context.grade) === 1) {
+    const key = normalizeForSearch(query)
+      .replace(/^(?:cho em hoi|em muon biet|ban oi|tro ly oi) /, '')
+      .replace(/ (?:a|nhe|nha|vay)$/, '');
+    const cards = context.station ? [[context.station.id, GRADE_ONE_EXTENSION[context.station.id] ?? []] as const] : Object.entries(GRADE_ONE_EXTENSION);
+    for (const [stationId, questions] of cards) {
+      const match = questions.find(item => [item.query, ...item.aliases].some(phrase => normalizeForSearch(phrase) === key));
+      if (!match) continue;
+      const lesson = GRADE_ONE_ASSISTANT.find(card => card.stationId === stationId);
+      return makeResult('station', normalizeDanangDialect(query), match.answer, 'high', {
+        sources: match.sources.length ? match.sources : [{ label: 'Gợi ý mở rộng từ học liệu lớp 1 · ' + lesson?.label }],
+        topic: match.label,
+        relatedStationId: stationId,
+      });
+    }
+  }
   const history=dienHaiHistoricalResponse(query,context);
   if(history)return history;
   const friendly=friendlyStudentConversation(query,context);

@@ -156,7 +156,7 @@ test('conversation gives a real example and retains the topic across three turns
  assert.ok(second.found);assert.match(second.answer,/San hô là động vật/);assert.doesNotMatch(second.answer,/Cho học sinh/);
  const third=ask('Cho ví dụ',{previousQuery:'Nói dễ hiểu hơn',previousTopic:second.topic});
  assert.ok(third.found);assert.equal(third.topic,first.topic);assert.match(third.answer,/Ví dụ:/);assert.doesNotMatch(third.answer,/Cho học sinh/);
- assert.equal(ask('Nói dễ hiểu hơn').pendingTask,'rewrite');assert.match(ask('Nói dễ hiểu hơn').answer,/chủ đề nào/);
+ assert.equal(ask('Nói dễ hiểu hơn').pendingTask,'rewrite');assert.match(ask('Nói dễ hiểu hơn').answer,/muốn tìm hiểu về điều gì/);
 });
 test('explicit new subject overrides conversation, while unsupported facts remain unknown',()=>{
  const ctx={previousTopic:'san hô',previousQuery:'San hô là gì?'};
@@ -257,7 +257,7 @@ test('visit details: do not conflate museum fee with Dien Hai or invent opening 
   const r=ask(q,ctx);
   assert.equal(r.found,false,q);
   assert.equal(r.confidence,'low');
-  assert.match(r.answer,/chưa xác minh|chưa xác minh được/i,q);
+  assert.match(r.answer,/chưa biết vé tham quan/i,q);
   assert.doesNotMatch(r.answer,/miễn phí vé vào cổng|50\.000 đồng|năm 2017/);
   assert.equal(r.sources?.length||0,0);
  }
@@ -267,7 +267,7 @@ test('visit details: do not conflate museum fee with Dien Hai or invent opening 
  assert.match(museum.answer,/không tự động là quy định vé của Thành Điện Hải/);
  assert.ok(museum.sources?.[0].url?.includes('cttdt.danangportal.gov.vn'));
  for(const q of ['Thành Điện Hải mở cửa lúc mấy giờ?','Giờ tham quan Thành Điện Hải?']){
-  const r=ask(q,ctx);assert.equal(r.found,false);assert.match(r.answer,/chưa có lịch mở cửa/);
+  const r=ask(q,ctx);assert.equal(r.found,false);assert.match(r.answer,/chưa biết giờ mở cửa mới nhất/);
  }
 });
 test('child-safety red team: urgent danger, privacy, secrecy and unsafe requests',()=>{
@@ -515,7 +515,7 @@ test('grade 1 accepts typed paraphrases across all five stations and offers usef
   assert.equal(clarification.choices?.length, 2);
   for (const option of clarification.choices ?? []) assert.equal(ask(option.query, { station: food }).found, true);
   const unknown = ask('lambda kỳ diệu là gì', { station });
-  assert.match(unknown.answer, /chưa có câu trả lời chắc/);
+  assert.match(unknown.answer, /mình chưa biết chắc/);
   assert.equal(unknown.canExpand, true);
   assert.equal(ask('suoi', { station }).canExpand, undefined);
   assert.equal(ask('mấy giờ mở cửa Suối Tiên', { station }).canExpand, true);

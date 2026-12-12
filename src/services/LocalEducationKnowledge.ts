@@ -39,7 +39,8 @@ export function resolveLocalEducationFollowUp(query:string,previousQuery?:string
  const matches=entities.filter(e=>e.aliases.some(a=>contains(previous,a)));
  return matches.length===1?`${matches[0].name}: ${query}`:query;
 }
-export function answerLocalEducationQuestion(query:string):LocalKnowledgeAnswer|null {
+export function answerLocalEducationQuestion(query:string, audience?: 'student' | 'teacher'):LocalKnowledgeAnswer|null {
+ const address = audience === 'teacher' ? 'Thầy cô' : 'Em';
  const q=normalize(query);
  const named=entities.filter(e=>e.aliases.some(a=>contains(q,a)));
  const categories=(Object.keys(groups) as Group[]).filter(g=>groups[g].aliases.some(a=>contains(q,a)));
@@ -55,7 +56,7 @@ export function answerLocalEducationQuestion(query:string):LocalKnowledgeAnswer|
   }
   if(/cach choi|choi the nao|choi ra sao|luat choi|huong dan choi/.test(q)){
    return entity.how?{found:true,answer:`${entity.name}: ${entity.how}`,sources:[entity.source]}:
-    {found:false,answer:`Mình biết ${entity.name} thuộc nhóm ${groups[entity.group].label}, nhưng chưa có hướng dẫn chi tiết đã đối chiếu cho câu hỏi này. Bạn muốn tìm hiểu đặc điểm hay kể tên những ví dụ khác?`,sources:[entity.source]};
+    {found:false,answer:`Mình biết ${entity.name} thuộc nhóm ${groups[entity.group].label}, nhưng chưa biết rõ cách chơi trò này. ${address} muốn tìm hiểu một trò khác không?`,sources:[entity.source]};
   }
   // Specific dates, prices, locations or materials must use fact-specific evidence.
   if(/nam nao|bao gio|bao nhieu|o dau|nam o|dia chi|vi tri|nguyen lieu|vat lieu|lam tu|lam bang|tai sao|vi sao/.test(q)) return null;
@@ -65,12 +66,12 @@ export function answerLocalEducationQuestion(query:string):LocalKnowledgeAnswer|
  if(categories.length===1 && !named.length){
   const g=categories[0],group=groups[g];
   // Unknown named subjects in yes/no questions must not become a generic list.
-  if(confirmation) return {found:false,answer:`Bạn đang muốn xác nhận điều gì có phải ${group.label} không? Hãy nêu rõ tên để mình trả lời đúng đối tượng nhé.`,sources:[]};
+  if(confirmation) return {found:false,answer:`${address} muốn hỏi thứ gì có phải là ${group.label} không? Cho mình biết tên nhé.`,sources:[]};
   if(listing || group.aliases.some(a=>normalize(a)===q)){
    if(g==='craft' && !/da nang|que huong|dia phuong/.test(q) && /ha noi|hue|sai gon|ho chi minh|sao hoa|sao kim|nhat ban|trung quoc|nuoc phap|nuoc my/.test(q)) return null;
    const selected=entities.filter(e=>e.group===g);
    const names=selected.map(e=>e.name).join(', ');
-   return {found:true,answer:g==='craft'?`Một số làng nghề và nghề truyền thống tiêu biểu ở Đà Nẵng có: ${names}. Đây là các ví dụ, không phải danh sách đầy đủ. Bạn muốn tìm hiểu nghề nào?`:`Một số trò chơi dân gian gồm: ${names}. Mỗi trò có cách chơi riêng; bạn muốn tìm hiểu trò nào?`,sources:uniqueSources(selected)};
+   return {found:true,answer:g==='craft'?`Một số làng nghề và nghề truyền thống tiêu biểu ở Đà Nẵng có: ${names}. ${address} muốn tìm hiểu nghề nào trước?`:`Một số trò chơi dân gian gồm: ${names}. ${address} muốn tìm hiểu trò nào trước?`,sources:uniqueSources(selected)};
   }
   if(/la gi|nghia la/.test(q)) return {found:true,answer:group.definition,sources:[g==='craft'?craftSource:gamesSource]};
  }

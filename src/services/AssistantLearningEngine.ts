@@ -47,9 +47,11 @@ const cardsIn=(query:string)=>{
 const result=(query:string,answer:string,card?:typeof knowledge[number],task:LearningTask='knowledge'):LearningResult=>({
   found:true,layer:'common',confidence:'high',answer,normalizedQuery:query,topic:card?.term,task,sources:card?[card.source]:[],
 });
-const clarify=(query:string,task:LearningTask):LearningResult=>({
+const clarify=(query:string,task:LearningTask,audience?:LearningContext['audience']):LearningResult=>({
   found:true,layer:'common',confidence:'low',normalizedQuery:query,task,pendingTask:task,
-  answer:'Bạn muốn thực hiện yêu cầu này về chủ đề nào? Hãy nêu tên, ví dụ: san hô, Hội An, làng nghề; hoặc mở một bài học rồi hỏi lại.',
+  answer:audience==='teacher'
+    ? 'Thầy cô muốn tìm hiểu chủ đề nào? Có thể nêu tên chủ đề hoặc mở bài học rồi hỏi lại.'
+    : 'Em muốn tìm hiểu về điều gì? Em có thể nói tên, như Hội An hay san hô, hoặc mở bài đang học rồi hỏi mình nhé.',
 });
 const profileFor=(id:string)=>profiles.find(profile=>profile.id===id);
 export function resolveLearningTopic(query:string,context:LearningContext={}) {
@@ -154,12 +156,12 @@ export function handleLearningRequest(query:string,context:LearningContext={}):L
     return null;
   }
   const requestedCount=readRequestedCount(q);
-  if(task==='questions'&&requestedCount!==undefined&&(requestedCount<1||requestedCount>5))return {...clarify(query,task),pendingTask:undefined,answer:'Mỗi lượt tôi có thể soạn từ 1 đến 5 câu hỏi có căn cứ. Bạn hãy yêu cầu tối đa 5 câu, rồi tiếp tục ở lượt sau.'};
+  if(task==='questions'&&requestedCount!==undefined&&(requestedCount<1||requestedCount>5))return {...clarify(query,task,context.audience),pendingTask:undefined,answer:'Mỗi lượt tôi có thể soạn từ 1 đến 5 câu hỏi có căn cứ. Bạn hãy yêu cầu tối đa 5 câu, rồi tiếp tục ở lượt sau.'};
   const requestedMinutes=Number(q.match(/\b(\d+)\s*phut\b/)?.[1]||5);
-  if(task==='activity'&&(requestedMinutes<3||requestedMinutes>20))return {...clarify(query,task),pendingTask:undefined,answer:'Khung hoạt động hiện hỗ trợ từ 3 đến 20 phút. Bạn hãy chọn thời lượng trong khoảng này để tôi phân bổ đủ bước và kiểm tra cuối hoạt động.'};
+  if(task==='activity'&&(requestedMinutes<3||requestedMinutes>20))return {...clarify(query,task,context.audience),pendingTask:undefined,answer:'Khung hoạt động hiện hỗ trợ từ 3 đến 20 phút. Bạn hãy chọn thời lượng trong khoảng này để tôi phân bổ đủ bước và kiểm tra cuối hoạt động.'};
   const named=task==='comparison'?(()=>{const direct=knowledge.filter(card=>contains(q,card.term));return direct.length===2?direct:cardsIn(query);})():cardsIn(query);
   if(task==='comparison'){
-    if(named.length!==2)return clarify(query,task);
+    if(named.length!==2)return clarify(query,task,context.audience);
     const [a,b]=named;
     const key=[a.id,b.id].sort().join('|');
     const distinctions:Record<string,string>={
@@ -173,7 +175,7 @@ export function handleLearningRequest(query:string,context:LearningContext={}):L
   const card=resolveLearningTopic(query,context),profile=card&&profileFor(card.id);
   if(!card||!profile){
     const material=stationMaterial(query,context);
-    if(!material)return clarify(query,task);
+    if(!material)return clarify(query,task,context.audience);
     const sentences=splitAssistantSentences(material.answer).filter(Boolean);
     if(task==='rewrite')return {...result(query,sentences.slice(0,2).join(' '),undefined,task),topic:material.topic,sources:material.sources};
     if(task==='practice')return {...result(query,`Em hãy nêu một điều đã biết về ${material.topic}.`,undefined,task),topic:material.topic,sources:material.sources,practice:{id:material.id,topicId:material.id,topic:material.topic,question:`Em hãy nêu một điều đã biết về ${material.topic}.`,answer:sentences.slice(0,2).join(' '),explanation:'Đối chiếu câu trả lời với học liệu; phần tự đối chiếu này không được chấm điểm tự động.'}};
@@ -206,8 +208,8 @@ export function handleLearningRequest(query:string,context:LearningContext={}):L
       {question:profile.applicationQuestion,answer:profile.applicationAnswer,hint:'Em chọn cách làm hoặc cách giải thích, rồi nói vì sao mình chọn.'},
     ];
     const prompt=prompts[sequence];
-    const practice:PracticeQuestion={id:card.id+'-practice-'+sequence,topicId:card.id,topic:card.term,...prompt,explanation:'Em đối chiếu ý chính; không cần giống từng chữ. Nếu còn phân vân, hãy nhờ thầy cô góp ý.',sequence};
-    return {...result(query,'Em thử trả lời câu dưới đây trước khi xem phản hồi nhé.',card,task),practice};
+    const practice:PracticeQuestion={id:card.id+'-practice-'+sequence,topicId:card.id,topic:card.term,...prompt,explanation:'Em xem câu mình viết có đủ ý chính chưa nhé. Nếu còn phân vân, em có thể hỏi thầy cô.',sequence};
+    return {...result(query,'Em thử trả lời bằng lời của mình, rồi cùng xem gợi ý nhé!',card,task),practice};
   }
   if(task==='questions'){
     const count=requestedCount??3;

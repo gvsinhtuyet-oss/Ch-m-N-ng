@@ -94,7 +94,7 @@ test('10 - câu ngoài kho kiến thức phải từ chối đoán', () => {
   const result = retrieveDanangAssistantAnswer('Mặt trời cách Trái Đất bao xa?');
   assert.equal(result.layer, 'unknown');
   assert.equal(result.found, false);
-  assert.match(result.answer, /chưa tìm thấy thông tin đã được kiểm duyệt/i);
+  assert.match(result.answer, /mình chưa biết chắc/i);
 });
 
 test('11 - gợi ý nhanh thay đổi theo trạm Hội An', () => {
@@ -221,4 +221,14 @@ test('25 - preserving hometown question provides actions', () => {
   const result = retrieveDanangAssistantAnswer('Em có thể làm gì để giữ gìn vẻ đẹp quê hương?');
   assert.equal(result.found,true);
   assert.match(result.answer,/bỏ rác|vệ sinh/);
+});
+
+
+test('student fallback uses a friendly next step across all five grades', () => {
+  for (const grade of [1, 2, 3, 4, 5]) {
+    const answer = retrieveDanangAssistantAnswer('lambda kỳ diệu là gì', { grade, audience: 'student' });
+    assert.equal(answer.found, false);
+    assert.match(answer.answer, /mình chưa biết chắc/i);
+    assert.match(answer.answer, /Em/);
+  }
 });

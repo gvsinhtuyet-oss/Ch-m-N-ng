@@ -74,9 +74,9 @@ interface ChatMessage {
 }
 
 const WELCOME =
-  'Chào em! Mình là Trợ lý khám phá nè. Em muốn kể chuyện hay cùng mình tìm hiểu điều gì hôm nay? 😊';
+  'Chào em! Mình là Trợ lý Khám phá. Hôm nay em muốn tìm hiểu điều gì?';
 
-const STUDENT_EXPANSION_NOTICE = 'Kho kiến thức không giới hạn lượt. Lớp 1 chưa dùng AI trực tuyến.';
+const STUDENT_EXPANSION_NOTICE = 'Em có thể hỏi bao nhiêu câu cũng được trong kho kiến thức. Lớp 1 chưa dùng AI trực tuyến.';
 
 export function assistantAiLimitNotice(status: number, error?: unknown) {
   if (status !== 429) return null;
@@ -183,7 +183,9 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
   const gradeOneWelcome = gradeOneChallenge ? stationGuide?.challenge ?? 'Em đang ở chặng Thử thách. Mình sẽ giúp em nhớ lại chỗ cần quan sát.'
     : station ? gradeOneStationWelcome(station.id, station.titleVi)
     : GRADE_ONE_PAGE_INTROS[studentPage ?? 'student-journey'];
-  const welcome = gradeOne ? gradeOneWelcome : isAdmin ? isExperienceMode()?'Chào anh/chị! Mình hỗ trợ báo cáo số liệu giả định, xem kết quả lớp và kiểm định chatbot trong không gian trải nghiệm.':'Chào anh/chị! Mình có thể giúp tìm các mục quản trị, kiểm định trợ lý và xem báo cáo đã xác thực.' : isTeacher ? 'Chào thầy/cô! Em hỗ trợ tìm học liệu và gợi ý hoạt động dạy học.' : WELCOME;
+  const welcome = gradeOne ? gradeOneWelcome : isAdmin ? isExperienceMode()?'Chào anh/chị! Mình hỗ trợ báo cáo số liệu giả định, xem kết quả lớp và kiểm định chatbot trong không gian trải nghiệm.':'Chào anh/chị! Mình có thể giúp tìm các mục quản trị, kiểm định trợ lý và xem báo cáo đã xác thực.' : isTeacher ? 'Chào thầy/cô! Em hỗ trợ tìm học liệu và gợi ý hoạt động dạy học.' : station
+    ? `Chào em! Mình cùng khám phá **${station.titleVi}** nhé. Em muốn hỏi điều gì trong bài?`
+    : WELCOME;
   const [open, setOpen] = useState(false);
   // Header/station shortcuts can be tapped before this lazy-loaded module mounts.
   // The parent keeps the request ID, so the first tap is not lost on slow networks.
@@ -474,7 +476,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
         id: `a-${Date.now()}`,
         role: 'assistant',
         text: result.canExpand && !extensionVisible
-          ? `${result.answer} Em có thể bấm **Mở rộng** để xem thêm câu hỏi về trạm này.`
+          ? `${result.answer} Em bấm **Mở rộng** để xem mình có thể cùng tìm hiểu gì nữa nhé!`
           : result.answer,
         choices: result.choices,
         canExpand: result.canExpand,
@@ -482,10 +484,13 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
         task:result.task,practice:result.practice,pendingTask:result.pendingTask,topic:result.topic, found:result.found, sources: result.sources, teachingExample: result.teachingExample, followUp: result.followUp,
       });
     } catch {
+      const canRetry = !isTeacher && stage !== 2 && maskStudentPrivateQuestion(question) === question;
       append({
         id: `error-${Date.now()}`, role: 'assistant',
-        text: gradeOne ? 'Mình chưa mở được câu trả lời. Em bấm Thử lại nhé.' : 'Mình chưa đọc được nội dung này. Bạn thử hỏi lại hoặc chọn một câu hỏi gợi ý nhé!',
-        choices: gradeOne && !gradeOneChallenge && maskStudentPrivateQuestion(question) === question
+        text: isTeacher ? 'Chưa tải được câu trả lời. Thầy cô có thể hỏi lại hoặc chọn một câu gợi ý.'
+          : canRetry ? 'Câu trả lời chưa hiện lên. Em bấm **Thử lại** nhé!'
+          : 'Câu trả lời chưa hiện lên. Em thử chọn một câu gợi ý nhé!',
+        choices: canRetry
           ? [{ label: 'Thử lại', query: question }] : undefined,
       });
     } finally {
@@ -689,7 +694,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                     ) : null}
                     {message.ai && <p className="mt-2 text-[11px] text-amber-800">AI tham khảo</p>}
                     {isTeacher&&(message.teachingExample||message.followUp)&&<details className="mt-2 border-t border-slate-100 pt-2 text-sm"><summary className="cursor-pointer py-1 text-xs font-semibold text-sky-800">Gợi ý dạy học</summary>{message.teachingExample&&<p className="mt-2">{message.teachingExample}</p>}{message.followUp&&<p className="mt-2">Hỏi thêm: {message.followUp}</p>}</details>}
-                    {!isTeacher&&message.followUp && <p className="mt-2"><strong>{isTeacher?'Hỏi thêm học sinh: ':'Em thử nghĩ thêm: '}</strong>{message.followUp}</p>}
+                    {!isTeacher&&message.followUp && <p className="mt-2"><strong>Em thử nghĩ thêm nhé. </strong>{message.followUp}</p>}
                     {message.sources?.map(source => <p key={source.label} className="mt-2 text-[11px] leading-4 text-sky-800">{source.url ? <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline">Nguồn: {source.label}</a> : source.label}</p>)}
                     {message.role === 'assistant' && message.relatedStationTitle && (
                       <div className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-2.5 py-1 text-[10px] font-bold text-amber-800 ring-1 ring-amber-200">

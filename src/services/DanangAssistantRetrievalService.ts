@@ -123,7 +123,7 @@ const DEICTIC_PATTERNS = [
 ];
 
 const UNKNOWN_RESPONSE =
-  'Mình chưa tìm thấy thông tin đã được kiểm duyệt cho câu hỏi này 😊 Bạn thử hỏi về địa danh, lịch sử, địa lý, văn hóa, từ khó hoặc nội dung của trạm đang khám phá nhé!';
+  'Mình chưa biết chắc câu này. Em thử hỏi một điều khác trong bài nhé!';
 
 const removeDiacritics = (value: string) =>
   value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
@@ -392,11 +392,11 @@ function retrieveCoreAnswer(
         relatedStationId: target.station.id, relatedStationTitle: target.station.titleVi,
       });
     return makeResult('unknown', normalizedQuery,
-      `Mình đã tìm thấy học liệu về **${target.hotspot.titleVi.replace(/^\d+\.\s*/, '')}**, nhưng chưa có thông tin đủ rõ để trả lời ý này. Bạn có thể hỏi cô giáo hoặc chọn câu hỏi về đặc điểm của điểm đến nhé!`, 'low');
+      `Mình biết một vài điều về **${target.hotspot.titleVi.replace(/^\d+\.\s*/, '')}**, nhưng chưa biết chắc điều em vừa hỏi. Em muốn tìm hiểu thêm về nơi này không?`, 'low');
   }
   // Quiz options are never a knowledge source; similar wording is not factual evidence.
   return makeResult('unknown', normalizedQuery, UNKNOWN_RESPONSE +
-    (usesDeicticReference(query) && !context.hotspot ? ' Bạn đang muốn hỏi về điểm đến nào?' : ''), 'low');
+    (usesDeicticReference(query) && !context.hotspot ? ' Em muốn hỏi về nơi nào?' : ''), 'low');
 }
 
 // Conversational composition uses reviewed facts, never question options or invented facts.
@@ -523,8 +523,8 @@ function visitorInformationResponse(rawQuery:string,context:AssistantRetrievalCo
  }
  return makeResult('unknown',normalizeDanangDialect(rawQuery),
   hours
-   ?'Em muốn biết giờ tham quan '+subject+' đúng không? Mình chưa có lịch mở cửa hiện hành đã xác minh, nên không muốn đoán sai. Em hãy nhờ thầy cô hoặc người lớn kiểm tra thông báo chính thức trước khi đến nhé!'
-   :'Em hỏi vào '+subject+' có phải mua vé không, đúng không? Mình chưa xác minh được chính sách vé vào **riêng địa điểm này** ở thời điểm hiện tại, nên không dám nói chắc là miễn phí hay có thu phí. Em hãy nhờ thầy cô hoặc người lớn kiểm tra thông báo của nơi quản lý trước khi đi nhé!','low');
+   ?'Em muốn biết giờ tham quan '+subject+' đúng không? Mình chưa biết giờ mở cửa mới nhất. Em nhờ người lớn xem thông báo của nơi đó trước khi đi nhé!'
+   :'Em hỏi vào '+subject+' có phải mua vé không, đúng không? Mình chưa biết vé tham quan ở đây hiện tính thế nào. Em nhờ người lớn xem thông báo của nơi đó trước khi đi nhé!','low');
 }
 function dienHaiHistoricalResponse(rawQuery:string,context:AssistantRetrievalContext):AssistantRetrievalResult|null {
  const q=normalizeForSearch(rawQuery), previous=normalizeForSearch(context.previousTopic||'');
@@ -598,7 +598,7 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
     const found = results.every(result => result.found);
     return makeResult(found ? 'common' : 'unknown', normalizeDanangDialect(query),
       results.map((result, index) => `**${parts[index]}?**\n${result.answer}`).join('\n\n')
-        + (parts.length > 3 ? '\n\nBạn tách các ý còn lại thành lượt tiếp theo nhé.' : ''),
+        + (parts.length > 3 ? '\n\nEm gửi từng câu còn lại để mình cùng tìm hiểu nhé.' : ''),
       found ? 'medium' : 'low', {
         sources: [...new Map(results.flatMap(result => result.sources || []).map(source => [source.url || source.label, source])).values()],
         topic: previousTopic,
@@ -663,8 +663,8 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
   return {
     ...result,
     answer: choices.length
-      ? 'Mình chưa có câu trả lời chắc cho câu này.'
-      : 'Mình chưa tìm được câu trả lời chắc. Em muốn mở một trạm trong danh sách hay thử hỏi về một điều khác?',
+      ? 'Câu này mình chưa biết chắc.'
+      : 'Câu này mình chưa biết chắc. Em chọn một trạm để khám phá hoặc hỏi mình điều khác nhé.',
     choices,
     canExpand: Boolean(context.station && choices.length),
   };
@@ -732,13 +732,13 @@ function retrieveSingleAnswer(rawQuery: string, context: AssistantRetrievalConte
       followUp: teacher ? best.followUp : undefined,
     });
   } else {
-    const local = answerLocalEducationQuestion(cleanQuery);
+    const local = answerLocalEducationQuestion(cleanQuery, context.audience);
     if (local) return makeResult(local.found ? 'common' : 'unknown', normalizeDanangDialect(query), local.answer, local.found ? 'high' : 'low', { sources: local.sources });
     // A known subject with an unsupported requested fact must not fall through
     // to an incidental station passage mentioning the same noun.
     if(topicCards(cleanQuery).length && ['history','quantity','actor'].includes(intent)) {
       return makeResult('unknown',normalizeDanangDialect(query),
-        'Mình nhận ra chủ đề bạn hỏi, nhưng chưa có nguồn đủ rõ cho thông tin cụ thể này. Bạn muốn hỏi về đặc điểm hoặc xem ví dụ dễ hiểu của chủ đề đó không?','low');
+        'Mình biết chủ đề em hỏi, nhưng chưa biết chắc chi tiết này. Em muốn nghe một ví dụ về chủ đề đó không?','low');
     }
     const wantsExplanation = /^(?:(?:cô|thầy|hãy|giúp tôi|giúp mình)\s+)?(?:giải thích|giải nghĩa|cho ví dụ về)/i.test(query);
     const coreQuery = wantsExplanation && questionIntent(cleanQuery) === 'feature' ? `${cleanQuery} là gì?` : cleanQuery || query;

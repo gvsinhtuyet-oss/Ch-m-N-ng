@@ -299,7 +299,7 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
           <strong className="text-sm text-slate-900">Điểm chạm đề xuất</strong>
           {resources.length?<ul className="mt-2 space-y-1 text-sm">{resources.map(item=>
             <li key={item.station.id+item.hotspot.id}>• {item.station.titleVi} · {item.hotspot.titleVi}
-              <span className="ml-1 text-xs text-slate-600">({item.reason})</span>
+              <span className="ml-1 text-xs text-slate-600">({included?'Giáo viên đã xác nhận':item.reason})</span>
             </li>)}</ul>:<p className="mt-1 text-xs text-slate-600">Không có điểm chạm đủ căn cứ. Không tự liên kết ngẫu nhiên.</p>}
         </div>
         {reviewGddpTextbookAddress(chosen).source&&<a href={reviewGddpTextbookAddress(chosen).source||undefined}
@@ -344,7 +344,7 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
           <button type="button" className={mainButton} onClick={()=>{
             if(plan.records.length&&!window.confirm('Thay '+plan.records.length+' bài đang chỉnh bằng '+pendingImport.records.length+' bài vừa nhập? Hãy tải bản sao trước khi tiếp tục.'))return;
             edit({records:pendingImport.records});setPendingImport(null);setExpandedId('');
-            setNotice('Đã nhập bảng. Hãy rà soát môn, tên bài, yêu cầu cần đạt và liên kết học liệu.');
+            setNotice('Đã nhập bảng. Chọn “Duyệt học liệu” ở từng bài để xem và xác nhận điểm khám phá phù hợp.');
           }}>Dùng bảng đã xem</button>
           <button type="button" className={outlineButton} onClick={()=>setPendingImport(null)}>Hủy nhập</button>
         </div>
@@ -356,16 +356,22 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
       <div className="space-y-3">
         {plan.records.map((r,index)=>{
           const open=expandedId===r.id;
-          const candidates=matchGddpResources(r,allStationsInCurrentGrade);
-          const checked=(r.resourceLinks||[]).length;
+          const confirmedResources=r.resourceLinks?.length ? matchGddpResources(r,allStationsInCurrentGrade) : [];
+          const suggestedResources=matchGddpResources({...r,resourceLinks:[]},allStationsInCurrentGrade);
+          const candidates=[...confirmedResources,...suggestedResources.filter(item=>!confirmedResources.some(confirmed=>
+            confirmed.station.id===item.station.id&&confirmed.hotspot.id===item.hotspot.id))];
+          const checkedLabel=confirmedResources.length ? confirmedResources.length+' đã xác nhận' : 'Chưa xác nhận';
           return <article key={r.id} className="rounded-2xl border border-slate-200 bg-white shadow-sm">
             <div className="flex flex-wrap items-center gap-2 p-3 sm:p-4">
               <button type="button" className="min-w-0 flex-1 text-left" onClick={()=>setExpandedId(open?'':r.id)}
                 aria-expanded={open}>
                 <span className="block text-sm font-black text-blue-950">{index+1}. {r.lesson||'Bài chưa đặt tên'}</span>
-                <span className="mt-1 block text-xs text-slate-600">{r.subject||'Chưa chọn môn'} · {r.week||'Chưa xếp tuần'} · {checked} điểm chạm</span>
+                <span className="mt-1 block text-xs text-slate-600">{r.subject||'Chưa chọn môn'} · {r.week||'Chưa xếp tuần'} · {checkedLabel}</span>
               </button>
-              {r.lesson.trim() && <QuickLessonPlanButton record={r} resources={candidates} year={plan.year} school={plan.school} book={plan.book || DEFAULT_BOOK} />}
+              {r.lesson.trim() && <QuickLessonPlanButton record={r} resources={confirmedResources} year={plan.year} school={plan.school} book={plan.book || DEFAULT_BOOK} />}
+              <button type="button" className={outlineButton} aria-expanded={open} onClick={()=>setExpandedId(open?'':r.id)}>
+                Duyệt học liệu{candidates.length>0?' ('+candidates.length+')':''}
+              </button>
               <button type="button" className={outlineButton} onClick={()=>{setTeachId(r.id);setExpandedId('');}}>Dạy bài này</button>
               <details className="relative">
                 <summary className="cursor-pointer list-none rounded-xl border px-3 py-3 text-sm font-semibold" aria-label="Tùy chọn bài">•••</summary>
@@ -374,18 +380,9 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
               </details>
             </div>
             {open&&<div className="space-y-3 border-t border-slate-100 bg-slate-50/70 p-3 sm:p-4">
-              <div className="grid gap-3 sm:grid-cols-2">
-                {recordFields.map(({key,label,rows})=><label key={key} className={'text-sm font-semibold '+(rows===3?'sm:col-span-2':'')}>
-                  {label}<textarea className={field+' mt-1 font-normal'} rows={rows} maxLength={key==='content'?10000:3000}
-                    value={r[key]||''} onChange={e=>edit({records:plan.records.map(row=>row.id===r.id
-                      ?{...row,[key]:e.target.value,
-                        ...(key==='lesson'||key==='content'||key==='subject'?{resourceLinks:[]}:{}),
-                      }:row)})}/>
-                </label>)}
-              </div>
               <div className="rounded-xl border border-emerald-100 bg-white p-3">
-                <h4 className="font-bold text-emerald-900">Liên kết điểm khám phá (chọn sau khi đối chiếu)</h4>
-                <p className="mt-1 text-xs text-slate-600">Chỉ hiển thị điểm khớp nội dung hoặc đã gắn từ nguồn. Không tự xác nhận thay giáo viên.</p>
+                <h4 className="font-bold text-emerald-900">Duyệt điểm khám phá cho bài này</h4>
+                <p className="mt-1 text-xs text-slate-600">Gợi ý dựa trên tên bài và nội dung GDĐP trong kế hoạch riêng. Tích chọn những điểm thầy cô đã đối chiếu để dùng khi dạy.</p>
                 {candidates.length?<div className="mt-3 space-y-2">{candidates.slice(0,10).map(item=>{
                   const included=(r.resourceLinks||[]).some(link=>link.stationId===item.station.id&&link.hotspotId===item.hotspot.id);
                   return <label key={item.station.id+':'+item.hotspot.id} className="flex min-h-10 items-start gap-2 text-sm">
@@ -394,9 +391,18 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
                         ?[...(row.resourceLinks||[]),{stationId:item.station.id,hotspotId:item.hotspot.id}]
                         :(row.resourceLinks||[]).filter(link=>link.stationId!==item.station.id||link.hotspotId!==item.hotspot.id)
                     })})}/>
-                    <span>{item.station.titleVi} · {item.hotspot.titleVi}<span className="ml-1 text-xs text-slate-500">({item.reason})</span></span>
+                    <span>{item.station.titleVi} · {item.hotspot.titleVi}<span className="ml-1 text-xs text-slate-500">({included?'Giáo viên đã xác nhận':item.reason})</span></span>
                   </label>;
-                })}</div>:<p className="mt-2 text-sm text-amber-900">Không có đề xuất đủ căn cứ. Có thể tự chọn một trạm trong Danh mục 25 trạm sau khi đối chiếu.</p>}
+                })}</div>:<p className="mt-2 text-sm text-amber-900">Chưa tìm thấy học liệu đủ khớp. Nếu cần chọn thủ công, mở Dạy bài này → Soạn nâng cao → Chọn thủ công từ Chặng 1.</p>}
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {recordFields.map(({key,label,rows})=><label key={key} className={'text-sm font-semibold '+(rows===3?'sm:col-span-2':'')}>
+                  {label}<textarea className={field+' mt-1 font-normal'} rows={rows} maxLength={key==='content'?10000:3000}
+                    value={r[key]||''} onChange={e=>edit({records:plan.records.map(row=>row.id===r.id
+                      ?{...row,[key]:e.target.value,
+                        ...(key==='lesson'||key==='content'||key==='subject'?{resourceLinks:[]}:{}),
+                      }:row)})}/>
+                </label>)}
               </div>
             </div>}
           </article>;

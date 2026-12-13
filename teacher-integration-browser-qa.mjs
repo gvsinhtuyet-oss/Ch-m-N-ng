@@ -13,7 +13,7 @@ const browser=await puppeteer.launch({executablePath:chrome,headless:true,args:[
 
 const auditResults=[];
 const fixtureHeaders=['Môn học','Tên bài','Nội dung tích hợp'];
-const fixtureRow=['TNXH','Bài nhập để kiểm thử','Nội dung thử cục bộ, giáo viên cần đối chiếu'];
+const fixtureRow=['TNXH','Bài nhập để kiểm thử','Tìm hiểu danh tướng Nguyễn Văn Thoại và chia sẻ điều em nhớ.'];
 const fixtureBook=new ExcelJS.Workbook();fixtureBook.addWorksheet('Thông tin').addRow(['Bản kiểm thử']);fixtureBook.addWorksheet('Kế hoạch').addRows([fixtureHeaders,fixtureRow]);
 const excelFixture=resolve('teacher-plan-qa/kiem-thu-nhap.xlsx');await fixtureBook.xlsx.writeFile(excelFixture);
 const wordFixture=resolve('teacher-plan-qa/kiem-thu-nhap.docx');
@@ -128,7 +128,7 @@ try{
       button.click();
     });
     await page.waitForFunction(()=>document.body.textContent?.includes('Đã đối chiếu tên bài SGK'),{timeout:10000});
-    await clickButton(page,'Thêm vào kế hoạch để duyệt');
+    await clickButton(page,'Thêm vào kế hoạch');
     await page.waitForFunction(()=>document.body.textContent?.includes('Bảng kế hoạch tích hợp'),{timeout:10000});
     const draft=await page.evaluate(()=>{
       const lib=JSON.parse(localStorage.getItem('cham-teacher-integration-drafts-v2:teacher-demo')||'{}');
@@ -146,11 +146,30 @@ try{
     // Both import types must preview without replacing the current plan.
     for(const path of [excelFixture,wordFixture]){
       const before=await page.evaluate(()=>JSON.parse(localStorage.getItem('cham-teacher-integration-drafts-v2:teacher-demo'))['2026-2027|2'].records.length);
-      const input=await page.$('input[type="file"][accept=".docx,.xlsx"]');assert.ok(input);await input.uploadFile(path);
+      const input=await page.$('input[type="file"][accept*=".xlsx"]');assert.ok(input);await input.uploadFile(path);
       await page.waitForFunction(()=>document.body.textContent.includes('Xem trước dữ liệu nhập:'),{timeout:15000});
       assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('cham-teacher-integration-drafts-v2:teacher-demo'))['2026-2027|2'].records.length),before,'Preview must not replace a saved draft');
       await clickButton(page,'Hủy nhập');
     }
+    // An imported private lesson can find and confirm a same-grade resource.
+    const privateInput=await page.$('input[type="file"][accept*=".xlsx"]');
+    await privateInput.uploadFile(excelFixture);
+    await page.waitForFunction(()=>document.body.textContent.includes('Xem trước dữ liệu nhập:'));
+    page.once('dialog',dialog=>void dialog.accept());
+    await clickButton(page,'Dùng bảng đã xem');
+    await clickButton(page,'Duyệt học liệu');
+    await page.waitForFunction(()=>[...document.querySelectorAll('label')].some(label=>
+      label.textContent.includes('Danh tướng Nguyễn Văn Thoại')&&label.querySelector('input[type=checkbox]')));
+    await page.evaluate(()=>{
+      const label=[...document.querySelectorAll('label')].find(element=>
+        element.textContent.includes('Danh tướng Nguyễn Văn Thoại')&&element.querySelector('input[type=checkbox]'));
+      label.querySelector('input[type=checkbox]').click();
+    });
+    await page.waitForFunction(()=>JSON.parse(localStorage.getItem('cham-teacher-integration-drafts-v2:teacher-demo')||'{}')
+      ['2026-2027|2']?.records[0]?.resourceLinks?.some(link=>link.hotspotId==='g2s3-thoai'));
+    await clickButton(page,'Dạy bài này');
+    await page.waitForFunction(()=>document.body.textContent.includes('Dạy bài đã chọn'));
+
     const downloads=resolve('teacher-plan-qa/downloads-'+device);mkdirSync(downloads,{recursive:true});
     const client=await page.target().createCDPSession();await client.send('Page.setDownloadBehavior',{behavior:'allow',downloadPath:downloads});
     await clickButton(page,'Tải Excel');await waitDownload(downloads,'.xlsx');

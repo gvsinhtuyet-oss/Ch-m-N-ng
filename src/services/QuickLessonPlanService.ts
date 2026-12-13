@@ -86,13 +86,17 @@ export function missingQuickPlan(plan: QuickPlan, full: boolean) {
 
 export async function quickLessonPlanDocx(record: GddpRecord, plan: QuickPlan, full: boolean) {
   if (missingQuickPlan(plan, full).length) throw new Error('Bản soạn còn nội dung cần bổ sung.');
-  const {Document, Packer, Paragraph, Table, TableRow, TableCell, TextRun, WidthType, AlignmentType} = await import('docx');
-  const lines = (text: string) => text.split('\n').filter(line => line.trim()).map(line => new Paragraph({text: line, spacing: {after: 65}}));
-  const bold = (text: string) => new Paragraph({children: [new TextRun({text, bold: true})], keepNext: true, spacing: {before: 90, after: 65}});
-  const table = (teacher: string, student: string) => new Table({width: {size: 100, type: WidthType.PERCENTAGE}, rows: [
-    new TableRow({tableHeader: true, children: ['Hoạt động của giáo viên', 'Hoạt động của học sinh'].map(text => new TableCell({children: [bold(text)]}))}),
-    new TableRow({children: [teacher, student].map(text => new TableCell({children: lines(text)}))}),
-  ]});
+  const {Document, Packer, Paragraph, Table, TableRow, TableCell, TextRun, WidthType, AlignmentType, TableLayoutType} = await import('docx');
+  const lines = (text: string) => text.split('\n').filter(line => line.trim()).map(line => new Paragraph({text: line, spacing: {after: full ? 65 : 45}}));
+  const bold = (text: string) => new Paragraph({children: [new TextRun({text, bold: true})], keepNext: true, spacing: {before: full ? 90 : 55, after: full ? 65 : 40}});
+  const columnWidth = {size: 4535, type: WidthType.DXA};
+  const table = (teacher: string, student: string) => new Table({
+    width: {size: 9070, type: WidthType.DXA}, layout: TableLayoutType.FIXED, columnWidths: [4535, 4535],
+    rows: [
+      new TableRow({tableHeader: true, children: ['Hoạt động của giáo viên', 'Hoạt động của học sinh'].map(text => new TableCell({width: columnWidth, children: [bold(text)]}))}),
+      new TableRow({children: [teacher, student].map(text => new TableCell({width: columnWidth, children: lines(text)}))}),
+    ],
+  });
   const integration = plan.integration;
   const teaching = [
     bold('Hoạt động GDĐP · 5 phút'), ...lines(!full && record.activity ? 'Vị trí dự kiến: ' + record.activity.replace(/\s*\n\s*/g, ' / ') : ''),
@@ -101,7 +105,7 @@ export async function quickLessonPlanDocx(record: GddpRecord, plan: QuickPlan, f
   ];
   const subject = [bold(`Hoạt động môn học · ${plan.minutes - 5} phút`), table(plan.subjectTeacher, plan.subjectStudent)];
   return Packer.toBlob(new Document({
-    styles: {default: {document: {run: {font: 'Times New Roman', size: 26}, paragraph: {spacing: {line: 265}}}}},
+    styles: {default: {document: {run: {font: 'Times New Roman', size: full ? 26 : 24}, paragraph: {spacing: {line: full ? 265 : 245}}}}},
     sections: [{properties: {page: {size: {width: 11906, height: 16838}, margin: {top: 1134, bottom: 1134, left: 1701, right: 1134}}},
       children: [
         new Paragraph({alignment: AlignmentType.CENTER, children: [new TextRun({text: full ? 'KẾ HOẠCH BÀI DẠY' : 'HOẠT ĐỘNG TÍCH HỢP GIÁO DỤC ĐỊA PHƯƠNG', bold: true, size: 28})], spacing: {after: 140}}),

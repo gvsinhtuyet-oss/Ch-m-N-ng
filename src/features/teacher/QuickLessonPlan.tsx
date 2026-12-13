@@ -142,7 +142,7 @@ function QuickLessonPlanDialog({record, resources, year, school, book, close}: P
         {full && <section className="space-y-3 rounded-xl border bg-white p-3">
           <h4 className="font-bold">Phần môn học</h4>
           {field('subjectOutcomes', 'Dán yêu cầu cần đạt của môn học', 3)}
-          <details open={!plan.subjectTeacher || !plan.subjectStudent} className="space-y-2">
+          <details open className="space-y-2">
             <summary className="cursor-pointer text-sm font-semibold">Tiến trình tiết chính</summary>
             {field('subjectMaterials', 'Đồ dùng của môn học', 2)}
             <div className="grid gap-2 sm:grid-cols-2">{field('subjectTeacher','Hoạt động của giáo viên trong môn học', 4)}{field('subjectStudent','Hoạt động của học sinh trong môn học', 4)}</div>

@@ -3,6 +3,7 @@ import {useApp} from '../../contexts/AppContext';
 import type {GddpRecord} from '../../services/GddpService';
 import {workspaceRequest,importPlan,downloadPlanTemplate,type TeacherWorkspace as Workspace} from '../../services/TeacherWorkspaceService';
 import {GddpTeacherLookup} from './GddpTeacherLookup';
+import {QuickLessonPlanButton} from './QuickLessonPlan';
 import {matchGddpResources} from '../../services/GddpResourceMatcher';
 import {authService} from '../../services/AuthService';
 import {reviewGddpTextbookAddress} from '../../../gddp-textbook-review.mjs';
@@ -301,10 +302,11 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
           Mở nguồn đối chiếu tên bài
         </a>}
         <p className="text-xs text-amber-800">Đây là gợi ý có nguồn; giáo viên quyết định nội dung, hoạt động và kiểm tra điểm chạm trước khi tổ chức.</p>
-        <button type="button" className={mainButton} disabled={plan.records.length>=MAX_PLAN_RECORDS}
-          onClick={()=>addRecord(makePrivateRecord(chosen,allStationsInCurrentGrade,newId()))}>
-          + Thêm vào kế hoạch để duyệt
-        </button>
+        <div className="flex flex-wrap gap-2">
+          <QuickLessonPlanButton key={chosen.id} record={chosen} resources={resources} year={plan.year} school={plan.school} book={plan.book || DEFAULT_BOOK} />
+          <button type="button" className={outlineButton} disabled={plan.records.length>=MAX_PLAN_RECORDS}
+            onClick={()=>addRecord(makePrivateRecord(chosen,allStationsInCurrentGrade,newId()))}>+ Thêm vào kế hoạch</button>
+        </div>
       </article>}
     </div>}
 
@@ -348,16 +350,20 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
           const open=expandedId===r.id;
           const candidates=matchGddpResources(r,allStationsInCurrentGrade);
           const checked=(r.resourceLinks||[]).length;
-          return <article key={r.id} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+          return <article key={r.id} className="rounded-2xl border border-slate-200 bg-white shadow-sm">
             <div className="flex flex-wrap items-center gap-2 p-3 sm:p-4">
               <button type="button" className="min-w-0 flex-1 text-left" onClick={()=>setExpandedId(open?'':r.id)}
                 aria-expanded={open}>
                 <span className="block text-sm font-black text-blue-950">{index+1}. {r.lesson||'Bài chưa đặt tên'}</span>
                 <span className="mt-1 block text-xs text-slate-600">{r.subject||'Chưa chọn môn'} · {r.week||'Chưa xếp tuần'} · {checked} điểm chạm</span>
               </button>
+              {r.lesson.trim() && <QuickLessonPlanButton record={r} resources={candidates} year={plan.year} school={plan.school} book={plan.book || DEFAULT_BOOK} />}
               <button type="button" className={outlineButton} onClick={()=>{setTeachId(r.id);setExpandedId('');}}>Dạy bài này</button>
-              <button type="button" className="min-h-11 rounded-xl px-3 text-sm font-bold text-rose-700 hover:bg-rose-50"
-                onClick={()=>{if(window.confirm('Xóa bài này khỏi bản nháp?'))edit({records:plan.records.filter(v=>v.id!==r.id)});}}>Xóa</button>
+              <details className="relative">
+                <summary className="cursor-pointer list-none rounded-xl border px-3 py-3 text-sm font-semibold" aria-label="Tùy chọn bài">•••</summary>
+                <button type="button" className="absolute right-0 z-10 min-h-11 whitespace-nowrap rounded-xl border bg-white px-3 text-sm font-bold text-rose-700 shadow"
+                  onClick={()=>{if(window.confirm('Xóa bài này khỏi bản nháp?'))edit({records:plan.records.filter(v=>v.id!==r.id)});}}>Xóa bài</button>
+              </details>
             </div>
             {open&&<div className="space-y-3 border-t border-slate-100 bg-slate-50/70 p-3 sm:p-4">
               <div className="grid gap-3 sm:grid-cols-2">

@@ -191,7 +191,7 @@ try{
     await page.evaluate(()=>[...document.querySelectorAll('article')].find(article=>
       article.textContent.includes('Nghề nghiệp của người lớn trong gia đình')).querySelector('button:has(svg)').click());
     await page.waitForSelector('dialog[open]');
-    await page.waitForFunction(()=>[...document.querySelectorAll('dialog textarea')].some(textarea=>textarea.value.includes('Ích lợi')||textarea.value.includes('sản phẩm dùng')));
+    await page.waitForFunction(()=>document.querySelector('dialog')?.textContent.includes('sản phẩm dùng'));
     await clickButton(page,'Tải Word – Hoạt động tích hợp');
     await page.waitForFunction(()=>document.querySelector('dialog')?.textContent.includes('Đã tạo file Word'));
     await page.keyboard.press('Escape');

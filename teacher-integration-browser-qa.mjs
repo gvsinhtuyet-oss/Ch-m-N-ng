@@ -175,6 +175,27 @@ try{
     await clickButton(page,'Tải Excel');await waitDownload(downloads,'.xlsx');
     await clickButton(page,'Tải Word');await waitDownload(downloads,'.docx');
 
+    // From a specific station, pick a verified textbook lesson and export the curated activity.
+    if(width<1024)await page.click('button[aria-controls="teacher-navigation"]');
+    await page.evaluate(()=>[...document.querySelectorAll('#teacher-navigation button')]
+      .find(button=>button.textContent.includes('Danh mục 25 trạm')).click());
+    await page.waitForFunction(()=>[...document.querySelectorAll('button')].filter(button=>button.textContent.includes('Tìm bài SGK để tích hợp')).length===5);
+    await page.evaluate(()=>[...document.querySelectorAll('h3')].find(heading=>heading.textContent.includes('Cẩm Nê'))
+      .closest('.rounded-3xl').querySelector('button').click());
+    const reversePanel='section[aria-label="Tìm bài SGK từ học liệu"]';
+    await page.waitForSelector(reversePanel);
+    await page.waitForFunction(selector=>document.querySelector(selector)?.textContent.includes('Nghề nghiệp của người lớn trong gia đình'),{},reversePanel);
+    await page.evaluate(selector=>document.querySelector(selector).querySelector('article button').click(),reversePanel);
+    await page.waitForFunction(()=>JSON.parse(localStorage.getItem('cham-teacher-integration-drafts-v2:teacher-demo')||'{}')
+      ['2026-2027|2']?.records.some(row=>row.resourceLinks?.some(link=>link.hotspotId==='g2s1-lang-chieu') && row.week===''));
+    await page.evaluate(()=>[...document.querySelectorAll('article')].find(article=>
+      article.textContent.includes('Nghề nghiệp của người lớn trong gia đình')).querySelector('button:has(svg)').click());
+    await page.waitForSelector('dialog[open]');
+    await page.waitForFunction(()=>document.querySelector('dialog')?.textContent.includes('sản phẩm dùng'));
+    await clickButton(page,'Tải Word – Hoạt động tích hợp');
+    await page.waitForFunction(()=>document.querySelector('dialog')?.textContent.includes('Đã tạo file Word'));
+    await page.keyboard.press('Escape');
+
     // Same "Lớp của tôi · Mã QR" navigation as an authenticated Teacher.
     if(width<1024)await page.click('button[aria-controls="teacher-navigation"]');
     await page.evaluate(()=>{

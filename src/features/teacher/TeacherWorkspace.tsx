@@ -4,6 +4,7 @@ import type {GddpRecord} from '../../services/GddpService';
 import {workspaceRequest,previewPlanImport,downloadPlanTemplate,type TeacherWorkspace as Workspace} from '../../services/TeacherWorkspaceService';
 import {GddpTeacherLookup} from './GddpTeacherLookup';
 import {QuickLessonPlanButton} from './QuickLessonPlan';
+import {makeStationLessonDraft,prepareStationIntegration,suggestionsForStation} from './StationTextbookSuggestions';
 import {matchGddpResources} from '../../services/GddpResourceMatcher';
 import {authService} from '../../services/AuthService';
 import {reviewGddpTextbookAddress} from '../../../gddp-textbook-review.mjs';
@@ -68,7 +69,7 @@ const recordFields=[
   {key:'teachingSuggestion',label:'Gợi ý tổ chức, câu hỏi, đánh giá',rows:3},
 ] as const;
 
-export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={}){
+export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenClassroom?:()=>void;initialStationId?:string}={}){
   const {currentUser,currentGrade,allStationsInCurrentGrade,setCurrentGrade,openStation}=useApp();
   const uid=currentUser?.id||'teacher-anonymous';
   const demo=uid==='teacher-demo';
@@ -89,7 +90,11 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
   const [expandedId,setExpandedId]=useState('');
   const [teachId,setTeachId]=useState('');
   const [sharing,setSharing]=useState(false);
-  const [page,setPage]=useState<'suggest'|'plan'>('suggest');
+  const [page,setPage]=useState<'suggest'|'plan'|'station'>(()=>initialStationId?'station':'suggest');
+  const [stationId,setStationId]=useState(initialStationId);
+  const [hotspotId,setHotspotId]=useState('');
+  const selectedStation=allStationsInCurrentGrade.find(station=>station.id===stationId);
+  const stationSuggestions=selectedStation?suggestionsForStation(selectedStation,hotspotId,plan.records):[];
   const touched=useRef(false);
   const loadedLocalWithContent=useRef(Object.values(initial).some(p=>p.records.length>0));
 
@@ -246,12 +251,71 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
         className={page==='suggest'?mainButton:outlineButton}>1. Chọn bài và gợi ý tích hợp</button>
       <button type="button" aria-current={page==='plan'?'page':undefined} onClick={()=>setPage('plan')}
         className={page==='plan'?mainButton:outlineButton}>2. Duyệt và quản lý kế hoạch ({plan.records.length})</button>
+      <button type="button" aria-current={page==='station'?'page':undefined} onClick={()=>setPage('station')}
+        className={page==='station'?mainButton:outlineButton}>Tìm bài SGK từ học liệu</button>
       <label className={outlineButton+' focus-within:ring-2 focus-within:ring-blue-500'+(busy?' opacity-60':' cursor-pointer')}>{busy?'Đang xử lý…':'Nhập kế hoạch'}
         <input type="file" accept=".pdf,.docx,.xlsx" className="sr-only" disabled={busy} aria-describedby="teacher-import-help"
           onChange={e=>{const file=e.target.files?.[0];e.target.value='';if(file)void importFile(file);}}/>
       </label>
     </nav>
     <p id="teacher-import-help" className="mt-2 text-xs text-slate-600">PDF, Word hoặc Excel · Tối đa 5 MB. PDF cần có chữ chọn được và tối đa 20 trang. Tệp được đọc trên thiết bị.</p>
+
+    {page==='station'&&<section aria-label="Tìm bài SGK từ học liệu" className="space-y-4 rounded-2xl border border-sky-200 bg-sky-50 p-4">
+      <h3 className="text-lg font-black text-sky-950">Tìm bài SGK để tích hợp</h3>
+      {plan.grade!==2 ? <p className="text-sm text-slate-700">Đợt đầu đã có gợi ý cho khối 2. Chọn Khối 2 ở trên để tra cứu.</p> :
+        <>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <label className="text-sm font-semibold">Trạm học liệu
+              <select className={field+' mt-1'} value={selectedStation?.id||''}
+                onChange={e=>{setStationId(e.target.value);setHotspotId('');}}>
+                <option value="">Chọn một trạm</option>
+                {allStationsInCurrentGrade.filter(station=>station.grade===2).map(station=>
+                  <option key={station.id} value={station.id}>{station.titleVi}</option>)}
+              </select>
+            </label>
+            {selectedStation&&<label className="text-sm font-semibold">Điểm khám phá
+              <select className={field+' mt-1'} value={hotspotId} onChange={e=>setHotspotId(e.target.value)}>
+                <option value="">Tất cả điểm trong trạm</option>
+                {selectedStation.hotspots.map(point=><option key={point.id} value={point.id}>{point.titleVi}</option>)}
+              </select>
+            </label>}
+          </div>
+          {selectedStation&&!stationSuggestions.length&&<p role="status" className="text-sm text-amber-900">
+            Chưa có bài SGK đã đối chiếu cho điểm này. Thầy cô có thể chọn điểm khác hoặc nhập bài từ kế hoạch riêng.
+          </p>}
+          {selectedStation&&stationSuggestions.map(({suggestion,resource,matches})=>{
+            const key=suggestion.hotspotId+suggestion.lesson;
+            const draft=makeStationLessonDraft(suggestion,selectedStation,key);
+            const existing=matches.length===1?matches[0]:undefined;
+            const hasLink=existing?.resourceLinks?.some(link=>link.stationId===draft.resourceLinks?.[0].stationId&&link.hotspotId===suggestion.hotspotId);
+            const canSave=ready&&plan.book===DEFAULT_BOOK&&matches.length<2&&(!!existing||plan.records.length<MAX_PLAN_RECORDS);
+            return <article key={key} className="space-y-2 rounded-xl border border-sky-100 bg-white p-4 text-sm">
+              <p className="text-xs text-slate-600">{suggestion.subject} · {resource.hotspot.titleVi}</p>
+              <h4 className="font-bold text-sky-950">{suggestion.lesson}</h4>
+              {matches.length>0&&<p className="text-xs font-medium text-emerald-800">{matches.length===1?'Có trong kế hoạch riêng':'Có nhiều dòng cùng bài trong kế hoạch riêng'}</p>}
+              <p>{suggestion.reason}</p>
+              <p><strong>{suggestion.placement} · khoảng 5 phút.</strong> {suggestion.task}</p>
+              <p className="text-slate-700"><strong>Quan sát kết quả.</strong> {suggestion.outcome}</p>
+              <div className="flex flex-wrap gap-2">
+                <a className={outlineButton} href={suggestion.source} target="_blank" rel="noreferrer">Mở SGK của NXB</a>
+                <button type="button" className={mainButton} disabled={!canSave} onClick={()=>{
+                  if(!canSave)return;
+                  if(existing){
+                    if(!hasLink) edit({records:plan.records.map(row=>row.id===existing.id?
+                      {...row,resourceLinks:[...(row.resourceLinks||[]),...draft.resourceLinks!]}:row)});
+                    setExpandedId(existing.id);setPage('plan');
+                    setNotice(hasLink?'Đã mở bài trong kế hoạch riêng.':'Đã gắn học liệu vào bài có sẵn. Tuần và nội dung đã soạn được giữ nguyên.');
+                  } else addRecord({...draft,id:newId()});
+                }}>{hasLink?'Mở bài trong kế hoạch':existing?'Gắn học liệu vào bài đã có':'Thêm vào kế hoạch'}</button>
+                {plan.book===DEFAULT_BOOK&&<QuickLessonPlanButton record={existing||draft} resources={[resource]}
+                  prepareIntegration={prepareStationIntegration} year={plan.year} school={plan.school} book={plan.book} />}
+              </div>
+              {matches.length>1&&<p className="text-xs text-amber-900">Mở phần Duyệt và quản lý kế hoạch để chọn đúng tiết muốn gắn học liệu.</p>}
+              {plan.book!==DEFAULT_BOOK&&<p className="text-xs text-amber-900">Hãy chọn bộ sách Kết nối tri thức với cuộc sống để thêm gợi ý này.</p>}
+            </article>;
+          })}
+        </>}
+    </section>}
 
     {page==='suggest'&&<div className="space-y-4 rounded-2xl border border-blue-100 bg-blue-50/40 p-3 sm:p-5">
       <div>
@@ -368,7 +432,7 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
                 <span className="block text-sm font-black text-blue-950">{index+1}. {r.lesson||'Bài chưa đặt tên'}</span>
                 <span className="mt-1 block text-xs text-slate-600">{r.subject||'Chưa chọn môn'} · {r.week||'Chưa xếp tuần'} · {checkedLabel}</span>
               </button>
-              {r.lesson.trim() && <QuickLessonPlanButton record={r} resources={confirmedResources} year={plan.year} school={plan.school} book={plan.book || DEFAULT_BOOK} />}
+              {r.lesson.trim() && <QuickLessonPlanButton record={r} resources={confirmedResources} prepareIntegration={prepareStationIntegration} year={plan.year} school={plan.school} book={plan.book || DEFAULT_BOOK} />}
               <button type="button" className={outlineButton} aria-expanded={open} onClick={()=>setExpandedId(open?'':r.id)}>
                 Duyệt học liệu{candidates.length>0?' ('+candidates.length+')':''}
               </button>

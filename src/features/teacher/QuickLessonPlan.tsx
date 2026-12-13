@@ -2,7 +2,7 @@ import React, {useEffect, useId, useRef, useState} from 'react';
 import {Download, FileText, X} from 'lucide-react';
 import {useApp} from '../../contexts/AppContext';
 import type {GddpRecord} from '../../services/GddpService';
-import {integrationFields, makeQuickIntegration, missingQuickPlan, quickLessonPlanDocx, type QuickPlan, type QuickResource} from '../../services/QuickLessonPlanService';
+import {integrationFields, makeQuickIntegration, missingQuickPlan, quickLessonPlanDocx, type QuickIntegration, type QuickPlan, type QuickResource} from '../../services/QuickLessonPlanService';
 
 const primary = 'inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-blue-700 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-800 disabled:opacity-50';
 const secondary = 'inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-50 disabled:opacity-50';
@@ -16,7 +16,7 @@ function localValues(key: string): Record<string, unknown> {
   } catch { return {}; }
 }
 
-interface Props { record: GddpRecord; resources: QuickResource[]; year?: string; school?: string; book?: string }
+interface Props { record: GddpRecord; resources: QuickResource[]; year?: string; school?: string; book?: string; prepareIntegration?: (record: GddpRecord, resource?: QuickResource) => QuickIntegration }
 
 export function QuickLessonPlanButton(props: Props) {
   const [open, setOpen] = useState(false);
@@ -26,7 +26,7 @@ export function QuickLessonPlanButton(props: Props) {
   </>;
 }
 
-function QuickLessonPlanDialog({record, resources, year, school, book, close}: Props & {close: () => void}) {
+function QuickLessonPlanDialog({record, resources, year, school, book, prepareIntegration=makeQuickIntegration, close}: Props & {close: () => void}) {
   const {currentUser} = useApp();
   const dialog = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -41,7 +41,7 @@ function QuickLessonPlanDialog({record, resources, year, school, book, close}: P
     const savedResource = typeof saved.resourceId === 'string' ? saved.resourceId : preferred?.hotspot.id ?? '';
     const resource = resources.find(item => item.hotspot.id === savedResource);
     const defaults: QuickPlan = {
-      resourceId: savedResource, integration: makeQuickIntegration(record, resource),
+      resourceId: savedResource, integration: prepareIntegration(record, resource),
       subjectOutcomes: '', subjectTeacher: '', subjectStudent: '', subjectMaterials: '', school: school ?? '', teacher: currentUser?.name ?? '',
       className: '', book: book ?? '', date: '', minutes: 35, adjustments: '',
       placement: /^\s*(khởi động|mở đầu)/i.test(record.activity) ? 'start' : 'end',
@@ -77,11 +77,11 @@ function QuickLessonPlanDialog({record, resources, year, school, book, close}: P
   }, [plan, draftKey, profileKey]);
 
   function changeResource(resourceId: string) {
-    const previous = makeQuickIntegration(record, resources.find(item => item.hotspot.id === plan.resourceId));
+    const previous = prepareIntegration(record, resources.find(item => item.hotspot.id === plan.resourceId));
     if (JSON.stringify(previous) !== JSON.stringify(plan.integration)
       && !window.confirm('Đổi học liệu sẽ thay phần GDĐP đã chỉnh. Tiếp tục đổi điểm khám phá?')) return;
     const resource = resources.find(item => item.hotspot.id === resourceId);
-    setPlan(current => ({...current, resourceId, integration: makeQuickIntegration(record, resource)}));
+    setPlan(current => ({...current, resourceId, integration: prepareIntegration(record, resource)}));
     setNotice('');
   }
 

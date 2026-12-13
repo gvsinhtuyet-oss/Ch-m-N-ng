@@ -52,7 +52,8 @@ const TeacherDashboardCore: React.FC<{demoClassPanel?:React.ReactNode;demoResult
   const [activeTab, setActiveTab] = useState<TeacherSection>('gddp');
   const [menuOpen,setMenuOpen] = useState(false);
   const currentSection = teacherSections.find(section => section.id===activeTab)!;
-  const navigateSection = (id:TeacherSection) => {setActiveTab(id);setMenuOpen(false);};
+  const [integrationStationId,setIntegrationStationId]=useState('');
+  const navigateSection = (id:TeacherSection,stationId='') => {setIntegrationStationId(stationId);setActiveTab(id);setMenuOpen(false);};
   const [selectedStationForImp, setSelectedStationForImp] = useState<Station | null>(null);
   const [selectedClassId, setSelectedClassId] = useState<string>('class-2-24');
   const [proposalStation, setProposalStation] = useState<Station | null>(null);
@@ -128,7 +129,7 @@ const TeacherDashboardCore: React.FC<{demoClassPanel?:React.ReactNode;demoResult
         </div>
       </header>
 
-      {activeTab === 'workspace' && <TeacherWorkspace onOpenClassroom={()=>navigateSection('classrooms')}/>}
+      {activeTab === 'workspace' && <TeacherWorkspace initialStationId={integrationStationId} onOpenClassroom={()=>navigateSection('classrooms')}/>}
       {activeTab === 'gddp' && <GddpTeacherLookup stations={allStationsInCurrentGrade} currentGrade={currentGrade} onGradeChange={setCurrentGrade} onOpenStudentStage1={station=>openStation(station,1)} />}
 
       {/* TAB 1: DẠY HỌC */}
@@ -223,6 +224,10 @@ const TeacherDashboardCore: React.FC<{demoClassPanel?:React.ReactNode;demoResult
 
                   {/* Chỉ bài demo đã hoàn thiện mới cho phép dạy / trình chiếu / ghi nhận */}
                   <div className="flex flex-wrap items-center gap-2 shrink-0 border-t lg:border-t-0 pt-4 lg:pt-0">
+                    {station.grade===2 && <button type="button" onClick={()=>navigateSection('workspace',station.id)}
+                      className="rounded-xl border border-sky-200 bg-sky-50 px-4 py-2 text-xs font-bold text-sky-900">
+                      Tìm bài SGK để tích hợp
+                    </button>}
                     {isDemoReady ? (
                       <>
                         <button

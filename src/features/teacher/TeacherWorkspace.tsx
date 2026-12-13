@@ -1,7 +1,7 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {useApp} from '../../contexts/AppContext';
 import type {GddpRecord} from '../../services/GddpService';
-import {workspaceRequest,importPlan,downloadPlanTemplate,type TeacherWorkspace as Workspace} from '../../services/TeacherWorkspaceService';
+import {workspaceRequest,previewPlanImport,downloadPlanTemplate,type TeacherWorkspace as Workspace} from '../../services/TeacherWorkspaceService';
 import {GddpTeacherLookup} from './GddpTeacherLookup';
 import {QuickLessonPlanButton} from './QuickLessonPlan';
 import {matchGddpResources} from '../../services/GddpResourceMatcher';
@@ -85,7 +85,7 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
   const [subject,setSubject]=useState('');
   const [query,setQuery]=useState('');
   const [selectedSuggestionId,setSelectedSuggestionId]=useState('');
-  const [pendingImport,setPendingImport]=useState<{name:string;records:GddpRecord[]}|null>(null);
+  const [pendingImport,setPendingImport]=useState<{name:string;grade:number;year:string;records:GddpRecord[];warnings:string[]}|null>(null);
   const [expandedId,setExpandedId]=useState('');
   const [teachId,setTeachId]=useState('');
   const [sharing,setSharing]=useState(false);
@@ -170,7 +170,7 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
   }
   async function importFile(file:File){
     setBusy(true);setError('');setPendingImport(null);
-    try{const records=await importPlan(file,plan.grade);setPendingImport({name:file.name,records});setPage('plan');}
+    try{const result=await previewPlanImport(file,plan.grade);setPendingImport({name:file.name,grade:plan.grade,year:plan.year,...result});setPage('plan');}
     catch(e){setError((e as Error).message);}
     finally{setBusy(false);}
   }
@@ -246,7 +246,12 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
         className={page==='suggest'?mainButton:outlineButton}>1. Chọn bài và gợi ý tích hợp</button>
       <button type="button" aria-current={page==='plan'?'page':undefined} onClick={()=>setPage('plan')}
         className={page==='plan'?mainButton:outlineButton}>2. Duyệt và quản lý kế hoạch ({plan.records.length})</button>
+      <label className={outlineButton+' focus-within:ring-2 focus-within:ring-blue-500'+(busy?' opacity-60':' cursor-pointer')}>{busy?'Đang xử lý…':'Nhập kế hoạch'}
+        <input type="file" accept=".pdf,.docx,.xlsx" className="sr-only" disabled={busy} aria-describedby="teacher-import-help"
+          onChange={e=>{const file=e.target.files?.[0];e.target.value='';if(file)void importFile(file);}}/>
+      </label>
     </nav>
+    <p id="teacher-import-help" className="mt-2 text-xs text-slate-600">PDF, Word hoặc Excel · Tối đa 5 MB. PDF cần có chữ chọn được và tối đa 20 trang. Tệp được đọc trên thiết bị.</p>
 
     {page==='suggest'&&<div className="space-y-4 rounded-2xl border border-blue-100 bg-blue-50/40 p-3 sm:p-5">
       <div>
@@ -318,25 +323,28 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
           <button type="button" className={outlineButton} disabled={plan.records.length>=MAX_PLAN_RECORDS}
             onClick={()=>addRecord({id:newId(),grade:plan.grade,subject:'',week:'',lesson:'',content:'',integrationType:'Liên hệ',activity:'',outcomes:'',teachingSuggestion:'',resourceLinks:[]})}>+ Thêm bài thủ công</button>
           <button type="button" className={outlineButton} onClick={()=>void downloadPlanTemplate().catch(e=>setError((e as Error).message))}>Tải mẫu Excel</button>
-          <label className={outlineButton+' cursor-pointer'}>Nhập Word / Excel
-            <input type="file" accept=".docx,.xlsx" className="sr-only"
-              onChange={e=>{const file=e.target.files?.[0];e.target.value='';if(file)void importFile(file);}}/>
-          </label>
         </div>
       </div>
 
-      {pendingImport&&<div className="space-y-2 rounded-2xl border-2 border-amber-300 bg-amber-50 p-4">
+      {pendingImport?.grade===plan.grade&&pendingImport.year===plan.year&&<div className="space-y-2 rounded-2xl border-2 border-amber-300 bg-amber-50 p-4">
         <h4 className="font-black text-amber-950">Xem trước dữ liệu nhập: {pendingImport.name}</h4>
         <p className="text-sm text-amber-900">{pendingImport.records.length} bài · Khối {plan.grade}.
-          Bảng hiện tại sẽ không bị thay đổi nếu bạn hủy.</p>
-        <ul className="list-disc pl-5 text-sm text-slate-800">
-          {pendingImport.records.slice(0,5).map(r=><li key={r.id}>{r.subject} · {r.lesson}</li>)}
+          Đối chiếu môn, tên bài và nội dung với tệp gốc trước khi dùng.</p>
+        {pendingImport.warnings.length>0&&<ul className="list-disc pl-5 text-sm font-medium text-amber-950">
+          {pendingImport.warnings.map(warning=><li key={warning}>{warning}</li>)}
+        </ul>}
+        <ul className="max-h-64 space-y-2 overflow-y-auto rounded-xl border border-amber-200 bg-white p-3 text-sm text-slate-800"
+          tabIndex={0} aria-label="Các bài đọc từ tệp">
+          {pendingImport.records.map(r=><li key={r.id} className="border-b border-slate-100 pb-2 last:border-0 last:pb-0">
+            <span className="font-semibold">{r.subject}{r.week?' · Tuần '+r.week:''} · {r.lesson}</span>
+            <p className="break-words text-slate-600">{r.content}</p>
+          </li>)}
         </ul>
         <div className="flex flex-wrap gap-2">
           <button type="button" className={mainButton} onClick={()=>{
             if(plan.records.length&&!window.confirm('Thay '+plan.records.length+' bài đang chỉnh bằng '+pendingImport.records.length+' bài vừa nhập? Hãy tải bản sao trước khi tiếp tục.'))return;
             edit({records:pendingImport.records});setPendingImport(null);setExpandedId('');
-            setNotice('Đã nhập bảng. Hãy rà soát môn, tên bài, yêu cầu cần đạt và liên kết học liệu.');
+            setNotice('Đã nhập bảng. Chọn “Duyệt học liệu” ở từng bài để xem và xác nhận điểm khám phá phù hợp.');
           }}>Dùng bảng đã xem</button>
           <button type="button" className={outlineButton} onClick={()=>setPendingImport(null)}>Hủy nhập</button>
         </div>
@@ -348,16 +356,22 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
       <div className="space-y-3">
         {plan.records.map((r,index)=>{
           const open=expandedId===r.id;
-          const candidates=matchGddpResources(r,allStationsInCurrentGrade);
-          const checked=(r.resourceLinks||[]).length;
+          const confirmedResources=r.resourceLinks?.length ? matchGddpResources(r,allStationsInCurrentGrade) : [];
+          const suggestedResources=matchGddpResources({...r,resourceLinks:[]},allStationsInCurrentGrade);
+          const candidates=[...confirmedResources,...suggestedResources.filter(item=>!confirmedResources.some(confirmed=>
+            confirmed.station.id===item.station.id&&confirmed.hotspot.id===item.hotspot.id))];
+          const checkedLabel=confirmedResources.length ? confirmedResources.length+' đã xác nhận' : 'Chưa xác nhận';
           return <article key={r.id} className="rounded-2xl border border-slate-200 bg-white shadow-sm">
             <div className="flex flex-wrap items-center gap-2 p-3 sm:p-4">
               <button type="button" className="min-w-0 flex-1 text-left" onClick={()=>setExpandedId(open?'':r.id)}
                 aria-expanded={open}>
                 <span className="block text-sm font-black text-blue-950">{index+1}. {r.lesson||'Bài chưa đặt tên'}</span>
-                <span className="mt-1 block text-xs text-slate-600">{r.subject||'Chưa chọn môn'} · {r.week||'Chưa xếp tuần'} · {checked} điểm chạm</span>
+                <span className="mt-1 block text-xs text-slate-600">{r.subject||'Chưa chọn môn'} · {r.week||'Chưa xếp tuần'} · {checkedLabel}</span>
               </button>
-              {r.lesson.trim() && <QuickLessonPlanButton record={r} resources={candidates} year={plan.year} school={plan.school} book={plan.book || DEFAULT_BOOK} />}
+              {r.lesson.trim() && <QuickLessonPlanButton record={r} resources={confirmedResources} year={plan.year} school={plan.school} book={plan.book || DEFAULT_BOOK} />}
+              <button type="button" className={outlineButton} aria-expanded={open} onClick={()=>setExpandedId(open?'':r.id)}>
+                Duyệt học liệu{candidates.length>0?' ('+candidates.length+')':''}
+              </button>
               <button type="button" className={outlineButton} onClick={()=>{setTeachId(r.id);setExpandedId('');}}>Dạy bài này</button>
               <details className="relative">
                 <summary className="cursor-pointer list-none rounded-xl border px-3 py-3 text-sm font-semibold" aria-label="Tùy chọn bài">•••</summary>
@@ -366,18 +380,9 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
               </details>
             </div>
             {open&&<div className="space-y-3 border-t border-slate-100 bg-slate-50/70 p-3 sm:p-4">
-              <div className="grid gap-3 sm:grid-cols-2">
-                {recordFields.map(({key,label,rows})=><label key={key} className={'text-sm font-semibold '+(rows===3?'sm:col-span-2':'')}>
-                  {label}<textarea className={field+' mt-1 font-normal'} rows={rows} maxLength={key==='content'?10000:3000}
-                    value={r[key]||''} onChange={e=>edit({records:plan.records.map(row=>row.id===r.id
-                      ?{...row,[key]:e.target.value,
-                        ...(key==='lesson'||key==='content'||key==='subject'?{resourceLinks:[]}:{}),
-                      }:row)})}/>
-                </label>)}
-              </div>
               <div className="rounded-xl border border-emerald-100 bg-white p-3">
-                <h4 className="font-bold text-emerald-900">Liên kết điểm khám phá (chọn sau khi đối chiếu)</h4>
-                <p className="mt-1 text-xs text-slate-600">Chỉ hiển thị điểm khớp nội dung hoặc đã gắn từ nguồn. Không tự xác nhận thay giáo viên.</p>
+                <h4 className="font-bold text-emerald-900">Duyệt điểm khám phá cho bài này</h4>
+                <p className="mt-1 text-xs text-slate-600">Gợi ý dựa trên tên bài và nội dung GDĐP trong kế hoạch riêng. Tích chọn những điểm thầy cô đã đối chiếu để dùng khi dạy.</p>
                 {candidates.length?<div className="mt-3 space-y-2">{candidates.slice(0,10).map(item=>{
                   const included=(r.resourceLinks||[]).some(link=>link.stationId===item.station.id&&link.hotspotId===item.hotspot.id);
                   return <label key={item.station.id+':'+item.hotspot.id} className="flex min-h-10 items-start gap-2 text-sm">
@@ -386,9 +391,18 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
                         ?[...(row.resourceLinks||[]),{stationId:item.station.id,hotspotId:item.hotspot.id}]
                         :(row.resourceLinks||[]).filter(link=>link.stationId!==item.station.id||link.hotspotId!==item.hotspot.id)
                     })})}/>
-                    <span>{item.station.titleVi} · {item.hotspot.titleVi}<span className="ml-1 text-xs text-slate-500">({item.reason})</span></span>
+                    <span>{item.station.titleVi} · {item.hotspot.titleVi}<span className="ml-1 text-xs text-slate-500">({included?'Giáo viên đã xác nhận':item.reason})</span></span>
                   </label>;
-                })}</div>:<p className="mt-2 text-sm text-amber-900">Không có đề xuất đủ căn cứ. Có thể tự chọn một trạm trong Danh mục 25 trạm sau khi đối chiếu.</p>}
+                })}</div>:<p className="mt-2 text-sm text-amber-900">Chưa tìm thấy học liệu đủ khớp. Nếu cần chọn thủ công, mở Dạy bài này → Soạn nâng cao → Chọn thủ công từ Chặng 1.</p>}
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {recordFields.map(({key,label,rows})=><label key={key} className={'text-sm font-semibold '+(rows===3?'sm:col-span-2':'')}>
+                  {label}<textarea className={field+' mt-1 font-normal'} rows={rows} maxLength={key==='content'?10000:3000}
+                    value={r[key]||''} onChange={e=>edit({records:plan.records.map(row=>row.id===r.id
+                      ?{...row,[key]:e.target.value,
+                        ...(key==='lesson'||key==='content'||key==='subject'?{resourceLinks:[]}:{}),
+                      }:row)})}/>
+                </label>)}
               </div>
             </div>}
           </article>;

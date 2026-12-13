@@ -72,8 +72,10 @@ test('Real account save requires explicit click, demo has no API request, import
   assert.match(source,/if\(remote\?\.records\?\.length && !window\.confirm/);
   assert.match(source,/localStorage\.setItem\(ownKey\(uid\)/);
   assert.match(source,/if\(uid==='teacher-demo'\)/);
-  assert.match(source,/setPendingImport\(\{name:file\.name,records\}\)/);
+  assert.match(source,/setPendingImport\(\{name:file\.name,grade:plan\.grade,year:plan\.year,\.\.\.result\}\)/);
   assert.match(source,/Dùng bảng đã xem/);
+  assert.match(source,/Duyệt học liệu/);
+  assert.match(source,/resources=\{confirmedResources\}/);
   assert.match(source,/onOpenStudentStage1=\{station=>openStation\(station,1\)\}/);
   assert.match(source,/Tải Excel/);
   assert.match(source,/Tải Word/);

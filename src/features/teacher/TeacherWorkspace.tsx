@@ -299,7 +299,7 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
           <strong className="text-sm text-slate-900">Điểm chạm đề xuất</strong>
           {resources.length?<ul className="mt-2 space-y-1 text-sm">{resources.map(item=>
             <li key={item.station.id+item.hotspot.id}>• {item.station.titleVi} · {item.hotspot.titleVi}
-              <span className="ml-1 text-xs text-slate-600">({included?'Giáo viên đã xác nhận':item.reason})</span>
+              <span className="ml-1 text-xs text-slate-600">({item.reason})</span>
             </li>)}</ul>:<p className="mt-1 text-xs text-slate-600">Không có điểm chạm đủ căn cứ. Không tự liên kết ngẫu nhiên.</p>}
         </div>
         {reviewGddpTextbookAddress(chosen).source&&<a href={reviewGddpTextbookAddress(chosen).source||undefined}

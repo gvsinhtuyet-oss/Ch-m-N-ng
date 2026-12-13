@@ -1,3 +1,4 @@
+import {TeacherTextbookLibrary} from './TeacherTextbookLibrary';
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {useApp} from '../../contexts/AppContext';
 import type {GddpRecord} from '../../services/GddpService';
@@ -93,7 +94,7 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
   const [expandedId,setExpandedId]=useState('');
   const [teachId,setTeachId]=useState('');
   const [sharing,setSharing]=useState(false);
-  const [page,setPage]=useState<'suggest'|'plan'|'station'>(()=>initialStationId?'station':'suggest');
+  const [page,setPage]=useState<'suggest'|'plan'|'station'|'textbooks'>(()=>initialStationId?'station':'suggest');
   const [stationId,setStationId]=useState(initialStationId);
   const [hotspotId,setHotspotId]=useState('');
   const selectedStation=allStationsInCurrentGrade.find(station=>station.id===stationId);
@@ -256,12 +257,16 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
         className={page==='plan'?mainButton:outlineButton}>2. Duyệt và quản lý kế hoạch ({plan.records.length})</button>
       <button type="button" aria-current={page==='station'?'page':undefined} onClick={()=>setPage('station')}
         className={page==='station'?mainButton:outlineButton}>Tìm bài SGK từ học liệu</button>
+      <button type="button" aria-current={page==='textbooks'?'page':undefined} onClick={()=>setPage('textbooks')}
+        className={page==='textbooks'?mainButton:outlineButton}>Nguồn SGK</button>
       <label className={outlineButton+' focus-within:ring-2 focus-within:ring-blue-500'+(busy?' opacity-60':' cursor-pointer')}>{busy?'Đang xử lý…':'Nhập kế hoạch'}
         <input type="file" accept=".pdf,.docx,.xlsx" className="sr-only" disabled={busy} aria-describedby="teacher-import-help"
           onChange={e=>{const file=e.target.files?.[0];e.target.value='';if(file)void importFile(file);}}/>
       </label>
     </nav>
     <p id="teacher-import-help" className="mt-2 text-xs text-slate-600">PDF, Word hoặc Excel · Tối đa 5 MB. PDF cần có chữ chọn được và tối đa 20 trang. Tệp được đọc trên thiết bị.</p>
+
+    {page==='textbooks'&&<TeacherTextbookLibrary key={plan.grade} grade={plan.grade} />}
 
     {page==='station'&&<section aria-label="Tìm bài SGK từ học liệu" className="space-y-4 rounded-2xl border border-sky-200 bg-sky-50 p-4">
       <h3 className="text-lg font-black text-sky-950">Tìm bài SGK để tích hợp</h3>

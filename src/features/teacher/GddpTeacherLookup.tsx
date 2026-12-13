@@ -5,6 +5,7 @@ import { bundledGddpCatalog } from '../../services/GddpBundledCatalog';
 import { Station } from '../../types';
 import {matchGddpResources,MatchedLessonResource} from '../../services/GddpResourceMatcher';
 import {LessonPlanEditor} from './LessonPlanEditor';
+import {QuickLessonPlanButton} from './QuickLessonPlan';
 import {GddpLessonPresentation} from './GddpLessonPresentation';
 import {GddpPreparedPresentation} from './GddpPreparedPresentation';
 import {getGddpLessonDeck,getGddpTeachingRecord} from '../../services/GddpLessonDeckService';
@@ -141,7 +142,9 @@ export const GddpTeacherLookup: React.FC<Props> = ({stations,currentGrade,onGrad
       {selected.teachingSuggestion && <div className="whitespace-pre-wrap rounded-xl border border-emerald-100 bg-white p-3 text-sm"><strong>Gợi ý tổ chức tích hợp:</strong>{'\n'}{selected.teachingSuggestion}</div>}
       {!otherBook && <button type="button" onClick={()=>void copy(`LỚP ${selected.grade} · ${selected.subject} · ${selected.week}\nBài: ${selected.lesson}\nĐịa chỉ tích hợp: ${selected.activity}\nHình thức: ${selected.integrationType}\nNội dung GDĐP: ${teachingRecord?.content || selected.content}\nYêu cầu cần đạt bổ sung: ${selected.outcomes || ''}\nGợi ý tổ chức tích hợp: ${selected.teachingSuggestion || ''}`)} className="rounded-xl bg-emerald-600 px-5 py-3 text-sm font-bold text-white hover:bg-emerald-700">{copied?'Đã sao chép':'Sao chép vào KHBD'}</button>}
       </div>}
-      {!otherBook && <button type="button" className="w-full rounded-xl border border-sky-300 bg-white px-4 py-3 text-left text-sm font-bold text-sky-900" onClick={()=>setShowPreparation(x=>!x)} aria-expanded={showPreparation}>{showPreparation?'Ẩn soạn giáo án và lựa chọn nâng cao':'Soạn câu hỏi, chọn 5–10 phút và đưa vào KHBD (tùy chọn)'}</button>}
+      {!otherBook && <QuickLessonPlanButton key={selected.id} record={teachingRecord || selected} resources={matchedResources}
+        year={privateYear || catalogSnapshot?.year} book="Kết nối tri thức với cuộc sống" />}
+      {!otherBook && <button type="button" className="w-full rounded-xl border border-sky-300 bg-white px-4 py-3 text-left text-sm font-bold text-sky-900" onClick={()=>setShowPreparation(x=>!x)} aria-expanded={showPreparation}>{showPreparation?'Ẩn soạn giáo án và lựa chọn nâng cao':'Soạn nâng cao · Câu hỏi và học liệu 5–10 phút'}</button>}
       {!otherBook&&showPreparation&&<div className="space-y-4">
       <section id="teacher-chang1-chooser" className="rounded-xl border border-emerald-200 bg-white p-4 space-y-3" aria-label="Chuẩn bị nội dung tích hợp">
         <h4 className="font-bold text-emerald-900">Chuẩn bị nội dung tích hợp</h4>

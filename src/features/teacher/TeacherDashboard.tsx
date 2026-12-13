@@ -224,10 +224,10 @@ const TeacherDashboardCore: React.FC<{demoClassPanel?:React.ReactNode;demoResult
 
                   {/* Chỉ bài demo đã hoàn thiện mới cho phép dạy / trình chiếu / ghi nhận */}
                   <div className="flex flex-wrap items-center gap-2 shrink-0 border-t lg:border-t-0 pt-4 lg:pt-0">
-                    {station.grade===2 && <button type="button" onClick={()=>navigateSection('workspace',station.id)}
+                    <button type="button" onClick={()=>navigateSection('workspace',station.id)}
                       className="rounded-xl border border-sky-200 bg-sky-50 px-4 py-2 text-xs font-bold text-sky-900">
                       Tìm bài SGK để tích hợp
-                    </button>}
+                    </button>
                     {isDemoReady ? (
                       <>
                         <button

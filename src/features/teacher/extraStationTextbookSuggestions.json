@@ -1,0 +1,222 @@
+[
+  {
+    "grade": 1,
+    "stationId": "g1-station-1",
+    "hotspotId": "g1-home-1",
+    "subject": "Tự nhiên và Xã hội",
+    "lesson": "Bài 10: Cùng khám phá quang cảnh xung quanh",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tu-nhien-va-xa-hoi-1-tn",
+    "reason": "Nơi em ở là ngữ cảnh gần gũi để luyện quan sát quang cảnh.",
+    "task": "Quan sát ảnh và chỉ một điều em thấy gần nơi mình sống. Nói một câu cho bạn nghe.",
+    "outcome": "Gọi tên được một chi tiết của quang cảnh."
+  },
+  {
+    "grade": 1,
+    "stationId": "g1-station-4",
+    "hotspotId": "tdh-thanh-co",
+    "subject": "Tự nhiên và Xã hội",
+    "lesson": "Bài 14: Ôn tập chủ đề Cộng đồng địa phương",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tu-nhien-va-xa-hoi-1-tn",
+    "reason": "Dùng di tích làm ví dụ về một nơi đáng nhớ trong cộng đồng.",
+    "task": "Xem ảnh Thành Điện Hải, nói tên nơi đó và nêu một việc nên làm khi tham quan.",
+    "outcome": "Nói được tên di tích và một cách giữ gìn phù hợp."
+  },
+  {
+    "grade": 1,
+    "stationId": "g1-station-2",
+    "hotspotId": "g1-game-1",
+    "subject": "Tiếng Việt",
+    "lesson": "Bài 6: Giờ ra chơi",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tieng-viet-1-tap-hai-tn",
+    "reason": "Trò chơi dân gian giúp học sinh luyện nói về hoạt động cùng bạn trong giờ ra chơi.",
+    "task": "Chọn một trò trong ảnh. Nói tên trò và mời bạn cùng chơi bằng một câu.",
+    "outcome": "Nói được tên trò và lời mời rõ ý."
+  },
+  {
+    "grade": 1,
+    "stationId": "g1-station-3",
+    "hotspotId": "g1-stream-4",
+    "subject": "Hoạt động trải nghiệm",
+    "lesson": "Bài 19: Thiên nhiên tươi đẹp quê em",
+    "source": "https://www.truonghocsoquocgia.vn/sach/hoat-dong-trai-nghiem-1-tn",
+    "reason": "Ảnh suối là tư liệu để học sinh giới thiệu vẻ đẹp thiên nhiên quê mình.",
+    "task": "Xem hình Suối Tiên. Nói tên nơi đó và điều em thích nhất trong hình.",
+    "outcome": "Gọi đúng tên theo tư liệu và nói một chi tiết em quan sát."
+  },
+  {
+    "grade": 1,
+    "stationId": "g1-station-5",
+    "hotspotId": "g1-food-2",
+    "subject": "Tự nhiên và Xã hội",
+    "lesson": "Bài 22: Ăn, uống hàng ngày",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tu-nhien-va-xa-hoi-1-tn",
+    "reason": "Tô mì Quảng là một ví dụ gần gũi để học sinh nhận biết thực phẩm trong bữa ăn.",
+    "task": "Xem hình tô mì Quảng, chỉ và gọi tên hai nguyên liệu em biết.",
+    "outcome": "Gọi tên được hai nguyên liệu in trên hình hoặc nêu theo tư liệu."
+  },
+  {
+    "grade": 3,
+    "stationId": "g3-station-1",
+    "hotspotId": "g3-1-point-1",
+    "subject": "Tiếng Việt",
+    "lesson": "Bài 4: Lần đầu ra biển",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tieng-viet-3-tap-mot-tn",
+    "reason": "Cảnh biển địa phương tạo cơ hội luyện quan sát và kể lại điều gây ấn tượng.",
+    "task": "So sánh ấn tượng về biển của bạn nhỏ trong bài với một chi tiết quan sát được ở Mỹ Khê.",
+    "outcome": "Nói rõ một chi tiết từ bài và một chi tiết thấy trong ảnh."
+  },
+  {
+    "grade": 3,
+    "stationId": "g3-station-2",
+    "hotspotId": "dn3-huynh-thuc-khang",
+    "subject": "Tiếng Việt",
+    "lesson": "Bài 23: Hai Bà Trưng",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tieng-viet-3-tap-hai-tn",
+    "reason": "Sau khi đọc, học sinh có thể liên hệ phẩm chất yêu nước với một nhân vật địa phương ở thời kì khác.",
+    "task": "Nghe tư liệu về Hoàng Diệu. Kể một việc làm cho thấy ông có trách nhiệm với đất nước.",
+    "outcome": "Nêu được một việc đúng tư liệu và phân biệt hai câu chuyện thuộc hai thời kì."
+  },
+  {
+    "grade": 3,
+    "stationId": "g3-station-3",
+    "hotspotId": "g3-3-point-2",
+    "subject": "Tiếng Việt",
+    "lesson": "Bài 21: Nhà rông",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tieng-viet-3-tap-hai-tn",
+    "reason": "Bài đọc mở cơ hội quan sát và giới thiệu nét văn hóa của một cộng đồng khác.",
+    "task": "Sau khi đọc, xem tư liệu về đồng bào Cơ Tu. Chọn một nét văn hóa và nói vì sao em thấy đáng trân trọng.",
+    "outcome": "Nêu đúng một nét văn hóa trong tư liệu và thể hiện thái độ tôn trọng."
+  },
+  {
+    "grade": 3,
+    "stationId": "g3-station-4",
+    "hotspotId": "g3-4-point-3",
+    "subject": "Tự nhiên và Xã hội",
+    "lesson": "Bài 10: Hoạt động sản xuất thủ công và công nghiệp",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tu-nhien-va-xa-hoi-3-tn",
+    "reason": "Quy trình làm nước mắm Nam Ô cho thấy cách nguyên liệu trở thành sản phẩm của làng nghề.",
+    "task": "Dựa vào hình, kể theo thứ tự hai bước liên tiếp trong quá trình làm nước mắm.",
+    "outcome": "Sắp xếp đúng hai bước theo tư liệu và gọi tên sản phẩm."
+  },
+  {
+    "grade": 3,
+    "stationId": "g3-station-5",
+    "hotspotId": "g3-5-point-2",
+    "subject": "Tự nhiên và Xã hội",
+    "lesson": "Bài 10: Hoạt động sản xuất thủ công và công nghiệp",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tu-nhien-va-xa-hoi-3-tn",
+    "reason": "Nghề đan thúng là ví dụ về hoạt động sản xuất thủ công gần địa phương.",
+    "task": "Quan sát hình. Nêu nguyên liệu chính, một thao tác của người thợ và sản phẩm tạo ra.",
+    "outcome": "Nối đúng tre, thao tác đan và thân thúng."
+  },
+  {
+    "grade": 4,
+    "stationId": "g4-station-1",
+    "hotspotId": "g4-station-1-textbook-point-1",
+    "subject": "Lịch sử và Địa lí",
+    "lesson": "Bài 2: Thiên nhiên và con người ở địa phương em",
+    "source": "https://www.truonghocsoquocgia.vn/sach/lich-su-va-dia-li-4-tn",
+    "reason": "Bản đồ địa phương giúp luyện xác định vị trí và mô tả không gian ven biển.",
+    "task": "Chỉ Đà Nẵng và phía giáp biển trên bản đồ của học liệu. Nói một câu nêu vị trí.",
+    "outcome": "Xác định đúng vị trí theo bản đồ và nêu một đặc điểm."
+  },
+  {
+    "grade": 4,
+    "stationId": "g4-station-2",
+    "hotspotId": "g4-station-2-textbook-point-6",
+    "subject": "Lịch sử và Địa lí",
+    "lesson": "Bài 3: Lịch sử và văn hoá truyền thống địa phương em",
+    "source": "https://www.truonghocsoquocgia.vn/sach/lich-su-va-dia-li-4-tn",
+    "reason": "Mỹ Sơn là tư liệu địa phương để tìm hiểu và đề xuất cách gìn giữ di sản.",
+    "task": "Từ ảnh và tư liệu, ghi tên di sản, một điều em biết và một việc nên làm khi tham quan.",
+    "outcome": "Nêu được một nét của di sản và một cách ứng xử có trách nhiệm."
+  },
+  {
+    "grade": 4,
+    "stationId": "g4-station-3",
+    "hotspotId": "g4-station-3-textbook-point-2",
+    "subject": "Lịch sử và Địa lí",
+    "lesson": "Bài 2: Thiên nhiên và con người ở địa phương em",
+    "source": "https://www.truonghocsoquocgia.vn/sach/lich-su-va-dia-li-4-tn",
+    "reason": "Dịch vụ du lịch là ví dụ để liên hệ cảnh quan với hoạt động của người dân.",
+    "task": "Chọn một cảnh quan và một dịch vụ phù hợp. Giải thích vì sao hai yếu tố đó có liên hệ.",
+    "outcome": "Ghép được một ví dụ hợp lí và giải thích bằng chi tiết quan sát."
+  },
+  {
+    "grade": 4,
+    "stationId": "g4-thu-bon-hon-kem",
+    "hotspotId": "g4-thu-bon-hon-kem-textbook-point-2",
+    "subject": "Lịch sử và Địa lí",
+    "lesson": "Bài 2: Thiên nhiên và con người ở địa phương em",
+    "source": "https://www.truonghocsoquocgia.vn/sach/lich-su-va-dia-li-4-tn",
+    "reason": "Sông Thu Bồn giúp học sinh liên hệ một đặc điểm tự nhiên với đời sống dọc sông.",
+    "task": "Xem tư liệu rồi nêu một cách người dân sử dụng không gian ven sông và một việc giữ sạch nước.",
+    "outcome": "Nêu được một ví dụ từ tư liệu và một hành động bảo vệ."
+  },
+  {
+    "grade": 4,
+    "stationId": "g4-station-4",
+    "hotspotId": "g4-station-4-textbook-point-1",
+    "subject": "Hoạt động trải nghiệm",
+    "lesson": "Tuần 32: Nghề truyền thống",
+    "source": "https://www.truonghocsoquocgia.vn/sach/hoat-dong-trai-nghiem-4-tn",
+    "reason": "Làng đúc đồng Phước Kiều là ngữ liệu để học sinh luyện giới thiệu nghề truyền thống.",
+    "task": "Làm thẻ giới thiệu ngắn ghi tên làng nghề, một sản phẩm và một câu hỏi dành cho người thợ.",
+    "outcome": "Thẻ có tên nghề, sản phẩm đúng tư liệu và câu hỏi phù hợp."
+  },
+  {
+    "grade": 5,
+    "stationId": "g5-ky-anh-me-nhu",
+    "hotspotId": "g5-ky-anh-me-nhu-textbook-point-6",
+    "subject": "Tiếng Việt",
+    "lesson": "Bài 24: Việt Nam quê hương ta",
+    "source": "https://www.truonghocsoquocgia.vn/sach/tieng-viet-5-tap-hai-tn",
+    "reason": "Một di tích địa phương là tư liệu để học sinh luyện giới thiệu quê hương có căn cứ.",
+    "task": "Chọn một di tích trong trạm và giới thiệu trong 30 giây về tên, một chi tiết và lí do nên gìn giữ.",
+    "outcome": "Tên di tích và chi tiết khớp tư liệu. Lời giới thiệu mạch lạc."
+  },
+  {
+    "grade": 5,
+    "stationId": "g5-station-3",
+    "hotspotId": "g5-station-3-textbook-point-1",
+    "subject": "Hoạt động trải nghiệm",
+    "lesson": "Tuần 28: Tự hào về cảnh quan thiên nhiên của quê hương, đất nước",
+    "source": "https://www.truonghocsoquocgia.vn/sach/hoat-dong-trai-nghiem-5-tn",
+    "reason": "Cảnh quan Bà Nà cung cấp ví dụ để học sinh giới thiệu thiên nhiên quê hương.",
+    "task": "Viết lời giới thiệu hai câu về Bà Nà, có một chi tiết về núi hoặc khí hậu theo tư liệu.",
+    "outcome": "Lời giới thiệu có tên địa điểm và ít nhất một chi tiết đúng nguồn."
+  },
+  {
+    "grade": 5,
+    "stationId": "g5-station-4",
+    "hotspotId": "nghs-quan-the",
+    "subject": "Hoạt động trải nghiệm",
+    "lesson": "Tuần 28: Tự hào về cảnh quan thiên nhiên của quê hương, đất nước",
+    "source": "https://www.truonghocsoquocgia.vn/sach/hoat-dong-trai-nghiem-5-tn",
+    "reason": "Tư liệu Ngũ Hành Sơn giúp học sinh giới thiệu cảnh quan với chi tiết quan sát cụ thể.",
+    "task": "Chọn một ảnh quần thể. Làm chú thích gồm tên danh thắng, một đặc điểm và một lời nhắc giữ gìn.",
+    "outcome": "Chú thích đúng tên, có chi tiết từ ảnh và lời nhắc phù hợp."
+  },
+  {
+    "grade": 5,
+    "stationId": "g5-lua-ma-chau",
+    "hotspotId": "g5-lua-ma-chau-textbook-point-3",
+    "subject": "Khoa học",
+    "lesson": "Bài 15: Sinh sản của động vật",
+    "source": "https://www.truonghocsoquocgia.vn/sach/khoa-hoc-5-tn",
+    "reason": "Kén tằm ở làng lụa là ví dụ quan sát một giai đoạn trong vòng đời của động vật.",
+    "task": "Quan sát ảnh kén. Chỉ giai đoạn tạo kén trên sơ đồ vòng đời tằm, rồi nói người thợ tận dụng kén như thế nào.",
+    "outcome": "Xác định đúng vị trí giai đoạn kén trên sơ đồ và nêu công dụng theo tư liệu."
+  },
+  {
+    "grade": 5,
+    "stationId": "g5-station-5",
+    "hotspotId": "g5-station-5-textbook-point-2",
+    "subject": "Khoa học",
+    "lesson": "Bài 28: Chức năng của môi trường đối với sinh vật",
+    "source": "https://www.truonghocsoquocgia.vn/sach/khoa-hoc-5-tn",
+    "reason": "Môi trường dưới tán rừng Ngọc Linh là ví dụ để tìm hiểu điều kiện sống của thực vật.",
+    "task": "Ghi hai đặc điểm môi trường sống của cây sâm theo tư liệu. Nêu một lí do cần giữ môi trường đó.",
+    "outcome": "Nêu được hai đặc điểm theo tư liệu và giải thích được một lí do giữ gìn sinh cảnh."
+  }
+]

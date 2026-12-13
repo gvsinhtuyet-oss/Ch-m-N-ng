@@ -21,7 +21,7 @@ test('each grade 2 station has usable suggestions with an official textbook sour
       assert.ok(integration.source.includes(suggestion.source));
     }
   }
-  assert.equal(stationTextbookSuggestions.length,8);
+  assert.equal(stationTextbookSuggestions.length,9);
   assert.deepEqual(suggestionsForStation(getStationsForGrade(1)[0],'',[]),[]);
 });
 

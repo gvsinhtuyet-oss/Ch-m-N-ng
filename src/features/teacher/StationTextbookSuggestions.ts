@@ -6,7 +6,7 @@ import { normalizeSearch } from './TeacherIntegrationPlanner';
 const vietnamese = 'https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-tieng-viet-2-tap-2.4505230156';
 const science = 'https://sachdientu.nxbgd.vn/thu-vien-so/doc-sach/shs-tu-nhien-va-xa-hoi.4502758495';
 
-interface Suggestion {
+export interface Suggestion {
   stationId: string;
   hotspotId: string;
   subject: string;
@@ -48,6 +48,13 @@ export const stationTextbookSuggestions: ReadonlyArray<Suggestion> = [
     outcome: 'Nêu được một việc phù hợp, chẳng hạn bỏ rác đúng nơi, và giải thích được lợi ích.',
   },
   {
+    stationId: 'g2-station-2', hotspotId: 'g2s2-son-tra',
+    subject: 'Tiếng Việt', lesson: 'Bài 26: Trên các miền đất nước', source: vietnamese,
+    placement: 'Vận dụng', reason: 'Sơn Trà là ví dụ địa phương để học sinh luyện giới thiệu một cảnh đẹp của đất nước.',
+    task: 'Xem ảnh Sơn Trà. Nói tên địa điểm và một chi tiết em nhìn thấy trong ảnh.',
+    outcome: 'Nói được tên Sơn Trà và nêu đúng một chi tiết theo ảnh.',
+  },
+  {
     stationId: 'g2-station-3', hotspotId: 'g2s3-thoai',
     subject: 'Tiếng Việt', lesson: 'Bài 23: Bóp nát quả cam', source: vietnamese,
     placement: 'Vận dụng', reason: 'Sau bài đọc, học sinh có thể liên hệ với một nhân vật có công được giới thiệu trong học liệu địa phương.',
@@ -77,13 +84,20 @@ export const stationTextbookSuggestions: ReadonlyArray<Suggestion> = [
   },
 ];
 
-const lessonKey = (title: string) => normalizeSearch(title)
-  .replace(/^bai\s+\d+[.:\s-]+/, '').replace(/^doc\s*[:.-]?\s+/, '').replace(/[.!?]+$/, '').trim();
-const subjectKey = (subject: string) => normalizeSearch(subject).replace(/^tnxh$/, 'tu nhien va xa hoi');
+export const words = (value: string) => normalizeSearch(value).replace(/[^a-z0-9]+/g, ' ').trim();
+export const subjectKey = (value: string) => {
+  const key = words(value);
+  if (/^(tn\s*xh|tn va xh|tu nhien (va )?xa hoi)$/.test(key)) return 'tu nhien va xa hoi';
+  return key === 'tv' ? 'tieng viet' : key;
+};
+export const lessonTitle = (value: string) => words(value)
+  .replace(/^(?:bai\s+)?\d+(?:\s+|$)/, '').replace(/^doc\s+/, '').trim();
+export const lessonNumber = (value: string) => Number(words(value).match(/^(?:bai\s+)?(\d+)(?:\s|$)/)?.[1] || 0);
 
 export function matchingStationLessonRows(suggestion: Suggestion, records: GddpRecord[]) {
   return records.filter(row => row.grade === 2 && subjectKey(row.subject) === subjectKey(suggestion.subject)
-    && lessonKey(row.lesson) === lessonKey(suggestion.lesson));
+    && lessonTitle(row.lesson) === lessonTitle(suggestion.lesson)
+    && (!lessonNumber(row.lesson) || lessonNumber(row.lesson) === lessonNumber(suggestion.lesson)));
 }
 
 export function suggestionsForStation(station: Station, hotspotId: string, records: GddpRecord[]) {

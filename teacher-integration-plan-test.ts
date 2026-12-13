@@ -1,3 +1,4 @@
+import './imported-textbook-review-test';
 import './station-textbook-suggestions-test';
 import test from 'node:test';
 import assert from 'node:assert/strict';

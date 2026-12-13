@@ -111,7 +111,7 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
         const normalized=result?withWorkspaceDefaults(result,result.grade):null;
         setRemote(normalized);
         // Never silently replace local draft edits or save to Firestore on load.
-        if(normalized&&!loadedLocalWithContent.current&&!touched.current){
+        if(normalized&&(!initialStationId||normalized.grade===currentGrade)&&!loadedLocalWithContent.current&&!touched.current){
           setPlan(normalized);setCurrentGrade(normalized.grade);
         }
         setReady(true);setServerChecked(true);
@@ -270,14 +270,12 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
 
     {page==='station'&&<section aria-label="Tìm bài SGK từ học liệu" className="space-y-4 rounded-2xl border border-sky-200 bg-sky-50 p-4">
       <h3 className="text-lg font-black text-sky-950">Tìm bài SGK để tích hợp</h3>
-      {plan.grade!==2 ? <p className="text-sm text-slate-700">Đợt đầu đã có gợi ý cho khối 2. Chọn Khối 2 ở trên để tra cứu.</p> :
-        <>
           <div className="grid gap-3 sm:grid-cols-2">
             <label className="text-sm font-semibold">Trạm học liệu
               <select className={field+' mt-1'} value={selectedStation?.id||''}
                 onChange={e=>{setStationId(e.target.value);setHotspotId('');}}>
                 <option value="">Chọn một trạm</option>
-                {allStationsInCurrentGrade.filter(station=>station.grade===2).map(station=>
+                {allStationsInCurrentGrade.filter(station=>station.grade===plan.grade).map(station=>
                   <option key={station.id} value={station.id}>{station.titleVi}</option>)}
               </select>
             </label>
@@ -322,7 +320,6 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
               {plan.book!==DEFAULT_BOOK&&<p className="text-xs text-amber-900">Hãy chọn bộ sách Kết nối tri thức với cuộc sống để thêm gợi ý này.</p>}
             </article>;
           })}
-        </>}
     </section>}
 
     {page==='suggest'&&<div className="space-y-4 rounded-2xl border border-blue-100 bg-blue-50/40 p-3 sm:p-5">
@@ -410,7 +407,7 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
           {pendingImport.records.map(r=><li key={r.id} className="border-b border-slate-100 pb-2 last:border-0 last:pb-0">
             <span className="font-semibold">{r.subject}{r.week?' · Tuần '+r.week:''} · {r.lesson}</span>
             <p className="break-words text-slate-600">{r.content}</p>
-            {plan.grade===2&&plan.book===DEFAULT_BOOK&&
+            {plan.book===DEFAULT_BOOK&&
               <ImportedLessonReview record={r} stations={allStationsInCurrentGrade} selected={importLinks[r.id]}
                 onSelect={link=>setImportLinks(previous=>({...previous,[r.id]:link}))} />}
           </li>)}
@@ -419,7 +416,7 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
           <button type="button" className={mainButton} onClick={()=>{
             if(plan.records.length&&!window.confirm('Thay '+plan.records.length+' bài đang chỉnh bằng '+pendingImport.records.length+' bài vừa nhập? Hãy tải bản sao trước khi tiếp tục.'))return;
             const records=pendingImport.records.map(record=>{
-              const link=plan.grade===2&&plan.book===DEFAULT_BOOK?importLinks[record.id]:undefined;
+              const link=plan.book===DEFAULT_BOOK?importLinks[record.id]:undefined;
               return link ? {...record,resourceLinks:[link]} : record;
             });
             edit({records});setPendingImport(null);setImportLinks({});setExpandedId('');
@@ -436,7 +433,7 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
         {plan.records.map((r,index)=>{
           const open=expandedId===r.id;
           const confirmedResources=r.resourceLinks?.length ? matchGddpResources(r,allStationsInCurrentGrade) : [];
-          const review=plan.grade===2&&plan.book===DEFAULT_BOOK?reviewImportedLesson(r):undefined;
+          const review=plan.book===DEFAULT_BOOK?reviewImportedLesson(r):undefined;
           const suggestedResources=review ? reviewImportedResources(r,allStationsInCurrentGrade,
             review.status==='matched'?review.lessons[0]:undefined) : matchGddpResources({...r,resourceLinks:[]},allStationsInCurrentGrade);
           const candidates=[...confirmedResources,...suggestedResources.filter(item=>!confirmedResources.some(confirmed=>

@@ -11,7 +11,11 @@ export function TeacherTextbookLibrary({grade}: {grade: number}) {
   const [query, setQuery] = useState('');
   const books = officialTextbooks.filter(book=>book.grade===grade);
   const search = searchText(query);
-  const visible = books.filter(book=>!search||searchText(book.title).includes(search));
+  const terms = search.split(/\s+/).filter(Boolean);
+  const visible = books.filter(book=>{
+    const title = searchText(book.title);
+    return terms.every(term=>title.includes(term));
+  });
   return <section aria-labelledby="teacher-textbook-library-title" className="space-y-3 rounded-2xl border border-sky-200 bg-sky-50 p-4">
     <div className="space-y-1">
       <h3 id="teacher-textbook-library-title" className="text-lg font-black text-sky-950">Nguồn SGK lớp {grade}</h3>

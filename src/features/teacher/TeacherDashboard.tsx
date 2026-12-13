@@ -129,7 +129,7 @@ const TeacherDashboardCore: React.FC<{demoClassPanel?:React.ReactNode;demoResult
         </div>
       </header>
 
-      {activeTab === 'workspace' && <TeacherWorkspace initialStationId={integrationStationId} onOpenClassroom={()=>navigateSection('classrooms')}/>}
+      {activeTab === 'workspace' && <TeacherWorkspace onOpenClassroom={()=>navigateSection('classrooms')} initialStationId={integrationStationId}/>}
       {activeTab === 'gddp' && <GddpTeacherLookup stations={allStationsInCurrentGrade} currentGrade={currentGrade} onGradeChange={setCurrentGrade} onOpenStudentStage1={station=>openStation(station,1)} />}
 
       {/* TAB 1: DẠY HỌC */}

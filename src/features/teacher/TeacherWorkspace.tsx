@@ -1,7 +1,7 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {useApp} from '../../contexts/AppContext';
 import type {GddpRecord} from '../../services/GddpService';
-import {workspaceRequest,importPlan,downloadPlanTemplate,type TeacherWorkspace as Workspace} from '../../services/TeacherWorkspaceService';
+import {workspaceRequest,previewPlanImport,downloadPlanTemplate,type TeacherWorkspace as Workspace} from '../../services/TeacherWorkspaceService';
 import {GddpTeacherLookup} from './GddpTeacherLookup';
 import {QuickLessonPlanButton} from './QuickLessonPlan';
 import {matchGddpResources} from '../../services/GddpResourceMatcher';
@@ -85,7 +85,7 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
   const [subject,setSubject]=useState('');
   const [query,setQuery]=useState('');
   const [selectedSuggestionId,setSelectedSuggestionId]=useState('');
-  const [pendingImport,setPendingImport]=useState<{name:string;records:GddpRecord[]}|null>(null);
+  const [pendingImport,setPendingImport]=useState<{name:string;grade:number;year:string;records:GddpRecord[];warnings:string[]}|null>(null);
   const [expandedId,setExpandedId]=useState('');
   const [teachId,setTeachId]=useState('');
   const [sharing,setSharing]=useState(false);
@@ -170,7 +170,7 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
   }
   async function importFile(file:File){
     setBusy(true);setError('');setPendingImport(null);
-    try{const records=await importPlan(file,plan.grade);setPendingImport({name:file.name,records});setPage('plan');}
+    try{const result=await previewPlanImport(file,plan.grade);setPendingImport({name:file.name,grade:plan.grade,year:plan.year,...result});setPage('plan');}
     catch(e){setError((e as Error).message);}
     finally{setBusy(false);}
   }
@@ -246,7 +246,12 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
         className={page==='suggest'?mainButton:outlineButton}>1. Chọn bài và gợi ý tích hợp</button>
       <button type="button" aria-current={page==='plan'?'page':undefined} onClick={()=>setPage('plan')}
         className={page==='plan'?mainButton:outlineButton}>2. Duyệt và quản lý kế hoạch ({plan.records.length})</button>
+      <label className={outlineButton+' focus-within:ring-2 focus-within:ring-blue-500'+(busy?' opacity-60':' cursor-pointer')}>{busy?'Đang xử lý…':'Nhập kế hoạch'}
+        <input type="file" accept=".pdf,.docx,.xlsx" className="sr-only" disabled={busy} aria-describedby="teacher-import-help"
+          onChange={e=>{const file=e.target.files?.[0];e.target.value='';if(file)void importFile(file);}}/>
+      </label>
     </nav>
+    <p id="teacher-import-help" className="mt-2 text-xs text-slate-600">PDF, Word hoặc Excel · Tối đa 5 MB. PDF cần có chữ chọn được và tối đa 20 trang. Tệp được đọc trên thiết bị.</p>
 
     {page==='suggest'&&<div className="space-y-4 rounded-2xl border border-blue-100 bg-blue-50/40 p-3 sm:p-5">
       <div>
@@ -318,19 +323,22 @@ export function TeacherWorkspace({onOpenClassroom}:{onOpenClassroom?:()=>void}={
           <button type="button" className={outlineButton} disabled={plan.records.length>=MAX_PLAN_RECORDS}
             onClick={()=>addRecord({id:newId(),grade:plan.grade,subject:'',week:'',lesson:'',content:'',integrationType:'Liên hệ',activity:'',outcomes:'',teachingSuggestion:'',resourceLinks:[]})}>+ Thêm bài thủ công</button>
           <button type="button" className={outlineButton} onClick={()=>void downloadPlanTemplate().catch(e=>setError((e as Error).message))}>Tải mẫu Excel</button>
-          <label className={outlineButton+' cursor-pointer'}>Nhập Word / Excel
-            <input type="file" accept=".docx,.xlsx" className="sr-only"
-              onChange={e=>{const file=e.target.files?.[0];e.target.value='';if(file)void importFile(file);}}/>
-          </label>
         </div>
       </div>
 
-      {pendingImport&&<div className="space-y-2 rounded-2xl border-2 border-amber-300 bg-amber-50 p-4">
+      {pendingImport?.grade===plan.grade&&pendingImport.year===plan.year&&<div className="space-y-2 rounded-2xl border-2 border-amber-300 bg-amber-50 p-4">
         <h4 className="font-black text-amber-950">Xem trước dữ liệu nhập: {pendingImport.name}</h4>
         <p className="text-sm text-amber-900">{pendingImport.records.length} bài · Khối {plan.grade}.
-          Bảng hiện tại sẽ không bị thay đổi nếu bạn hủy.</p>
-        <ul className="list-disc pl-5 text-sm text-slate-800">
-          {pendingImport.records.slice(0,5).map(r=><li key={r.id}>{r.subject} · {r.lesson}</li>)}
+          Đối chiếu môn, tên bài và nội dung với tệp gốc trước khi dùng.</p>
+        {pendingImport.warnings.length>0&&<ul className="list-disc pl-5 text-sm font-medium text-amber-950">
+          {pendingImport.warnings.map(warning=><li key={warning}>{warning}</li>)}
+        </ul>}
+        <ul className="max-h-64 space-y-2 overflow-y-auto rounded-xl border border-amber-200 bg-white p-3 text-sm text-slate-800"
+          tabIndex={0} aria-label="Các bài đọc từ tệp">
+          {pendingImport.records.map(r=><li key={r.id} className="border-b border-slate-100 pb-2 last:border-0 last:pb-0">
+            <span className="font-semibold">{r.subject}{r.week?' · Tuần '+r.week:''} · {r.lesson}</span>
+            <p className="break-words text-slate-600">{r.content}</p>
+          </li>)}
         </ul>
         <div className="flex flex-wrap gap-2">
           <button type="button" className={mainButton} onClick={()=>{

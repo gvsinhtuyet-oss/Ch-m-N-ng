@@ -4,6 +4,8 @@ import type {GddpRecord} from '../../services/GddpService';
 import {workspaceRequest,previewPlanImport,downloadPlanTemplate,type TeacherWorkspace as Workspace} from '../../services/TeacherWorkspaceService';
 import {GddpTeacherLookup} from './GddpTeacherLookup';
 import {QuickLessonPlanButton} from './QuickLessonPlan';
+import {ImportedLessonReview} from './ImportedLessonReview';
+import {reviewImportedLesson,reviewImportedResources} from './ImportedTextbookReview';
 import {makeStationLessonDraft,prepareStationIntegration,suggestionsForStation} from './StationTextbookSuggestions';
 import {matchGddpResources} from '../../services/GddpResourceMatcher';
 import {authService} from '../../services/AuthService';
@@ -87,6 +89,7 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
   const [query,setQuery]=useState('');
   const [selectedSuggestionId,setSelectedSuggestionId]=useState('');
   const [pendingImport,setPendingImport]=useState<{name:string;grade:number;year:string;records:GddpRecord[];warnings:string[]}|null>(null);
+  const [importLinks,setImportLinks]=useState<Record<string,NonNullable<GddpRecord['resourceLinks']>[number]|undefined>>({});
   const [expandedId,setExpandedId]=useState('');
   const [teachId,setTeachId]=useState('');
   const [sharing,setSharing]=useState(false);
@@ -174,7 +177,7 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
     finally{setBusy(false);}
   }
   async function importFile(file:File){
-    setBusy(true);setError('');setPendingImport(null);
+    setBusy(true);setError('');setPendingImport(null);setImportLinks({});
     try{const result=await previewPlanImport(file,plan.grade);setPendingImport({name:file.name,grade:plan.grade,year:plan.year,...result});setPage('plan');}
     catch(e){setError((e as Error).message);}
     finally{setBusy(false);}
@@ -402,15 +405,22 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
           {pendingImport.records.map(r=><li key={r.id} className="border-b border-slate-100 pb-2 last:border-0 last:pb-0">
             <span className="font-semibold">{r.subject}{r.week?' · Tuần '+r.week:''} · {r.lesson}</span>
             <p className="break-words text-slate-600">{r.content}</p>
+            {plan.grade===2&&plan.book===DEFAULT_BOOK&&
+              <ImportedLessonReview record={r} stations={allStationsInCurrentGrade} selected={importLinks[r.id]}
+                onSelect={link=>setImportLinks(previous=>({...previous,[r.id]:link}))} />}
           </li>)}
         </ul>
         <div className="flex flex-wrap gap-2">
           <button type="button" className={mainButton} onClick={()=>{
             if(plan.records.length&&!window.confirm('Thay '+plan.records.length+' bài đang chỉnh bằng '+pendingImport.records.length+' bài vừa nhập? Hãy tải bản sao trước khi tiếp tục.'))return;
-            edit({records:pendingImport.records});setPendingImport(null);setExpandedId('');
+            const records=pendingImport.records.map(record=>{
+              const link=plan.grade===2&&plan.book===DEFAULT_BOOK?importLinks[record.id]:undefined;
+              return link ? {...record,resourceLinks:[link]} : record;
+            });
+            edit({records});setPendingImport(null);setImportLinks({});setExpandedId('');
             setNotice('Đã nhập bảng. Chọn “Duyệt học liệu” ở từng bài để xem và xác nhận điểm khám phá phù hợp.');
           }}>Dùng bảng đã xem</button>
-          <button type="button" className={outlineButton} onClick={()=>setPendingImport(null)}>Hủy nhập</button>
+          <button type="button" className={outlineButton} onClick={()=>{setPendingImport(null);setImportLinks({});}}>Hủy nhập</button>
         </div>
       </div>}
 
@@ -421,7 +431,9 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
         {plan.records.map((r,index)=>{
           const open=expandedId===r.id;
           const confirmedResources=r.resourceLinks?.length ? matchGddpResources(r,allStationsInCurrentGrade) : [];
-          const suggestedResources=matchGddpResources({...r,resourceLinks:[]},allStationsInCurrentGrade);
+          const review=plan.grade===2&&plan.book===DEFAULT_BOOK?reviewImportedLesson(r):undefined;
+          const suggestedResources=review ? reviewImportedResources(r,allStationsInCurrentGrade,
+            review.status==='matched'?review.lessons[0]:undefined) : matchGddpResources({...r,resourceLinks:[]},allStationsInCurrentGrade);
           const candidates=[...confirmedResources,...suggestedResources.filter(item=>!confirmedResources.some(confirmed=>
             confirmed.station.id===item.station.id&&confirmed.hotspot.id===item.hotspot.id))];
           const checkedLabel=confirmedResources.length ? confirmedResources.length+' đã xác nhận' : 'Chưa xác nhận';

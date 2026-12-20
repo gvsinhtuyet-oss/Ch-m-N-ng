@@ -30,7 +30,8 @@ export async function checkDiscovery(browser, url) {
         await handle.asElement().tap();
       };
       await tap('Khám phá thêm');
-      assert.equal(await page.$eval('.cdn-tile',els=>els.length),4);
+      await page.waitForSelector('dialog[open] .cdn-tile');
+      assert.equal(await page.evaluate(()=>document.querySelectorAll('.cdn-tile').length),4);
       assert.ok(await page.$eval('dialog',d=>d.scrollWidth<=d.clientWidth+1 && d.scrollHeight<=d.clientHeight+1));
       await tap('Suối và thác');
       await page.waitForFunction(()=>document.querySelector('dialog img')?.naturalWidth>0,{timeout:8000});

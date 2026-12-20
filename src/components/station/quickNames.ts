@@ -84,3 +84,15 @@ export const pictures:Record<string,string>={
 
 pictures['Làng gốm Thanh Hà']=pictures['Gốm Thanh Hà'];
 pictures['Làng rau Trà Quế']=pictures['Rau Trà Quế'];
+Object.assign(pictures, {
+ 'Nam Ô':'/images/real-photos/nam-o-lang.webp',
+ 'Thúng chai Thọ Quang':'/images/real-photos/thung-thanh-pham.webp',
+ 'Cù Lao Chàm':'/learning/grade2/media/g2s2-cu-lao.webp',
+ 'Ngũ Hành Sơn':'/learning/grade45/photos/ngu-hanh.webp',
+ 'Bảo tàng Điêu khắc Chăm':'/learning/grade45/photos/cham.webp',
+ 'Nguyễn Tri Phương':'/learning/grade1/media/nguyen-tri-phuong.webp',
+ 'Nguyễn Văn Thoại':'/learning/grade2/media/g2s3-thoai.webp',
+ 'Phan Châu Trinh':'/learning/grade3/photos/phan-chau-trinh.webp',
+ 'Trần Quý Cáp':'/learning/grade3/photos/tran-quy-cap.webp',
+ 'Huỳnh Thúc Kháng':'/learning/grade3/photos/huynh-thuc-khang.webp'
+});

@@ -1,3 +1,4 @@
+import {shelves,pictures} from './quickNames';
 import {questionsFor,sourceLabel,sources} from './knowledge';
 import React, {useEffect, useRef, useState} from 'react';
 import {ALL_25_STATIONS} from '../../data/allStations';
@@ -30,15 +31,21 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
   const deck = questionsFor(id);
   const [index,choose] = useState(0);
   const card = deck[index];
-  const labels = [...beaches.map(p=>p[0]),'Em thắc mắc','Có liên quan','Em kể nhé','10 câu hỏi'];
+  const groups = shelves[id] || [];
+  const [group,setGroup] = useState(0);
+  const [photo,setPhoto] = useState('');
+  const labels = [...beaches.map(p=>p[0]),'Em thắc mắc','Có liên quan','Em kể nhé','10 câu hỏi']
+    .map((label,i)=>({label,i}));
+  if (groups.length) labels.unshift({label:'Tên và ảnh',i:beaches.length+4});
   const beach = beaches[active];
   const page = active-beaches.length;
-  const read = () => {
+  const stop = () => {audioService.stopNarration(); setReading(false); notify('');};
+  const read = (item?:string) => {
     notify('');
-    if (reading) { audioService.stopNarration(); setReading(false); return; }
-    const text = page===3 ? card.q+' '+card.a : beach ? [beach[0],beach[1],beach[2],hint?beach[3]:''].join('. ')
+    if (reading && !item) { audioService.stopNarration(); setReading(false); return; }
+    const text = item || (page===4 ? groups[group][1].join('. ') : page===3 ? card.q+' '+card.a : beach ? [beach[0],beach[1],beach[2],hint?beach[3]:''].join('. ')
       : page===0 ? question+' '+explanation
-      : page===1 ? related.map(p=>p.label+'. '+p.keyFactVi).join(' ') : task;
+      : page===1 ? related.map(p=>p.label+'. '+p.keyFactVi).join(' ') : task);
     setReading(true);
     audioService.speakNarration(text,'vi-VN',()=>setReading(false),reason=>{
       setReading(false);
@@ -63,11 +70,11 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
     </div>
     <div style={{padding:14,lineHeight:1.55,overflowWrap:'anywhere'}}>
       <div style={{display:'flex',flexWrap:'wrap',gap:6,marginBottom:12}}>
-        {labels.map((label,i)=><button type="button" key={label} aria-pressed={i===active}
+        {labels.map(({label,i})=><button type="button" key={label} aria-pressed={i===active}
           style={{fontSize:14,minHeight:44,padding:'6px 10px',borderRadius:20,background:i===active?'#075e75':'#d4f3fa',color:i===active?'white':'#16405a'}}
           onClick={()=>{audioService.stopNarration(); setReading(false); notify(''); select(i); reveal(false)}}>{label}</button>)}
       </div>
-      <button type="button" onClick={read} style={{minHeight:44,color:'#075e75',fontWeight:700}}>
+      <button type="button" onClick={()=>read()} style={{minHeight:44,color:'#075e75',fontWeight:700}}>
         {reading?'■ Dừng đọc':'🔊 Nghe nội dung'}
       </button>
       {message && <p role="status">{message}</p>}
@@ -79,6 +86,9 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
             {hint?<p>💡 {beach[3]}</p>:<button type="button" style={{minHeight:44,textDecoration:'underline'}} onClick={()=>reveal(true)}>Xem gợi ý</button>}
           </div>
         </>}
+        {page===4 && <QuickGallery id={id} group={group} photo={photo}
+          switchGroup={i=>{stop();setGroup(i);setPhoto('');}}
+          pick={name=>{setPhoto(name);read(name);}}/>}
         {page===3 && card && <QuestionCard card={card} index={index} total={deck.length} choose={next=>{
           audioService.stopNarration(); setReading(false); notify(''); choose(next);
         }}/>}
@@ -121,4 +131,34 @@ export function QuestionCard({card,index,total,choose}:{
               <small key={code} style={{display:'block',overflowWrap:'anywhere'}}>{code} · {sources[code]}</small>)}
           </details>
         </article>;
+}
+
+export function QuickGallery({id,group,photo,switchGroup,pick}:{
+  id:string;group:number;photo:string;switchGroup:(i:number)=>void;pick:(name:string)=>void
+}) {
+  const groups=shelves[id];
+  return <>
+    {groups.length>1 && <div style={{display:'flex',gap:6,overflowX:'auto',paddingBottom:8}}>
+      {groups.map(([title],i)=><button type="button" key={title} aria-pressed={i===group}
+        style={{flexShrink:0,borderRadius:14,padding:'8px 12px',minHeight:44,background:i===group?'#ffdf85':'#fff'}}
+        onClick={()=>switchGroup(i)}>{title}</button>)}
+    </div>}
+    <p style={{fontSize:14}}>Chạm vào tên để nghe đọc. {group+1}/{groups.length}</p>
+    {photo && pictures[photo] && <figure>
+      <LearningImage key={photo} src={pictures[photo]} honestFallback alt={photo}
+        style={{width:'100%',maxHeight:'28vh',objectFit:'contain'}}/>
+      <figcaption style={{textAlign:'center',fontWeight:700}}>{photo}</figcaption>
+    </figure>}
+    <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(126px,100%),1fr))',gap:8,marginTop:8}}>
+      {groups[group][1].map(name=><button type="button" key={name} aria-pressed={photo===name}
+        onClick={()=>pick(name)} style={{background:photo===name?'#d4f3fa':'white',border:'1px solid #9ecdd7',minHeight:48,
+          fontSize:16,lineHeight:1.3,padding:7,borderRadius:12,fontWeight:600}}>
+        {pictures[name] && <LearningImage src={pictures[name]} alt="" loading="lazy" honestFallback
+          style={{width:'100%',height:78,objectFit:'cover',borderRadius:8,marginBottom:5}}/>}
+        {name}
+      </button>)}
+    </div>
+    {groups.length>1 && <button type="button" style={{minHeight:44,color:'#075e75',fontWeight:700}}
+      onClick={()=>switchGroup((group+1)%groups.length)}>Xem nhóm tiếp theo ›</button>}
+  </>;
 }

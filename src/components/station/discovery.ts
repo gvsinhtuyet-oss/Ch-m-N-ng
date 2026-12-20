@@ -1,3 +1,4 @@
+import {shelves} from './quickNames';
 import {questionsFor} from './knowledge';
 
 export const places = [
@@ -58,6 +59,15 @@ export function discoveryAnswer(id:string, input:string) {
   const canonical = (text:string) => norm(text).replace(/ (a|nhi|vay|the)$/, '').replace(/^tai sao /,'vi sao ').replace(/\bko\b/g,'khong');
   const match = questionsFor(id).find(card=>canonical(card.q)===canonical(q));
   if (match) return match.a;
+  if (id==='g1-station-3') {
+    const groups=shelves[id];
+    if (/^(?:da nang (?:con )?co (?:nhieu |nhung )?suoi(?: nao| ko| khong| nua)*|ke ten (?:cac |mot so )?suoi(?: o da nang)?|con suoi nao nua)$/.test(q))
+      return 'Có nhiều suối lắm! Em có thể tìm Suối Hoa, Suối Lương, suối Nà Nghệ, suối Mơ Loong và suối Vũng Bọt. Em mở “Tên và ảnh” để nghe thêm nhé!';
+    if (/^(?:con |ke ten |da nang co )?(?:nhung |cac )?thac(?: nao| nua| o da nang)*$/.test(q))
+      return 'Em thử tìm '+groups[6][1].slice(0,5).join(', ')+'. Còn nhiều tên khác ở mục “Tên và ảnh” nhé!';
+    if (/^(?:co |da nang co )?suoi (?:nuoc )?nong(?: nao| khong| ko| o da nang)*$/.test(q))
+      return 'Em có thể tìm hiểu '+groups[2][1].join(', ')+'.';
+  }
   if (id === 'g3-station-1') return seaAnswer(q);
 }
 

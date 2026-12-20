@@ -170,7 +170,7 @@ export function QuestionCard({card,index,total,choose}:{
         </article>;
 }
 
-const online:Record<string,{url:string;source:string;author:string;license:string}>={
+export const online:Record<string,{url:string;source:string;author:string;license:string}>={
   "Cầu Rồng": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Dragon_Bridge_Da_Nang_2.jpg/960px-Dragon_Bridge_Da_Nang_2.jpg",
     "source": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge_Da_Nang_2.jpg",
@@ -206,13 +206,129 @@ const online:Record<string,{url:string;source:string;author:string;license:strin
     "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
     "author": "Darklight786",
     "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Cầu Trần Thị Lý": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Tran_Thi_Ly_Bridge.jpg/960px-Tran_Thi_Ly_Bridge.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tran_Thi_Ly_Bridge.jpg",
+    "author": "Christophe95",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Bánh tét": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Banh_Tet.jpg/960px-Banh_Tet.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Banh_Tet.jpg",
+    "author": "Ron Diggity",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "An Bàng": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg",
+    "author": "Alexkom000",
+    "license": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "Bài chòi": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG/960px-B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG",
+    "author": "LÊ TẤN LỘC",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Thác Tiên": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Thac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg/960px-Thac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+    "author": "Congtroidonggiang",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Thác Trứng Rồng": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Thac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg/960px-Thac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+    "author": "Congtroidonggiang",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Bảo tàng Đà Nẵng": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/B%E1%BA%A3o_t%C3%A0ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
+    "author": "Linhcandng",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Non Nước": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Non_nuoc_Basket_boats.jpg/960px-Non_nuoc_Basket_boats.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANon_nuoc_Basket_boats.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Đèo Hải Vân": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hai_Van_pass.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hai_Van_pass.jpg",
+    "author": "terence",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "Âm Phủ": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Thuy_Son_Am_Phu_Cave_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thuy_Son_Am_Phu_Cave_2.jpg",
+    "author": "Christophe95",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Sông Hàn": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Han_River.jpg/960px-Han_River.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Han_River.jpg",
+    "author": "Pthhieubilly",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Sông Cổ Cò": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg/960px-C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
+    "author": "Lê Huỳnh Bộ",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
   }
+};
+const onlineNotes:Record<string,string>={
+  "Sông Cổ Cò": "Cầu Cổ Cò bắc qua sông Cổ Cò",
+  "Bảo tàng Đà Nẵng": "Ảnh tư liệu Bảo tàng Đà Nẵng năm 2018, trước khi chuyển địa điểm",
+  "Thác Tiên": "Thác Tiên tại Cổng Trời Đông Giang",
+  "Thác Trứng Rồng": "Thác Trứng Rồng tại Cổng Trời Đông Giang",
+  "Non Nước": "Thuyền thúng trên bãi biển Non Nước",
+  "Bài chòi": "Bài chòi ở Hội An",
+  "Suối khoáng nóng Núi Thần Tài": "Công viên suối khoáng nóng Núi Thần Tài",
+  "An Bàng": "Bãi biển An Bàng tháng 11/2024"
+};
+export const sourcePages:Record<string,string>={
+  "Kéo co": "https://baodanang.vn/240-van-dong-vien-du-giai-keo-co-dai-hoi-the-duc-the-thao-thanh-pho-da-nang-3335813.html",
+  "Đập niêu đất": "https://commons.wikimedia.org/wiki/File%3AB%E1%BB%8Bt_m%E1%BA%AFt_%C4%91%E1%BA%ADp_ni%C3%AAu_-_H%E1%BB%99i_Lim%2C_B%E1%BA%AFc_Ninh.JPG",
+  "Suối Mơ Loong": "https://namgiang.danang.gov.vn/du-lich/xa-nam-giang-khao-sat-tiem-nang-du-lich-sinh-thai-348831",
+  "Suối Nà Nghệ": "https://baodanang.vn/la-lam-ho-giang-thom-suoi-na-nghe-3305710.html",
+  "Suối Vũng Bọt": "https://baodanang.vn/kham-pha-ve-dep-quyen-ru-cua-ta-lang-gian-bi-3196191.html",
+  "Suối Sông Hương": "https://baodanang.vn/suoi-song-huong-3195786.html",
+  "Suối Nước Ví": "https://baodanang.vn/hoang-so-thac-nuoc-vi-3082345.html",
+  "Suối nước nóng Tây Viên": "https://baodanang.vn/huyen-tich-suoi-nuoc-nong-tay-vien-3235490.html",
+  "Suối nước nóng A Păng": "https://baodanang.vn/suoi-nong-a-pang-3082455.html",
+  "Khe Răm": "https://baodanang.vn/hoang-so-khe-ram-3196581.html",
+  "Thác Bạch Lan": "https://baodanang.vn/suoi-song-huong-3195786.html",
+  "Thác Mây Treo": "https://baodanang.vn/hung-vi-thac-may-treo-3287039.html",
+  "Thác Khe Lim": "https://baodaklak.vn/channel/8427/201906/ky-thu-thac-khe-lim-5635520/",
+  "Hòn Lao": "https://dt.gov.vn/data/chua-hai-tang",
+  "Rừng dừa Bảy Mẫu": "https://baodanang.vn/trong-10-thang-khu-du-lich-rung-dua-bay-mau-cam-thanh-don-1-65-trieu-luot-khach-3357456.html",
+  "Mân Thái": "https://baodanang.vn/duoi-anh-binh-minh-3344908.html",
+  "Phạm Văn Đồng": "https://baodanang.vn/soi-noi-phong-trao-luyen-tap-street-workout-3159833.html",
+  "Trà Nhiêu": "https://baodanang.vn/tra-nhieu-cang-thi-sam-uat-thoi-chua-nguyen-3110188.html",
+  "Núi Chúa ở Bà Nà": "https://baodanang.vn/nui-ba-na-3236379.html",
+  "Hoa Nghiêm": "https://baodanang.vn/kham-pha-son-ky-thuy-tu-o-ngu-hanh-son-3195770.html",
+  "Sông Cu Đê": "https://baodanang.vn/tram-tich-cu-de-3091590.html",
+  "Sông Lỗ Đông": "https://baovinhlong.com.vn/mon-ngon/202111/ruou-can-phu-tuc-ca-uc-lo-dong-3088144/",
+  "Cảng Chu Lai": "https://thangdien.danang.gov.vn/chi-tiet-tin/group/113/nid/4347/don-bay-tu-kinh-te-bien",
+  "Trà Nam": "https://baodanang.vn/phat-trien-vung-sam-va-duoc-lieu-quang-nam-huong-den-san-pham-hang-hoa-3025727.html",
+  "Trà Tập": "https://baodanang.vn/khao-sat-doi-song-dong-bao-dan-toc-thieu-so-tai-xa-tra-tap-3300492.html"
 };
 export function QuickGallery({id,group,photo,switchGroup,pick}:{
   id:string;group:number;photo:string;switchGroup:(i:number)=>void;pick:(name:string)=>void
 }) {
   const groups=shelves[id];
   const external=online[photo];
+  const pageUrl=sourcePages[photo];
+  const focusPhoto=useRef<HTMLDivElement>(null);
+  useEffect(()=>{
+    if(photo && (pictures[photo]||external||pageUrl)){
+      focusPhoto.current?.scrollIntoView({block:'nearest'});
+    }
+  },[photo,external,pageUrl]);
   return <>
     {groups.length>1 && <div style={{display:'flex',gap:6,flexWrap:'wrap',paddingBottom:8}}>
       {groups.map(([title],i)=><button type="button" key={title} aria-pressed={i===group}
@@ -220,22 +336,31 @@ export function QuickGallery({id,group,photo,switchGroup,pick}:{
         onClick={()=>switchGroup(i)}>{title}</button>)}
     </div>}
     <p style={{fontSize:14}}>Chạm vào tên để nghe đọc. {group+1}/{groups.length}</p>
+    <div ref={focusPhoto} style={{scrollMarginTop:60}}>
+    {pageUrl && <aside style={{background:'#e0f6fa',padding:12,borderRadius:16}}>
+      <strong>{photo}</strong>
+      <p>Em cùng thầy cô hoặc ba mẹ xem ảnh tại trang nguồn nhé!</p>
+      <a href={pageUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" style={{display:'inline-block',padding:'10px 0',fontWeight:700,textDecoration:'underline'}}>
+        Xem bài có ảnh tại {new URL(pageUrl).hostname} ↗
+      </a>
+    </aside>}
     {external && <figure>
       <LearningImage key={photo} src={external.url} referrerPolicy="no-referrer" honestFallback alt={photo} style={{width:'100%',height:'27vh',objectFit:'contain'}}/>
-      <figcaption style={{textAlign:'center'}}>{photo} · {external.author} · <a href={external.source} target="_blank" rel="noreferrer" style={{textDecoration:'underline'}}>Wikimedia Commons</a> · <a href={external.license} target="_blank" rel="noreferrer" style={{textDecoration:'underline'}}>CC {external.license.split('/licenses/')[1].toUpperCase().replace('/',' ')}</a></figcaption>
+      <figcaption style={{textAlign:'center'}}>{onlineNotes[photo]||photo} · {external.author} · <a href={external.source} target="_blank" rel="noreferrer" style={{textDecoration:'underline'}}>Wikimedia Commons</a> · <a href={external.license} target="_blank" rel="noreferrer" style={{textDecoration:'underline'}}>CC {external.license.split('/licenses/')[1].toUpperCase().replace('/',' ')}</a></figcaption>
     </figure>}
     {photo && pictures[photo] && <figure>
       <LearningImage key={photo} src={pictures[photo]} honestFallback alt={photo}
-        style={{width:'100%',maxHeight:'28vh',objectFit:'contain'}}/>
+        style={{width:'100%',height:'28vh',objectFit:'contain'}}/>
       <figcaption style={{textAlign:'center',fontWeight:700}}>{photoNotes[photo]||photo}
         {photo==='Thọ Quang' && <small style={{display:'block'}}>commons.wikimedia.org/wiki/File:2024-11-30_Da_Nang%2C_Tho_Quang_Beach.jpg · creativecommons.org/licenses/by/4.0/</small>}
       </figcaption>
     </figure>}
-    {([1,2,3] as const).map(withImage=>{
-      const items=groups[group][1].filter(name=>(pictures[name]?1:online[name]?2:3)===withImage);
+    </div>
+    {([1,2,3,4] as const).map(withImage=>{
+      const items=groups[group][1].filter(name=>(pictures[name]?1:online[name]?2:sourcePages[name]?3:4)===withImage);
       if(!items.length)return null;
       return <React.Fragment key={String(withImage)}>
-      <h3 style={{marginTop:12,fontWeight:800}}>{withImage===1?'Góc ảnh':withImage===2?'Chạm để xem ảnh trực tuyến':'Nghe và gọi tên'}</h3>
+      <h3 style={{marginTop:12,fontWeight:800}}>{withImage===1?'Góc ảnh':withImage===2?'Chạm để xem ảnh trực tuyến':withImage===3?'Xem ảnh cùng người lớn':'Nghe và gọi tên'}</h3>
     <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(126px,100%),1fr))',gap:8,marginTop:8}}>
       {items.map(name=><button type="button" key={name} aria-pressed={photo===name}
         onClick={()=>pick(name)} style={{background:photo===name?'#d4f3fa':'white',border:'1px solid #9ecdd7',minHeight:48,

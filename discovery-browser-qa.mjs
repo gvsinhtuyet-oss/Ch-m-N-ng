@@ -27,7 +27,9 @@ export async function checkDiscovery(browser, url) {
       await page.addScriptTag({content:js.outputFiles[0].text});
       const tap=async text=>{
         const handle=await page.waitForFunction(q=>Array.from(document.querySelectorAll('button')).find(el=>el.textContent.includes(q)),{timeout:5000},text);
-        await handle.asElement().tap();
+        const el=handle.asElement();
+        await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done(true)))));
+        if(width>=960) await el.click(); else await el.tap();
       };
       await tap('Khám phá thêm');
       await page.waitForSelector('dialog[open] .cdn-tile');

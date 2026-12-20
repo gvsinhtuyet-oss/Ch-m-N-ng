@@ -130,7 +130,7 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
         {page===0 && <><strong>{question}</strong><p>{explanation}</p></>}
         {page===1 && related.map(p=><article key={p.ref} style={{background:'white',padding:12,borderRadius:14,marginBottom:12}}>
           <strong>{p.label}</strong>
-          {p.image && <LearningImage src={p.image} alt={p.label} loading="lazy" honestFallback style={{width:'100%',maxHeight:180,objectFit:'contain'}}/>}
+          {p.image && <LearningImage src={p.image} alt={p.label} loading="lazy" honestFallback style={{width:'100%',height:180,objectFit:'contain'}}/>}
           <p>{p.keyFactVi}</p>
         </article>)}
         {page===2 && <><strong>{task}</strong><p>{id.startsWith('g1-')?'Em có thể nói cho bạn nghe hoặc vẽ nhé!':'Em hãy chia sẻ với bạn rồi lắng nghe xem bạn có ý tưởng nào khác nhé!'}</p></>}
@@ -170,10 +170,49 @@ export function QuestionCard({card,index,total,choose}:{
         </article>;
 }
 
+const online:Record<string,{url:string;source:string;author:string;license:string}>={
+  "Cầu Rồng": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Dragon_Bridge_Da_Nang_2.jpg/960px-Dragon_Bridge_Da_Nang_2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge_Da_Nang_2.jpg",
+    "author": "Christophe95",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Chợ Hàn": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Han_Market_Da_Nang.JPG/960px-Han_Market_Da_Nang.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File%3AHan_Market_Da_Nang.JPG",
+    "author": "Dragfyre",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Suối khoáng nóng Núi Thần Tài": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/CVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg/960px-CVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
+    "author": "Linhvvn",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Cửa Đại": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Cua_Dai_Beach_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACua_Dai_Beach_01.jpg",
+    "author": "Dragfyre",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Chợ Cồn": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Con_Market_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACon_Market_1.jpg",
+    "author": "Christophe95",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Tam Thanh": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/B%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
+    "author": "Darklight786",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+};
 export function QuickGallery({id,group,photo,switchGroup,pick}:{
   id:string;group:number;photo:string;switchGroup:(i:number)=>void;pick:(name:string)=>void
 }) {
   const groups=shelves[id];
+  const external=online[photo];
   return <>
     {groups.length>1 && <div style={{display:'flex',gap:6,flexWrap:'wrap',paddingBottom:8}}>
       {groups.map(([title],i)=><button type="button" key={title} aria-pressed={i===group}
@@ -181,6 +220,10 @@ export function QuickGallery({id,group,photo,switchGroup,pick}:{
         onClick={()=>switchGroup(i)}>{title}</button>)}
     </div>}
     <p style={{fontSize:14}}>Chạm vào tên để nghe đọc. {group+1}/{groups.length}</p>
+    {external && <figure>
+      <LearningImage key={photo} src={external.url} referrerPolicy="no-referrer" honestFallback alt={photo} style={{width:'100%',height:'27vh',objectFit:'contain'}}/>
+      <figcaption style={{textAlign:'center'}}>{photo} · {external.author} · <a href={external.source} target="_blank" rel="noreferrer" style={{textDecoration:'underline'}}>Wikimedia Commons</a> · <a href={external.license} target="_blank" rel="noreferrer" style={{textDecoration:'underline'}}>CC {external.license.split('/licenses/')[1].toUpperCase().replace('/',' ')}</a></figcaption>
+    </figure>}
     {photo && pictures[photo] && <figure>
       <LearningImage key={photo} src={pictures[photo]} honestFallback alt={photo}
         style={{width:'100%',maxHeight:'28vh',objectFit:'contain'}}/>
@@ -188,18 +231,18 @@ export function QuickGallery({id,group,photo,switchGroup,pick}:{
         {photo==='Thọ Quang' && <small style={{display:'block'}}>commons.wikimedia.org/wiki/File:2024-11-30_Da_Nang%2C_Tho_Quang_Beach.jpg · creativecommons.org/licenses/by/4.0/</small>}
       </figcaption>
     </figure>}
-    {([true,false] as const).map(withImage=>{
-      const items=groups[group][1].filter(name=>Boolean(pictures[name])===withImage);
+    {([1,2,3] as const).map(withImage=>{
+      const items=groups[group][1].filter(name=>(pictures[name]?1:online[name]?2:3)===withImage);
       if(!items.length)return null;
       return <React.Fragment key={String(withImage)}>
-      <h3 style={{marginTop:12,fontWeight:800}}>{withImage?'Góc ảnh':'Nghe và gọi tên'}</h3>
+      <h3 style={{marginTop:12,fontWeight:800}}>{withImage===1?'Góc ảnh':withImage===2?'Chạm để xem ảnh trực tuyến':'Nghe và gọi tên'}</h3>
     <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(126px,100%),1fr))',gap:8,marginTop:8}}>
       {items.map(name=><button type="button" key={name} aria-pressed={photo===name}
         onClick={()=>pick(name)} style={{background:photo===name?'#d4f3fa':'white',border:'1px solid #9ecdd7',minHeight:48,
           fontSize:16,lineHeight:1.3,padding:7,borderRadius:12,fontWeight:600}}>
         {pictures[name] && <LearningImage src={pictures[name]} alt="" loading="lazy" honestFallback
           style={{width:'100%',height:78,objectFit:'cover',borderRadius:8,marginBottom:5}}/>}
-        {name}
+        {online[name]?"📷 ":""}{name}
       </button>)}
     </div>
     </React.Fragment>;})}

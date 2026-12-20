@@ -1,3 +1,4 @@
+import {questionsFor,sourceLabel,sources} from './knowledge';
 import React, {useEffect, useRef, useState} from 'react';
 import {ALL_25_STATIONS} from '../../data/allStations';
 import {LearningImage} from '../LearningImage';
@@ -11,7 +12,7 @@ export function StationExtra({id}:{id:string}) {
   return <>
     <button type="button" aria-haspopup="dialog" className="rounded-xl bg-cyan-100 px-3 py-2 text-sm font-bold text-cyan-950"
       onClick={()=>{audioService.stopNarration(); setOpen(true);}}>
-      {id==='g3-station-1'?'🌊 Khám phá thêm 5 bãi biển':'🔎 Khám phá thêm'}
+      {id==='g3-station-1'?'🌊 Khám phá thêm về biển':'🔎 Khám phá thêm'}
     </button>
     {open && <LessonOverlay><DiscoveryPanel id={id} close={()=>setOpen(false)}/></LessonOverlay>}
   </>;
@@ -26,13 +27,16 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
   const [question, explanation, task] = themes[id];
   const beaches = id==='g3-station-1'?places:[];
   const related = connections(id,ALL_25_STATIONS);
-  const labels = [...beaches.map(p=>p[0]),'Em thắc mắc','Có liên quan','Em kể nhé'];
+  const deck = questionsFor(id);
+  const [index,choose] = useState(0);
+  const card = deck[index];
+  const labels = [...beaches.map(p=>p[0]),'Em thắc mắc','Có liên quan','Em kể nhé','10 câu hỏi'];
   const beach = beaches[active];
   const page = active-beaches.length;
   const read = () => {
     notify('');
     if (reading) { audioService.stopNarration(); setReading(false); return; }
-    const text = beach ? [beach[0],beach[1],beach[2],hint?beach[3]:''].join('. ')
+    const text = page===3 ? card.q+' '+card.a : beach ? [beach[0],beach[1],beach[2],hint?beach[3]:''].join('. ')
       : page===0 ? question+' '+explanation
       : page===1 ? related.map(p=>p.label+'. '+p.keyFactVi).join(' ') : task;
     setReading(true);
@@ -54,7 +58,7 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
   },[]);
   return <dialog ref={modal} tabIndex={-1} aria-label="Khám phá thêm" onCancel={close}
     className="backdrop:bg-slate-900/50" style={{position:'fixed',inset:0,zIndex:99999,boxSizing:'border-box',margin:'auto',width:'92vw',maxWidth:540,maxHeight:'85vh',padding:0,border:0,borderRadius:20,color:'#123e54',background:'#f4fcff',overflow:'auto',overscrollBehavior:'contain'}}>
-    <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',padding:'4px 16px',background:'#075e75',color:'white'}}>
+    <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',position:'sticky',top:0,zIndex:1,padding:'4px 16px',background:'#075e75',color:'white'}}>
       <strong>Khám phá thêm</strong><button type="button" style={{minHeight:44}} onClick={close}>Đóng ✕</button>
     </div>
     <div style={{padding:14,lineHeight:1.55,overflowWrap:'anywhere'}}>
@@ -75,6 +79,9 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
             {hint?<p>💡 {beach[3]}</p>:<button type="button" style={{minHeight:44,textDecoration:'underline'}} onClick={()=>reveal(true)}>Xem gợi ý</button>}
           </div>
         </>}
+        {page===3 && card && <QuestionCard card={card} index={index} total={deck.length} choose={next=>{
+          audioService.stopNarration(); setReading(false); notify(''); choose(next);
+        }}/>}
         {page===0 && <><strong>{question}</strong><p>{explanation}</p></>}
         {page===1 && related.map(p=><article key={p.ref} style={{background:'white',padding:12,borderRadius:14,marginBottom:12}}>
           <strong>{p.label}</strong>
@@ -85,4 +92,33 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
       </section>
     </div>
   </dialog>;
+}
+
+export function moveIndex(index:number,step:number,total:number) {
+  return (index+step+total)%total;
+}
+
+export function QuestionCard({card,index,total,choose}:{
+  card:ReturnType<typeof questionsFor>[number]; index:number; total:number; choose:(next:number)=>void
+}) {
+  return <article>
+          <div style={{fontSize:14,color:'#126659',fontWeight:700}}>
+            {index<5?'Tìm hiểu':'Khám phá thêm'} · {index+1}/{total}
+          </div>
+          <strong>{card.q}</strong>
+          <p style={{marginTop:8}}>{card.a}</p>
+          <div style={{display:'flex',justifyContent:'space-between',gap:8,marginTop:12}}>
+            {[-1,1].map(step=><button type="button" key={step}
+              style={{minHeight:44,padding:'6px 12px',background:'#075e75',color:'white',borderRadius:12}}
+              onClick={()=>{
+                choose(moveIndex(index,step,total));
+              }}>{step<0?'‹ Câu trước':'Câu tiếp ›'}</button>)}
+          </div>
+          <details key={index} style={{marginTop:10,fontSize:14}}>
+            <summary style={{cursor:'pointer'}}>Nguồn tham khảo</summary>
+            <p>{sourceLabel(card.ref)}</p>
+            {card.ref.split(',').filter(code=>sources[code]).map(code=>
+              <small key={code} style={{display:'block',overflowWrap:'anywhere'}}>{code} · {sources[code]}</small>)}
+          </details>
+        </article>;
 }

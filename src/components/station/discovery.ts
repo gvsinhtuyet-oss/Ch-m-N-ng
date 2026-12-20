@@ -1,3 +1,4 @@
+import {questionsFor} from './knowledge';
 
 export const places = [
  ['Nam Ô','Ở Nam Ô, sông Cu Đê đổ ra biển. Bên bờ có ghềnh đá. Người dân nơi đây còn làm nước mắm. Em thử kể một món ăn nhà mình dùng với nước mắm nhé!','Sông nào gặp biển ở Nam Ô?','Sông Cu Đê'],
@@ -54,6 +55,9 @@ export function discoveryAnswer(id:string, input:string) {
   if (!theme) return;
   if (q === norm(theme[0]).replace(/^vi sao /,'tai sao ') || q === norm(theme[0])) return theme[1];
   if (q === 'goi y cho em ke' || q === 'em ke gi') return theme[2];
+  const canonical = (text:string) => norm(text).replace(/ (a|nhi|vay|the)$/, '').replace(/^tai sao /,'vi sao ').replace(/\bko\b/g,'khong');
+  const match = questionsFor(id).find(card=>canonical(card.q)===canonical(q));
+  if (match) return match.a;
   if (id === 'g3-station-1') return seaAnswer(q);
 }
 

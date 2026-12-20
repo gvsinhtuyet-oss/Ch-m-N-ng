@@ -1,0 +1,1581 @@
+{
+  "urls": {
+    "W0": "https://danangfantasticity.com/en/5-sao-vi/wyndham-hoi-an-royal-beachfront-resort-villas",
+    "W1": "https://danangfantasticity.com/wp-content/uploads/2026/01/Ho-Chieu-Di-san-Da-Nang.pdf#page=9",
+    "W3": "https://danangfantasticity.com/en/le-hoi-cau-bong-tra-que",
+    "W4": "https://danangfantasticity.com/en/tin-tuc/nhung-diem-den-khong-nen-bo-lo-quanh-pho-co-hoi-an",
+    "W5": "https://danangfantasticity.com/cn/rung-dua-bay-mau",
+    "E0": "https://danangfantasticity.com/en/dem-nguoc/cau-song-han-quay",
+    "E1": "https://danangfantasticity.com/en/dem-nguoc/cau-rong-phun-lua-va-nuoc",
+    "E2": "https://danangfantasticity.com/cn/kham-pha/lang-nghe-gay-thuong-nho-ben-quoc-lo-14b",
+    "E3": "https://danangfantasticity.com/kham-pha/tu-hao-lang-nghe-banh-trang-tuy-loan.html",
+    "E4": "https://danangfantasticity.com/en/khanh-thanh-bao-tang-da-nang",
+    "E5": "https://danangfantasticity.com/en/le-hoi-cau-ngu-da-nang-2",
+    "E6": "https://danangfantasticity.com/kham-pha/cham-nguyen-so-tai-da-nang-noi-thien-nhien-ket-noi",
+    "E7": "https://danangfantasticity.com/en/di-san-canh-quan/rung-dua-bay-mau",
+    "E8": "https://danangfantasticity.com/en/lang-nghe-truyen-thong/nghe-gom-thanh-ha-hoi-an",
+    "E9": "https://danangfantasticity.com/en/tin-tuc/suc-hut-du-lich-tu-cay-di-san",
+    "E10": "https://danangfantasticity.com/en/kham-pha/bao-tang-dieu-khac-cham",
+    "E12": "https://danangfantasticity.com/ru/tin-tuc/kham-pha-am-thuc-da-nang-tai-6-khu-cho-dia-phuong-noi-tieng",
+    "E13": "https://danangfantasticity.com/en/di-san-canh-quan/deo-hai-van-thien-ha-de-nhat-hung-quan",
+    "E15": "https://danangfantasticity.com/en/chua-cau",
+    "E16": "https://danangfantasticity.com/en/sac-mau-cua-lua-thap-sang-khong-gian-chua-cau",
+    "E17": "https://danangfantasticity.com/en/cung-kham-pha/khu-sinh-thai-suoi-luong-hai-van-park",
+    "E18": "https://danangfantasticity.com/en/cau-tran-thi-ly",
+    "E19": "https://danangfantasticity.com/kham-pha/nhung-diem-den-khong-nen-bo-lo-quanh-pho-co-hoi-an"
+  },
+  "cards": {
+    "111": {
+      "ref": "2751",
+      "q": "Sông Hàn ở đâu?",
+      "a": "Sông Hàn chảy bên khu vực trung tâm Đà Nẵng. Em thử tìm dòng sông trên ảnh thành phố nhé!"
+    },
+    "112": {
+      "ref": "2797",
+      "q": "Đà Nẵng có núi không?",
+      "a": "Có đấy! Quê mình có cả núi cao, vùng đồi và đồng bằng ven biển."
+    },
+    "113": {
+      "ref": "197",
+      "q": "Có trường nào mang tên Kim Đồng?",
+      "a": "Tài liệu giới thiệu Trường Tiểu học Kim Đồng ở Tam Kỳ. Em thử đọc tên trường mình trên cổng trường nhé!"
+    },
+    "114": {
+      "ref": "2313",
+      "q": "Quê em có biển nào?",
+      "a": "Mỹ Khê, Bắc Mỹ An và Tam Thanh là ba bãi biển em có thể tìm hiểu."
+    },
+    "115": {
+      "ref": "2751",
+      "q": "Đà Nẵng có giáp biển không?",
+      "a": "Có em nhé! Phía đông thành phố là biển. Trên bản đồ, em tìm dòng chữ Biển Đông nhé!"
+    },
+    "121": {
+      "ref": "411",
+      "q": "Ngoài bịt mắt bắt dê còn trò nào?",
+      "a": "Em còn có thể tìm hiểu ô làng, kéo co và nhảy bao bố."
+    },
+    "122": {
+      "ref": "407",
+      "q": "Em được mách bạn bắt dê không?",
+      "a": "Em được cổ vũ nhưng hãy để bạn tự nghe và đoán hướng nhé!"
+    },
+    "123": {
+      "ref": "409",
+      "q": "Khi chơi em được chạy đi đâu?",
+      "a": "Cả nhóm cùng chơi trong khoảng sân đã chọn. Mọi người đều ở trong vòng chơi."
+    },
+    "124": {
+      "ref": "411",
+      "q": "Chơi cùng nhau có ích gì?",
+      "a": "Khi cùng chơi, em tập phối hợp với bạn. Chẳng hạn lúc kéo co, cả đội cùng kéo theo một nhịp."
+    },
+    "125": {
+      "ref": "1579",
+      "q": "Đi hội có được chơi kéo co không?",
+      "a": "Có những ngày hội tổ chức kéo co. Ngoài ra còn có nơi chơi bài chòi hoặc đập niêu đất."
+    },
+    "131": {
+      "ref": "459,473",
+      "q": "Suối Mơ ở đâu?",
+      "a": "Có hai nơi cùng tên Suối Mơ. Một ở Hà Nha, một ở Bà Nà. Em nhớ hỏi thêm tên nơi nhé!"
+    },
+    "132": {
+      "ref": "457,475",
+      "q": "Đà Nẵng có những suối nào?",
+      "a": "Có Suối Tiên ở Quế Sơn Trung và Suối Lương ở Hải Vân. Em chọn suối nào để kể cho bạn?"
+    },
+    "133": {
+      "ref": "465,467,507",
+      "q": "Đà Nẵng có những thác nào?",
+      "a": "Có thác Ồ Ồ, thác Grăng và thác ở Hố Giang Thơm. Tên nào nghe giống tiếng nước nhất?"
+    },
+    "134": {
+      "ref": "483,489,491",
+      "q": "Suối Tiên có gì đẹp?",
+      "a": "Ở Suối Tiên có cây xanh, nước trong và cả thác nước đổ từ trên cao."
+    },
+    "135": {
+      "ref": "507,511",
+      "q": "Thác Grăng và thác Hòa Phú Thành ở đâu?",
+      "a": "Thác Grăng ở Bến Giằng. Thác Hòa Phú Thành ở Hòa Vang."
+    },
+    "141": {
+      "ref": "267,269",
+      "q": "Thành Điện Hải có mấy cửa?",
+      "a": "Có hai cửa. Cửa chính ở phía nam, cửa còn lại ở phía đông."
+    },
+    "142": {
+      "ref": "269",
+      "q": "Thành Điện Hải xây bằng gì?",
+      "a": "Tường thành được xây bằng gạch. Em thử tìm những hàng gạch trong ảnh nhé!"
+    },
+    "143": {
+      "ref": "299",
+      "q": "Trong thành có tượng ai?",
+      "a": "Đó là tượng danh tướng Nguyễn Tri Phương. Em thử nói một điều em thấy ở bức tượng."
+    },
+    "144": {
+      "ref": "263,265",
+      "q": "Em có thể thấy gì ở Thành Điện Hải?",
+      "a": "Em có thể thấy hào nước quanh thành và súng thần công được lưu giữ trong thành."
+    },
+    "145": {
+      "ref": "269",
+      "q": "Tường thành cao bao nhiêu?",
+      "a": "Bài học cho biết tường thành cao hơn năm mét. Em thử hình dung người đứng bên chân tường nhỏ thế nào nhé!"
+    },
+    "151": {
+      "ref": "909,911",
+      "q": "Tô mì Quảng có những gì?",
+      "a": "Có tô mì ăn cùng tôm, thịt và trứng cút. Tô mì em thích có gì khác?"
+    },
+    "152": {
+      "ref": "913,915",
+      "q": "Rau sống để ở đâu?",
+      "a": "Em có thể thấy rau trong tô mì hoặc trên một đĩa riêng."
+    },
+    "153": {
+      "ref": "905,907",
+      "q": "Mì Quảng rắc gì lên trên?",
+      "a": "Có thể rắc đậu phụng, hành và ngò lên trên. Đậu phụng còn gọi là lạc."
+    },
+    "154": {
+      "ref": "941",
+      "q": "Ngoài mì Quảng còn món gì?",
+      "a": "Em thử tìm hiểu bánh đập và cơm gà nhé! Em đã ăn món nào rồi?"
+    },
+    "155": {
+      "ref": "1307",
+      "q": "Em có thể đi đâu xem người ta trồng rau?",
+      "a": "Ở làng rau Trà Quế, em có thể ngắm những luống rau. Em nhận ra loại rau nào trong bữa cơm của mình?"
+    },
+    "211": {
+      "ref": "1987,1989",
+      "q": "Cói khô màu gì?",
+      "a": "Sợi cói khô có màu ngà, gần giống màu trắng pha chút vàng."
+    },
+    "212": {
+      "ref": "1989",
+      "q": "Vì sao chiếu có nhiều màu?",
+      "a": "Người thợ có thể nhuộm cói thành màu đỏ, xanh, vàng hoặc tím rồi dệt thành chiếu."
+    },
+    "213": {
+      "ref": "2027,2029",
+      "q": "Sợi đay dùng làm gì?",
+      "a": "Khi chuẩn bị giàn dệt, người thợ đặt sợi đay vào thanh go. Em thử phân biệt sợi đay với sợi cói trong hình."
+    },
+    "214": {
+      "ref": "1929",
+      "q": "Hai làng chiếu ở đâu?",
+      "a": "Làng Cẩm Nê ở Hòa Tiến, còn làng Bàn Thạch ở Nam Phước. Em thử ghép đúng tên làng với tên xã nhé!"
+    },
+    "215": {
+      "ref": "4311,1987",
+      "q": "Chiếu và lụa dùng sợi gì?",
+      "a": "Chiếu trong bài được dệt từ cói. Lụa lại được dệt từ tơ. Em thử đoán tấm nào mềm hơn."
+    },
+    "221": {
+      "ref": "1709",
+      "q": "Cù Lao Chàm có bao nhiêu đảo?",
+      "a": "Cù Lao Chàm có tám đảo. Hòn Lao là đảo lớn nhất trong nhóm."
+    },
+    "222": {
+      "ref": "1709",
+      "q": "Đảo nào lớn nhất ở Cù Lao Chàm?",
+      "a": "Đó là Hòn Lao. Em chú ý hai tiếng Hòn Lao trong tên đảo nhé!"
+    },
+    "223": {
+      "ref": "1717,1723",
+      "q": "Biển Cù Lao Chàm có gì?",
+      "a": "Trong bài, em sẽ gặp san hô và rùa biển. Em thấy hình dáng của chúng khác nhau thế nào?"
+    },
+    "224": {
+      "ref": "1711",
+      "q": "Sơn Trà có rừng hay biển?",
+      "a": "Sơn Trà có cả hai! Rừng ở đây nằm sát biển, là nơi có nhiều loài cây và con vật."
+    },
+    "225": {
+      "ref": "1779",
+      "q": "Sơn Trà có con gì quý hiếm?",
+      "a": "Voọc chà vá chân nâu là một loài động vật quý hiếm cần được bảo vệ ở Sơn Trà."
+    },
+    "231": {
+      "ref": "1083",
+      "q": "Ông Nguyễn Văn Thoại giúp gì cho làng An Hải?",
+      "a": "Ông giúp làng lập chợ, xây đình và chùa. Em thử nghĩ xem có chợ thì người dân thuận tiện hơn ở điểm nào."
+    },
+    "232": {
+      "ref": "1127",
+      "q": "Nhà lưu niệm Huỳnh Thúc Kháng có gì?",
+      "a": "Nơi đây còn giữ chỗ làm việc và những đồ dùng của cụ. Một đồ vật nhỏ cũng có thể kể chuyện ngày xưa."
+    },
+    "233": {
+      "ref": "2135",
+      "q": "Cụ Huỳnh Thúc Kháng cùng ai mở mang việc học?",
+      "a": "Cụ cùng Phan Châu Trinh và Trần Quý Cáp tham gia khởi xướng phong trào Duy Tân, trong đó có việc mở trường."
+    },
+    "234": {
+      "ref": "2107",
+      "q": "Làm sao để nhớ người có công?",
+      "a": "Một cách là dùng tên của họ để đặt tên đường, tên trường. Em thử tìm một ví dụ gần trường mình."
+    },
+    "235": {
+      "ref": "1089,1091",
+      "q": "Thoại Ngọc Hầu là ai?",
+      "a": "Đó là tước hiệu được phong cho danh tướng Nguyễn Văn Thoại. Khi thấy hai tên này, em biết chúng cùng chỉ một người."
+    },
+    "241": {
+      "ref": "1243",
+      "q": "Phố cổ có những công trình nào?",
+      "a": "Em có thể tìm Chùa Cầu, các ngôi nhà cổ và hội quán. Hãy chọn một mái nhà em thích để tả lại."
+    },
+    "242": {
+      "ref": "1283",
+      "q": "Ở Hội An có thể nghe hát gì?",
+      "a": "Em có thể nghe hát bài chòi và dân ca. Nếu vừa nghe một đoạn, em sẽ kể lại âm thanh nào?"
+    },
+    "243": {
+      "ref": "1279",
+      "q": "Thanh Hà có nghề gì?",
+      "a": "Đó là nghề làm gốm. Các sản phẩm có nhiều dáng và kích cỡ. Em muốn nặn một vật gì?"
+    },
+    "244": {
+      "ref": "W4",
+      "q": "Làng Kim Bồng có nghề gì?",
+      "a": "Kim Bồng có nghề mộc. Em có thể tìm hiểu hành trình qua sông Thu Bồn từ phố cổ tới làng mộc."
+    },
+    "245": {
+      "ref": "1303",
+      "q": "Làng rau Trà Quế gần sông nào?",
+      "a": "Làng rau nằm ở khu vực sông Cổ Cò. Bên cạnh phố cổ, Hội An còn có những vườn rau xanh."
+    },
+    "251": {
+      "ref": "1483,1487",
+      "q": "Có lễ hội nào ở làng quê?",
+      "a": "Ở Phong Lệ có hội Mục Đồng. Ở Túy Loan có lễ hội đình làng. Em muốn tìm hiểu hội nào?"
+    },
+    "252": {
+      "ref": "W3",
+      "q": "Lễ hội nào gắn với nghề trồng rau?",
+      "a": "Lễ hội Cầu Bông gắn với làng rau Trà Quế. Em thử vẽ một luống rau để giới thiệu ngày hội."
+    },
+    "253": {
+      "ref": "1579",
+      "q": "Ngày hội có trò chơi gì?",
+      "a": "Có nơi tổ chức kéo co, đập niêu đất hoặc chơi bài chòi. Mỗi hội có cách vui riêng."
+    },
+    "254": {
+      "ref": "1581",
+      "q": "Người đi hội mong điều gì?",
+      "a": "Người trồng lúa mong mùa màng tốt tươi. Người đi biển mong đánh bắt được nhiều cá. Còn em mong điều gì?"
+    },
+    "255": {
+      "ref": "1577",
+      "q": "Dâng hương thuộc phần nào của lễ hội?",
+      "a": "Dâng hương thuộc phần lễ. Tùy từng lễ hội, em còn có thể thấy nghi thức rước kiệu."
+    },
+    "311": {
+      "ref": "W0",
+      "q": "Hội An có những bãi biển nào?",
+      "a": "Em có thể tìm hiểu An Bàng và Cửa Đại. Nếu giới thiệu vùng biển quanh Hội An, em có thể tìm thêm Hà My."
+    },
+    "312": {
+      "ref": "W1",
+      "q": "Tam Thanh có gì ngoài biển?",
+      "a": "Ở làng chài Tam Thanh còn có những bức tranh trên tường nhà. Tranh vẽ trên tường được gọi là bích họa."
+    },
+    "313": {
+      "ref": "2373",
+      "q": "Biển nào có đá đen và rêu xanh?",
+      "a": "Ở Bàn Than, từng dãy đá đen có nhiều hình thù nằm sát nhau. Rêu xanh phủ lên đá tạo nên hai màu rất dễ nhận ra."
+    },
+    "314": {
+      "ref": "2341,2373",
+      "q": "Mỹ Khê khác Bàn Than thế nào?",
+      "a": "Mỹ Khê nổi bật với bờ cát dài và phẳng. Ở Bàn Than, em dễ chú ý đến ghềnh đá đen. Em sẽ chọn chi tiết nào để vẽ?"
+    },
+    "315": {
+      "ref": "2313",
+      "q": "Ngoài Mỹ Khê còn bãi biển nào?",
+      "a": "Bắc Mỹ An và Tam Thanh cũng là những bãi biển trong tài liệu lớp 3. Em thử chọn một nơi để giới thiệu với bạn."
+    },
+    "321": {
+      "ref": "2113",
+      "q": "Hoàng Diệu tên thật là gì?",
+      "a": "Tên ban đầu của ông là Hoàng Kim Tích. Sau này ông đổi tên thành Hoàng Diệu."
+    },
+    "322": {
+      "ref": "2119",
+      "q": "Hoàng Diệu đã bảo vệ thành nào?",
+      "a": "Ông chỉ huy quân sĩ bảo vệ thành Hà Nội khi quân Pháp tấn công vào năm 1882."
+    },
+    "323": {
+      "ref": "2135",
+      "q": "Phong trào Duy Tân giúp việc học ra sao?",
+      "a": "Những người tham gia phong trào mở trường dạy chữ Quốc ngữ, khuyến khích người dân học hỏi và tự lực."
+    },
+    "324": {
+      "ref": "2135",
+      "q": "Ai cùng Phan Châu Trinh khởi xướng Duy Tân?",
+      "a": "Trong số những người cùng ông khởi xướng phong trào có Huỳnh Thúc Kháng và Trần Quý Cáp."
+    },
+    "325": {
+      "ref": "2135",
+      "q": "Duy Tân có chỉ nói về việc học không?",
+      "a": "Các nhà yêu nước còn khuyến khích tiết kiệm, khai hoang, làm vườn và phát triển sản xuất để cải thiện đời sống."
+    },
+    "331": {
+      "ref": "2243",
+      "q": "Tung tung da dá là gì?",
+      "a": "Đó là điệu múa truyền thống của người Cơ Tu. Khi xem múa, em hãy quan sát cách mọi người phối hợp động tác."
+    },
+    "332": {
+      "ref": "2251",
+      "q": "Trên đỉnh cây nêu của người Co có gì?",
+      "a": "Có hình một chú chim chèo bẻo làm bằng gỗ. Em sẽ đặt chi tiết ấy ở đâu trong tranh?"
+    },
+    "333": {
+      "ref": "2251",
+      "q": "Cây nêu của người Co có màu gì?",
+      "a": "Cây nêu trong bài có năm màu gồm đỏ, xanh lam, đen, trắng và vàng."
+    },
+    "334": {
+      "ref": "2251",
+      "q": "Cây nêu của người Co được làm bằng gì?",
+      "a": "Người Co thường dùng gỗ cây chò để làm cây nêu. Em thử tìm những họa tiết được trang trí trên thân cây."
+    },
+    "335": {
+      "ref": "2251",
+      "q": "Cây nêu của người Co cao bao nhiêu?",
+      "a": "Bài học mô tả cây nêu thường cao khoảng 4 đến 9 mét. Không phải cây nào cũng có cùng chiều cao."
+    },
+    "341": {
+      "ref": "2453",
+      "q": "Làng Nam Ô ở đâu?",
+      "a": "Nam Ô nằm gần nơi sông Cu Đê đổ ra biển, dưới chân đèo Hải Vân. Em thử tìm cả sông và đèo trên bản đồ."
+    },
+    "342": {
+      "ref": "2467",
+      "q": "Nước mắm Nam Ô làm từ cá gì?",
+      "a": "Cá cơm than là loại cá được nhắc đến trong nghề làm nước mắm Nam Ô."
+    },
+    "343": {
+      "ref": "2473",
+      "q": "Đề Gi là tên gì?",
+      "a": "Đề Gi là tên một vùng ven biển. Muối từ vùng này được nhắc tới trong bài học về nước mắm Nam Ô."
+    },
+    "344": {
+      "ref": "2497",
+      "q": "Lọc xong nước mắm đã hoàn thành chưa?",
+      "a": "Trong cách làm được giới thiệu, người thợ còn để nước mắm trong chum thêm một thời gian cho hương vị dịu hơn."
+    },
+    "345": {
+      "ref": "2467",
+      "q": "Người làm nước mắm Nam Ô chọn muối nào?",
+      "a": "Tài liệu giới thiệu muối Đề Gi. Hương vị của mắm liên quan đến cả cá cơm than và loại muối người thợ chọn."
+    },
+    "351": {
+      "ref": "2611",
+      "q": "Nan tre là gì?",
+      "a": "Đó là những thanh nhỏ được chẻ và vót từ tre. Người thợ chuốt nan rồi phơi khô trước khi đan."
+    },
+    "352": {
+      "ref": "2619",
+      "q": "Vành thúng được giữ chắc bằng gì?",
+      "a": "Người thợ dùng thanh tre nẹp quanh miệng thúng. Em hãy tìm đường tròn bao quanh miệng thúng trong hình."
+    },
+    "353": {
+      "ref": "2629",
+      "q": "Vì sao ngư dân dùng thúng gần bờ?",
+      "a": "Thuyền thúng dễ xoay trở trong khoảng hẹp, thuận tiện cho việc đánh bắt nhỏ gần bờ."
+    },
+    "354": {
+      "ref": "W5",
+      "q": "Múa thúng ở đâu?",
+      "a": "Ở rừng dừa Bảy Mẫu có màn biểu diễn xoay thúng trên mặt nước. Người xem gọi đó là múa thúng."
+    },
+    "355": {
+      "ref": "2627",
+      "q": "Vì sao thuyền thúng được phủ dầu rái?",
+      "a": "Lớp dầu rái giúp chống thấm nước. Em có thể hình dung vì sao chỉ đan nan tre thật khít vẫn chưa đủ."
+    },
+    "411": {
+      "ref": "2751",
+      "q": "Đà Nẵng có giáp nước nào không?",
+      "a": "Phía tây thành phố giáp nước Lào. Từ phía tây nhìn sang phía đông trên bản đồ, em sẽ gặp Biển Đông."
+    },
+    "412": {
+      "ref": "2797",
+      "q": "Từ núi xuống biển có những dạng địa hình nào?",
+      "a": "Em có thể tìm đồi núi, trung du và đồng bằng ven biển. Hãy dùng ba màu để phân biệt các vùng trên sơ đồ."
+    },
+    "413": {
+      "ref": "2751",
+      "q": "Phía bắc và phía nam Đà Nẵng giáp đâu?",
+      "a": "Phía bắc giáp thành phố Huế, phía nam giáp tỉnh Quảng Ngãi. Em thử đặt hai tên này lên bản đồ có mũi tên chỉ hướng bắc."
+    },
+    "414": {
+      "ref": "1711,2797",
+      "q": "Nơi nào có rừng ngay bên biển?",
+      "a": "Bán đảo Sơn Trà là một ví dụ. Khi giới thiệu cảnh quan nơi đây, em hãy thử kể cả những gì có trong rừng lẫn ngoài biển."
+    },
+    "415": {
+      "ref": "3233",
+      "q": "Núi Ngọc Linh có liên quan gì đến sông Thu Bồn?",
+      "a": "Vùng núi Ngọc Linh là nơi bắt nguồn của sông Thu Bồn. Nhờ dòng sông, ta có thể lần theo một hành trình từ núi cao tới cửa biển."
+    },
+    "421": {
+      "ref": "3107",
+      "q": "Ngoài Mỹ Sơn còn có tháp Chăm nào?",
+      "a": "Em có thể tìm hiểu tháp Chiên Đàn và tháp Khương Mỹ. Hãy thử so sánh hình dáng cửa tháp trong các bức ảnh."
+    },
+    "422": {
+      "ref": "3183",
+      "q": "Nghệ nhân Chăm điêu khắc trên vật liệu nào?",
+      "a": "Ở Mỹ Sơn, nghệ nhân xưa đã tạo hình trên cả đá và gạch. Em thử tìm một họa tiết lặp lại trên thân tháp."
+    },
+    "423": {
+      "ref": "3183",
+      "q": "Vì sao ở Mỹ Sơn có nhiều hình các vị thần?",
+      "a": "Mỹ Sơn từng là nơi sinh hoạt tín ngưỡng của các vương triều Chăm. Hình các vị thần giúp ta hiểu thêm về tín ngưỡng thời ấy."
+    },
+    "424": {
+      "ref": "3173",
+      "q": "Vì sao các tháp ở Mỹ Sơn có dáng khác nhau?",
+      "a": "Các đền tháp được dựng qua nhiều thế kỉ. Kiến trúc và cách trang trí có những nét riêng theo từng thời kì."
+    },
+    "425": {
+      "ref": "3183",
+      "q": "Kiến trúc Mỹ Sơn chịu ảnh hưởng từ đâu?",
+      "a": "Bài học giới thiệu ảnh hưởng của nghệ thuật và kiến trúc Ấn Độ. Các nghệ nhân Chăm đã tạo nên những hoa văn mang dấu ấn riêng."
+    },
+    "431": {
+      "ref": "2989",
+      "q": "Chu Lai gắn với ngành công nghiệp nào?",
+      "a": "Sản xuất ô tô là một ví dụ ở Chu Lai. Em thử phân biệt việc lắp ráp xe với dịch vụ chở khách bằng xe."
+    },
+    "432": {
+      "ref": "3031",
+      "q": "Cảng biển giúp ích gì cho kinh tế?",
+      "a": "Tàu có thể cập cảng để đưa hàng đi nơi khác hoặc nhận hàng về. Tiên Sa và Chu Lai là hai tên cảng em có thể tìm trên bản đồ."
+    },
+    "433": {
+      "ref": "3015",
+      "q": "Ở quê mình có những cách làm nông nào?",
+      "a": "Làm vườn và tổ chức trang trại là hai ví dụ. Hãy chọn một nông sản rồi kể các công việc trước khi đem bán."
+    },
+    "434": {
+      "ref": "W4",
+      "q": "Một chuyến đến Kim Bồng có những nghề nào?",
+      "a": "Thợ mộc làm ra sản phẩm. Người lái thuyền chở khách qua sông cung cấp dịch vụ. Cùng một chuyến tham quan giúp em nhận ra hai loại công việc."
+    },
+    "435": {
+      "ref": "1307,W3",
+      "q": "Vì sao làng rau cũng là điểm du lịch?",
+      "a": "Ở Trà Quế, khách có thể ngắm vườn rau, thưởng thức món ăn và tìm hiểu ngày hội Cầu Bông. Nghề trồng rau còn gắn với dịch vụ du lịch."
+    },
+    "441": {
+      "ref": "3233",
+      "q": "Sông Thu Bồn bắt nguồn từ đâu?",
+      "a": "Sông bắt nguồn từ vùng núi Ngọc Linh. Em thử đặt hình ngọn núi ở đầu sơ đồ hành trình dòng sông."
+    },
+    "442": {
+      "ref": "3233",
+      "q": "Sông Thu Bồn đổ ra biển ở đâu?",
+      "a": "Phần lớn nước sông Thu Bồn đổ ra biển qua Cửa Đại. Đây là điểm cuối em có thể đánh dấu trên sơ đồ."
+    },
+    "443": {
+      "ref": "3233,3293",
+      "q": "Hòn Kẽm Đá Dừng có gì đặc biệt?",
+      "a": "Ở phía thượng nguồn Thu Bồn, hai vách đá dựng đứng hai bên dòng nước. Đó là chi tiết gợi hình khi em tả cảnh sông núi."
+    },
+    "444": {
+      "ref": "W4",
+      "q": "Qua sông Thu Bồn có thể đến làng nghề nào?",
+      "a": "Từ bến Bạch Đằng ở Hội An, du khách có thể đi thuyền qua sông tới làng mộc Kim Bồng. Dòng sông còn là đường đi giữa các điểm tham quan."
+    },
+    "445": {
+      "ref": "2751,1303",
+      "q": "Ngoài Thu Bồn còn có sông nào ở Đà Nẵng?",
+      "a": "Có sông Hàn bên trung tâm thành phố và sông Cổ Cò ở khu vực làng rau Trà Quế. Em thử ghép từng con sông với địa điểm vừa nghe."
+    },
+    "451": {
+      "ref": "3427",
+      "q": "Phước Kiều làm ra nhạc cụ gì?",
+      "a": "Cồng và chiêng là hai ví dụ. Người thợ tạo nên vật bằng đồng, người chơi dùng chính vật ấy để tạo âm thanh."
+    },
+    "452": {
+      "ref": "3435",
+      "q": "Vì sao phải tạo mẫu trước khi đúc?",
+      "a": "Mẫu cho biết hình dáng cần có của sản phẩm. Từ đó người thợ mới có thể chuẩn bị khuôn phù hợp."
+    },
+    "453": {
+      "ref": "3435",
+      "q": "Sau khi đúc xong còn việc gì?",
+      "a": "Người thợ còn phải làm nguội và hoàn thiện sản phẩm. Em thử so sánh ảnh một sản phẩm thô với sản phẩm đã hoàn chỉnh."
+    },
+    "454": {
+      "ref": "3427,4187",
+      "q": "Phước Kiều và Non Nước khác nhau thế nào?",
+      "a": "Ở Phước Kiều, người thợ đúc đồng. Ở Non Nước, người thợ điêu khắc đá. Em thử tìm hai động từ chỉ cách tạo hình khác nhau."
+    },
+    "455": {
+      "ref": "3391",
+      "q": "Nghề đúc đồng Phước Kiều có từ bao giờ?",
+      "a": "Làng nghề đã có hơn bốn thế kỉ lịch sử. Nghề đúc đồng ở đây gắn với dinh trấn Thanh Chiêm thời các chúa Nguyễn."
+    },
+    "511": {
+      "ref": "3531,3535",
+      "q": "Trong địa đạo Kỳ Anh có những loại hầm nào?",
+      "a": "Có hầm chỉ huy và hầm cứu thương. Tên từng hầm giúp em đoán được công việc diễn ra ở đó."
+    },
+    "512": {
+      "ref": "3541",
+      "q": "Vì sao mọi người gọi là Mẹ Nhu?",
+      "a": "Mẹ tên là Lê Thị Dảnh. Mọi người gọi mẹ theo tên người con trai đầu của mẹ."
+    },
+    "513": {
+      "ref": "3541",
+      "q": "Mẹ Nhu đã giúp các chiến sĩ như thế nào?",
+      "a": "Mẹ tiếp tế lương thực và che chở các chiến sĩ trong những căn hầm do mẹ đào. Khi kể lại, em có thể chọn một việc để nói về lòng dũng cảm."
+    },
+    "514": {
+      "ref": "3569,3557",
+      "q": "Đi về nguồn là đi đâu?",
+      "a": "Đó là chuyến tìm về những nơi gắn với lịch sử để hiểu và nhớ ơn người đi trước. Địa đạo Kỳ Anh và Khu lưu niệm Mẹ Nhu là hai ví dụ."
+    },
+    "515": {
+      "ref": "3517",
+      "q": "Địa đạo Kỳ Anh được xếp hạng khi nào?",
+      "a": "Địa đạo được xếp hạng di tích lịch sử quốc gia năm 1997. Đây là năm công nhận di tích, khác với thời gian đào địa đạo."
+    },
+    "521": {
+      "ref": "3743",
+      "q": "Ai cho xây Hải Vân Quan?",
+      "a": "Năm 1826, vua Minh Mạng cho xây cửa quan trên đỉnh Hải Vân để bảo vệ đường vào kinh thành Huế từ phía nam."
+    },
+    "522": {
+      "ref": "3743",
+      "q": "Hai phía cửa quan có chữ gì?",
+      "a": "Phía nhìn về Đà Nẵng có ba chữ “Hải Vân Quan”. Phía nhìn về Huế có sáu chữ “Thiên hạ đệ nhất hùng quan”."
+    },
+    "523": {
+      "ref": "3761,3773",
+      "q": "Vì sao phải tu bổ Hải Vân Quan?",
+      "a": "Chiến tranh và thời gian đã làm hư hại tường lũy và cửa quan. Việc tu bổ giúp gìn giữ dấu tích lịch sử cho người đến sau."
+    },
+    "524": {
+      "ref": "3701",
+      "q": "Ngoài du lịch, Bà Nà còn có vai trò gì?",
+      "a": "Bà Nà còn có vai trò bảo tồn thiên nhiên. Em hãy đề xuất một việc để khách tham quan vừa ngắm cảnh vừa giữ được môi trường rừng."
+    },
+    "525": {
+      "ref": "3693",
+      "q": "Bà Nà thường có sương mù lúc nào?",
+      "a": "Theo bài học, sương mù thường xuất hiện vào buổi chiều và sau những cơn mưa giông. Đây là đặc điểm thường gặp, không phải dự báo cho hôm nay."
+    },
+    "531": {
+      "ref": "4155",
+      "q": "Ma nhai Ngũ Hành Sơn được ghi danh khi nào?",
+      "a": "Năm 2022, ma nhai ở Ngũ Hành Sơn được ghi danh trong Chương trình Ký ức thế giới khu vực châu Á – Thái Bình Dương của UNESCO."
+    },
+    "532": {
+      "ref": "4153,4155",
+      "q": "Hai mốc 2018 và 2022 khác nhau ở đâu?",
+      "a": "Năm 2018 gắn với việc xếp hạng danh thắng Ngũ Hành Sơn là di tích quốc gia đặc biệt. Năm 2022 gắn với việc ghi danh tư liệu ma nhai."
+    },
+    "533": {
+      "ref": "4187",
+      "q": "Làng đá Non Nước có gì để xem?",
+      "a": "Du khách có thể xem tác phẩm điêu khắc và quan sát nghệ nhân làm việc. Em hãy thử tả một động tác của người thợ."
+    },
+    "534": {
+      "ref": "3909,4187",
+      "q": "Danh thắng có thể có cả công trình của con người không?",
+      "a": "Có. Cảnh đẹp tự nhiên và công trình do con người tạo nên có thể cùng làm nên giá trị của một danh thắng."
+    },
+    "535": {
+      "ref": "4165",
+      "q": "Đá làm tượng có lấy ngay từ Ngũ Hành Sơn không?",
+      "a": "Để bảo vệ cảnh quan, việc khai thác đá tại đây đã bị cấm. Người thợ dùng đá đưa từ nơi khác đến."
+    },
+    "541": {
+      "ref": "4285",
+      "q": "Mùa nào thích hợp để nuôi tằm?",
+      "a": "Theo bài học về Mã Châu, mùa xuân và mùa thu có thời tiết mát mẻ, thích hợp cho việc nuôi tằm."
+    },
+    "542": {
+      "ref": "4293",
+      "q": "Con tằm tạo kén ra sao?",
+      "a": "Tằm vừa xoay thân vừa nhả tơ bao quanh mình. Các lớp tơ dần tạo thành chiếc kén."
+    },
+    "543": {
+      "ref": "4311",
+      "q": "Sau khi có sợi tơ thì làm gì?",
+      "a": "Nghệ nhân dệt các sợi tơ thành tấm lụa. Công việc đòi hỏi sự tỉ mỉ để mặt vải đạt yêu cầu."
+    },
+    "544": {
+      "ref": "4315",
+      "q": "Hoa văn trên lụa được tạo ra thế nào?",
+      "a": "Người thợ có thể in, vẽ hoặc thêu lên lụa. Em sẽ chọn cách nào để đưa hình ảnh quê hương lên chiếc khăn?"
+    },
+    "545": {
+      "ref": "4293,4311",
+      "q": "Kén tằm và tấm lụa liên quan thế nào?",
+      "a": "Tằm nhả tơ tạo kén. Người thợ lấy sợi tơ từ kén rồi dệt thành lụa. Em hãy thử kể ngược từ chiếc khăn về con tằm."
+    },
+    "551": {
+      "ref": "4453",
+      "q": "Làm sao nhận ra cây sâm trong tranh?",
+      "a": "Hãy quan sát thân mảnh và các lá chét xòe ra. Đây là gợi ý đọc tranh, chưa đủ để xác định cây ngoài rừng."
+    },
+    "552": {
+      "ref": "4453",
+      "q": "Sâm Ngọc Linh sống ở độ cao nào?",
+      "a": "Bài học giới thiệu vùng mọc tự nhiên ở độ cao khoảng 1.500 đến 2.100 mét so với mực nước biển, trong rừng ẩm mát."
+    },
+    "553": {
+      "ref": "4473",
+      "q": "Ai tham gia bảo vệ sâm Ngọc Linh?",
+      "a": "Người dân địa phương, trong đó có đồng bào Xơ Đăng, cùng chính quyền giữ rừng và chăm sóc cây dưới tán rừng."
+    },
+    "554": {
+      "ref": "4475",
+      "q": "Lễ hội sâm Ngọc Linh có ý nghĩa gì?",
+      "a": "Lễ hội giúp mọi người biết đến sản vật vùng núi và trân trọng công sức người trồng. Em sẽ giới thiệu điều gì về môi trường sống của cây?"
+    },
+    "555": {
+      "ref": "4453",
+      "q": "Tên khoa học của sâm Ngọc Linh là gì?",
+      "a": "Tên khoa học là Panax vietnamensis. Khi đọc một tài liệu, em có thể dùng tên này để kiểm tra tác giả đang nói về loài nào."
+    },
+    "11-6": {
+      "ref": "E0",
+      "q": "Cầu nào ở Đà Nẵng quay được?",
+      "a": "Đó là cầu Sông Hàn. Phần giữa cầu có thể quay để mở lối cho tàu lớn đi qua."
+    },
+    "11-7": {
+      "ref": "E1",
+      "q": "Cầu Rồng có phun nước không?",
+      "a": "Có đấy! Trong buổi biểu diễn, rồng trên cầu có thể phun cả lửa và nước."
+    },
+    "11-8": {
+      "ref": "E18",
+      "q": "Cầu nào bắc qua sông Hàn?",
+      "a": "Cầu Trần Thị Lý và cầu Nguyễn Văn Trỗi cùng nối hai bờ sông Hàn."
+    },
+    "11-9": {
+      "ref": "E12",
+      "q": "Đà Nẵng có chợ nào?",
+      "a": "Có chợ Hàn và chợ Cồn. Ở chợ, em thấy những ai đang mua bán?"
+    },
+    "11-10": {
+      "ref": "E13",
+      "q": "Ở đâu có thể nhìn thấy núi và biển?",
+      "a": "Ở đèo Hải Vân, em có thể thấy đường uốn quanh núi và biển ở phía xa."
+    },
+    "12-6": {
+      "ref": "351,353",
+      "q": "Ai bịt mắt trong trò bịt mắt bắt dê?",
+      "a": "Bạn đóng vai người bắt dê được bịt mắt bằng khăn."
+    },
+    "12-7": {
+      "ref": "357,359,361",
+      "q": "Bạn đóng vai dê làm gì?",
+      "a": "Các bạn làm dê vừa di chuyển vừa tạo tiếng động để bạn bịt mắt lắng nghe."
+    },
+    "12-8": {
+      "ref": "367,369,371,373",
+      "q": "Bắt được dê rồi thì sao?",
+      "a": "Bạn bắt được dê thắng lượt đó. Bạn vừa bị bắt đổi vai làm người đi tìm."
+    },
+    "12-9": {
+      "ref": "411,1579",
+      "q": "Trò nào chơi được cả ở sân trường và ngày hội?",
+      "a": "Kéo co là một ví dụ. Em thử nghĩ một câu hô để cả đội kéo cùng nhịp."
+    },
+    "12-10": {
+      "ref": "1283,1579",
+      "q": "Đi hội có trò nào vừa chơi vừa nghe hát?",
+      "a": "Có bài chòi. Ở Hội An, em cũng có thể nghe hát bài chòi."
+    },
+    "13-6": {
+      "ref": "E17",
+      "q": "Quanh Suối Lương có gì?",
+      "a": "Quanh dòng suối có rừng cây. Em thử tưởng tượng tiếng lá cây xen với tiếng nước."
+    },
+    "13-7": {
+      "ref": "465,467",
+      "q": "Thác Ồ Ồ có cùng nơi với Hố Giang Thơm không?",
+      "a": "Không em nhé. Thác Ồ Ồ ở Sơn Cẩm Hà, còn Hố Giang Thơm ở Tam Mỹ."
+    },
+    "13-8": {
+      "ref": "491,495",
+      "q": "Ở suối cũng có thác à?",
+      "a": "Có đấy! Ở Suối Tiên, nước từ trên cao đổ xuống thành thác."
+    },
+    "13-9": {
+      "ref": "489,2373",
+      "q": "Suối Tiên và Bàn Than khác nhau ra sao?",
+      "a": "Suối Tiên có dòng nước trong mát. Bàn Than là cảnh biển có nhiều đá đen."
+    },
+    "13-10": {
+      "ref": "473,3701",
+      "q": "Bà Nà có suối nào được nhắc trong bài?",
+      "a": "Tên suối là Suối Mơ. Khi vẽ cảnh Bà Nà, em thử thêm một dòng suối bên rừng cây."
+    },
+    "14-6": {
+      "ref": "269,271",
+      "q": "Hào quanh thành sâu bao nhiêu?",
+      "a": "Bài học cho biết hào sâu ba mét. Em có thể tô màu xanh để đánh dấu hào trong tranh."
+    },
+    "14-7": {
+      "ref": "273,275",
+      "q": "Thành Điện Hải từng giúp ích gì?",
+      "a": "Thành là nơi quân dân ta dựa vào để bảo vệ Đà Nẵng khi bị tấn công."
+    },
+    "14-8": {
+      "ref": "E4",
+      "q": "Bảo tàng Đà Nẵng từng ở trong thành không?",
+      "a": "Có. Bảo tàng từng ở trong khu di tích Thành Điện Hải rồi chuyển tới đường Bạch Đằng."
+    },
+    "14-9": {
+      "ref": "3743,265",
+      "q": "Ở đâu cũng từng có súng thần công như trong thành?",
+      "a": "Hải Vân Quan cũng từng có súng thần công để bảo vệ cửa ải."
+    },
+    "14-10": {
+      "ref": "267,269",
+      "q": "Nếu đứng ở cửa chính thì em ở phía nào?",
+      "a": "Em ở phía nam của thành. Trên sơ đồ có hướng bắc ở trên, em tìm phía nam ở dưới nhé!"
+    },
+    "15-6": {
+      "ref": "E2",
+      "q": "Mì Quảng ăn với bánh gì?",
+      "a": "Nhiều người thích bẻ bánh tráng giòn ăn cùng sợi mì mềm."
+    },
+    "15-7": {
+      "ref": "E3",
+      "q": "Làng nào nổi tiếng với bánh tráng?",
+      "a": "Đó là làng Túy Loan. Người làm bánh dùng gạo để làm nên những chiếc bánh tráng."
+    },
+    "15-8": {
+      "ref": "E12",
+      "q": "Chợ nào có nhiều món ăn vặt?",
+      "a": "Chợ Cồn có nhiều món ăn đường phố. Em sẽ giới thiệu món nào với bạn?"
+    },
+    "15-9": {
+      "ref": "897,899",
+      "q": "Mì Quảng có nước dùng không?",
+      "a": "Có. Khi bày tô mì, người làm chan thêm nước dùng vào tô."
+    },
+    "15-10": {
+      "ref": "2467,E3",
+      "q": "Bánh tráng và nước mắm làm từ cùng nguyên liệu không?",
+      "a": "Bánh tráng Túy Loan làm từ gạo. Nước mắm Nam Ô làm từ cá và muối."
+    },
+    "21-6": {
+      "ref": "2031",
+      "q": "Người thợ chọn cỡ chiếu lúc nào?",
+      "a": "Khi mắc giàn đay, người thợ đã tính xem chiếc chiếu cần rộng và dài ra sao."
+    },
+    "21-7": {
+      "ref": "2033",
+      "q": "Chiếu hoa dùng toàn cói màu à?",
+      "a": "Người thợ có thể kết hợp sợi cói thường và sợi đã nhuộm để dệt thành hoa văn."
+    },
+    "21-8": {
+      "ref": "2603,1929",
+      "q": "Bàn Thạch và Trà Nhiêu có nghề gì khác nhau?",
+      "a": "Bàn Thạch có nghề dệt chiếu, còn Trà Nhiêu có nghề đan thuyền thúng. Cả hai đều được nhắc tới ở Nam Phước."
+    },
+    "21-9": {
+      "ref": "2079",
+      "q": "Đến làng chiếu em nên hỏi người thợ điều gì?",
+      "a": "Em có thể hỏi “Bác chọn màu cho chiếc chiếu bằng cách nào ạ?” rồi lắng nghe bác kể."
+    },
+    "21-10": {
+      "ref": "2233,2033",
+      "q": "Ngoài dệt chiếu còn nghề dệt nào?",
+      "a": "Đồng bào Cơ Tu có nghề dệt thổ cẩm. Em thử tìm xem hoa văn trên vải có gì khác hoa văn trên chiếu."
+    },
+    "22-6": {
+      "ref": "1779",
+      "q": "Thấy voọc em nên làm gì?",
+      "a": "Đây là loài cần được bảo vệ. Em hãy quan sát từ xa và để voọc tự do trong rừng."
+    },
+    "22-7": {
+      "ref": "E9",
+      "q": "Sơn Trà có cây cổ thụ nào nổi tiếng?",
+      "a": "Cây đa Sơn Trà được công nhận là Cây Di sản. Em thử quan sát xem tán cây xòe rộng thế nào."
+    },
+    "22-8": {
+      "ref": "E6",
+      "q": "Trên đảo có làng chài không?",
+      "a": "Có. Ở Cù Lao Chàm còn có những làng chài bên biển. Em thử kể một công việc của người dân ở đó."
+    },
+    "22-9": {
+      "ref": "1745",
+      "q": "Du khách có thể ngắm gì dưới biển?",
+      "a": "Một hoạt động trong bài là lặn ngắm san hô. Em cũng có thể khám phá san hô qua ảnh ngay tại lớp."
+    },
+    "22-10": {
+      "ref": "1711,3701",
+      "q": "Ngoài Sơn Trà còn nơi nào bảo tồn thiên nhiên?",
+      "a": "Bà Nà cũng có khu bảo tồn thiên nhiên. Em thử tìm điểm giống nhau giữa hai cảnh rừng."
+    },
+    "23-6": {
+      "ref": "1099,1101",
+      "q": "Quê ông Nguyễn Văn Thoại ở đâu?",
+      "a": "Quê ông là làng An Hải. Ông đã góp sức xây dựng chính quê hương mình."
+    },
+    "23-7": {
+      "ref": "1109",
+      "q": "Cụ Huỳnh Thúc Kháng là người thế nào?",
+      "a": "Cụ học rộng, tài cao và yêu nước, thương dân. Em muốn học điều gì ở cụ?"
+    },
+    "23-8": {
+      "ref": "1127",
+      "q": "Nhà lưu niệm cụ Huỳnh ở đâu?",
+      "a": "Tài liệu giới thiệu nhà lưu niệm ở Thạnh Bình. Em hãy tìm hình cổng vào trong bài."
+    },
+    "23-9": {
+      "ref": "1127,3553",
+      "q": "Nhà lưu niệm có thể lưu giữ những gì?",
+      "a": "Có nơi giữ đồ dùng cũ, có nơi lưu ảnh. Từ đó em biết thêm về cuộc sống của người được tưởng nhớ."
+    },
+    "23-10": {
+      "ref": "1083,1127",
+      "q": "Chợ An Hải và nơi làm việc xưa gợi nhớ những ai?",
+      "a": "Việc giúp lập chợ ở An Hải gợi nhớ ông Nguyễn Văn Thoại. Nơi làm việc được lưu giữ trong bài là của cụ Huỳnh Thúc Kháng."
+    },
+    "24-6": {
+      "ref": "E15",
+      "q": "Chùa Cầu còn tên nào khác?",
+      "a": "Chùa Cầu còn được gọi là cầu Nhật Bản hay Lai Viễn Kiều. Ba tên cùng chỉ một công trình."
+    },
+    "24-7": {
+      "ref": "E15",
+      "q": "Ngày xưa Hội An có tàu buôn không?",
+      "a": "Có. Từ cuối thế kỉ XVI, Hội An đã là nơi thương nhân từ nhiều nơi đến mua bán bằng đường biển."
+    },
+    "24-8": {
+      "ref": "E7",
+      "q": "Rừng dừa Bảy Mẫu ở đâu?",
+      "a": "Rừng dừa ở Cẩm Thanh, cách phố cổ Hội An khoảng ba ki-lô-mét."
+    },
+    "24-9": {
+      "ref": "E8",
+      "q": "Làng Thanh Hà có làm ngói không?",
+      "a": "Có. Bên cạnh đồ gốm, người dân Thanh Hà còn làm gạch và ngói âm dương."
+    },
+    "24-10": {
+      "ref": "1235",
+      "q": "Ở Hội An có bảo tàng nào về đồ gốm?",
+      "a": "Có Bảo tàng Gốm sứ Mậu dịch. Em thử đoán những món đồ gốm xưa từng được đem đi đâu."
+    },
+    "25-6": {
+      "ref": "E5",
+      "q": "Lễ hội Cầu ngư gắn với ai?",
+      "a": "Lễ hội gắn với ngư dân. Mọi người mong biển êm, đi biển bình an và nghề cá phát triển."
+    },
+    "25-7": {
+      "ref": "1479,1581",
+      "q": "Lễ hội nào làm em nghĩ đến mùa gặt?",
+      "a": "Đó là lễ hội Mừng lúa mới. Tên ngày hội gợi nhớ thành quả sau một mùa chăm lúa."
+    },
+    "25-8": {
+      "ref": "1579",
+      "q": "Trong hội có trò gì chơi trên biển?",
+      "a": "Có hội tổ chức lắc thúng trên biển. Em thử tìm xem người biểu diễn dùng loại thuyền nào."
+    },
+    "25-9": {
+      "ref": "1579",
+      "q": "Có hoạt động làm bánh trong hội không?",
+      "a": "Có nơi tổ chức gói bánh tét. Cả nhóm có thể cùng chuẩn bị lá, nếp và nhân bánh."
+    },
+    "25-10": {
+      "ref": "1581",
+      "q": "Vì sao lễ hội nhắc tới người lập làng?",
+      "a": "Để những người hôm nay nhớ ơn người đã đến khai hoang và gây dựng làng xưa."
+    },
+    "31-6": {
+      "ref": "E19",
+      "q": "An Bàng có gì thú vị?",
+      "a": "Ở An Bàng, du khách có thể nghe sóng, ngắm biển lúc chiều xuống và thưởng thức hải sản."
+    },
+    "31-7": {
+      "ref": "3233,W0",
+      "q": "Cửa Đại vừa là tên biển vừa là cửa sông à?",
+      "a": "Đúng rồi. Có bãi biển Cửa Đại, và đây cũng là nơi phần lớn nước sông Thu Bồn chảy ra biển."
+    },
+    "31-8": {
+      "ref": "2343",
+      "q": "Em thấy gì ở chỗ cứu hộ Mỹ Khê?",
+      "a": "Trong ảnh và bài học, em có thể tìm chòi canh, phao cứu sinh và cờ báo hiệu."
+    },
+    "31-9": {
+      "ref": "E6",
+      "q": "Biển đảo có gì khác với bãi cát em thường thấy?",
+      "a": "Ở Cù Lao Chàm, ngoài bãi biển còn có những rạn san hô dưới nước và làng chài trên đảo."
+    },
+    "31-10": {
+      "ref": "2373",
+      "q": "Bàn Than ở đâu?",
+      "a": "Bàn Than ở Tam Hải. Em có thể nhận ra nơi này qua những dãy đá đen với nhiều hình dáng khác nhau."
+    },
+    "32-6": {
+      "ref": "2113",
+      "q": "Hoàng Diệu quê ở làng nào?",
+      "a": "Ông sinh ở làng Xuân Đài. Trong bài, em còn biết ông nổi tiếng về văn tài và sống thanh liêm."
+    },
+    "32-7": {
+      "ref": "2129",
+      "q": "Quê của Phan Châu Trinh ở đâu?",
+      "a": "Ông là người làng Tây Lộc. Khi giới thiệu, em có thể gắn tên làng với mong muốn đổi mới việc học của ông."
+    },
+    "32-8": {
+      "ref": "2113,2129",
+      "q": "Hoàng Diệu và Phan Châu Trinh ai sinh trước?",
+      "a": "Hoàng Diệu sinh năm 1828, Phan Châu Trinh sinh năm 1872. Vậy Hoàng Diệu sinh trước 44 năm."
+    },
+    "32-9": {
+      "ref": "2119,2135",
+      "q": "Hai nhà yêu nước có cách góp sức nào khác nhau?",
+      "a": "Hoàng Diệu trực tiếp chỉ huy giữ thành. Phan Châu Trinh vận động đổi mới việc học và đời sống."
+    },
+    "32-10": {
+      "ref": "2113",
+      "q": "Thanh liêm nghĩa là gì?",
+      "a": "Khi nói Hoàng Diệu thanh liêm, ta muốn nói ông sống ngay thẳng, không tham của cải hay lợi riêng."
+    },
+    "33-6": {
+      "ref": "2203",
+      "q": "Đà Nẵng có những dân tộc nào?",
+      "a": "Một số cộng đồng được giới thiệu là Kinh, Cơ Tu, Co, Giẻ Triêng, Xơ Đăng và Hoa."
+    },
+    "33-7": {
+      "ref": "2229,2231",
+      "q": "Lễ hội của người Cơ Tu có nhạc cụ gì?",
+      "a": "Trong hình lễ hội, em có thể tìm thấy trống và chiêng. Hãy thử mô tả sự khác nhau về hình dáng."
+    },
+    "33-8": {
+      "ref": "2233",
+      "q": "Người Cơ Tu có nghề thủ công nào?",
+      "a": "Một nghề được giới thiệu là dệt thổ cẩm. Khi nhìn tấm vải, em thử tìm dải hoa văn lặp lại."
+    },
+    "33-9": {
+      "ref": "4473",
+      "q": "Cộng đồng nào cùng giữ rừng sâm Ngọc Linh?",
+      "a": "Đồng bào Xơ Đăng cùng người dân địa phương góp phần bảo vệ và phát triển cây sâm dưới tán rừng."
+    },
+    "33-10": {
+      "ref": "2243,2251",
+      "q": "Điệu múa và cây nêu thuộc cùng một ví dụ không?",
+      "a": "Bài học giới thiệu điệu múa Tung tung – da dá của người Cơ Tu và cây nêu của người Co. Em nhớ ghép đúng từng nét văn hóa nhé!"
+    },
+    "34-6": {
+      "ref": "2455",
+      "q": "Vì sao nghề nước mắm phát triển ở Nam Ô?",
+      "a": "Bờ biển dài và nguồn hải sản phong phú giúp người dân đánh cá. Nguồn cá ấy gắn với sự hình thành nghề làm mắm."
+    },
+    "34-7": {
+      "ref": "2457",
+      "q": "Nước mắm Nam Ô từng được dùng làm gì đặc biệt?",
+      "a": "Nước mắm Nam Ô từng được chọn làm sản vật tiến vua. Nghĩa là sản vật được đem dâng lên vua."
+    },
+    "34-8": {
+      "ref": "2457",
+      "q": "Điều gì ở Nam Ô được ghi danh di sản?",
+      "a": "Năm 2019, nghề làm nước mắm Nam Ô được ghi danh di sản văn hóa phi vật thể quốc gia. Điều được gìn giữ là nghề và tri thức làm nghề."
+    },
+    "34-9": {
+      "ref": "2467",
+      "q": "Ngư dân thường gặp đàn cá cơm than vào mùa nào?",
+      "a": "Bài học kể rằng khoảng tháng Giêng đến tháng Ba âm lịch, đàn cá cơm than di chuyển đến vịnh Đà Nẵng."
+    },
+    "34-10": {
+      "ref": "2453,3233",
+      "q": "Nam Ô có ở cửa sông Thu Bồn không?",
+      "a": "Nam Ô ở cửa sông Cu Đê. Còn dòng Thu Bồn chủ yếu chảy ra biển qua Cửa Đại."
+    },
+    "35-6": {
+      "ref": "2603",
+      "q": "Thúng chai là gì?",
+      "a": "Thúng chai là một tên khác của thuyền thúng. Hai tên gọi cùng chỉ chiếc thuyền tròn quen thuộc."
+    },
+    "35-7": {
+      "ref": "2603",
+      "q": "Ngoài Thọ Quang còn làng nào đan thúng?",
+      "a": "Hà Bình và Trà Nhiêu là hai làng khác còn được nhắc đến trong bài về nghề đan thuyền thúng."
+    },
+    "35-8": {
+      "ref": "2611,2613",
+      "q": "Thân thúng được tạo ra thế nào?",
+      "a": "Người thợ đan những nan tre đã được chuốt và phơi khô để tạo nên thân thúng."
+    },
+    "35-9": {
+      "ref": "2629",
+      "q": "Thuyền thúng chỉ dùng để đánh cá thôi à?",
+      "a": "Thuyền thúng còn được dùng trong các chuyến du lịch khám phá vùng sông nước."
+    },
+    "35-10": {
+      "ref": "W5,E7",
+      "q": "Có thể xem thúng xoay ở làng nào?",
+      "a": "Đó là làng Cẩm Thanh, nơi có rừng dừa Bảy Mẫu. Màn xoay thúng là một hoạt động biểu diễn tại đây."
+    },
+    "41-6": {
+      "ref": "3689",
+      "q": "Bà Nà là thượng nguồn những sông nào?",
+      "a": "Bài học kể tên ba dòng sông là Túy Loan, Lỗ Đông và sông Vàng. Em thử đánh dấu nơi nước bắt đầu chảy trên bản đồ."
+    },
+    "41-7": {
+      "ref": "E13",
+      "q": "Ở đâu có thể quan sát núi ra sát biển?",
+      "a": "Đèo Hải Vân là một ví dụ. Đường đèo uốn theo sườn núi và từ nhiều điểm có thể nhìn thấy biển."
+    },
+    "41-8": {
+      "ref": "2751,2453",
+      "q": "Sông Hàn và sông Cu Đê có phải một sông?",
+      "a": "Đây là hai dòng sông khác nhau. Sông Hàn gắn với trung tâm thành phố, còn cửa sông Cu Đê gắn với Nam Ô."
+    },
+    "41-9": {
+      "ref": "E0",
+      "q": "Con người làm gì để tàu lớn qua cầu Sông Hàn?",
+      "a": "Phần giữa của cầu có thể xoay dọc theo dòng chảy để mở đường cho tàu. Đây là cách kết hợp giao thông trên cầu và dưới sông."
+    },
+    "41-10": {
+      "ref": "2203",
+      "q": "Thiên nhiên đa dạng, còn con người thì sao?",
+      "a": "Đà Nẵng có nhiều cộng đồng dân tộc như Kinh, Cơ Tu, Co, Xơ Đăng, Hoa. Mỗi cộng đồng góp thêm những nét văn hóa cho quê hương."
+    },
+    "42-6": {
+      "ref": "E10",
+      "q": "Bảo tàng Điêu khắc Chăm trưng bày gì?",
+      "a": "Em có thể thấy đài thờ, tượng, phù điêu và các chi tiết trang trí. Hãy phân biệt vật đứng riêng với hình nổi trên nền."
+    },
+    "42-7": {
+      "ref": "E10",
+      "q": "Bảo tàng Điêu khắc Chăm bắt đầu xây khi nào?",
+      "a": "Bảo tàng được xây dựng từ năm 1915. Nhiều hiện vật trưng bày bên trong có trước công trình bảo tàng hàng thế kỉ."
+    },
+    "42-8": {
+      "ref": "3107",
+      "q": "Tháp Chiên Đàn và Khương Mỹ ở đâu?",
+      "a": "Tài liệu đặt tháp Chiên Đàn ở Tây Hồ và tháp Khương Mỹ ở Tam Xuân. Em thử tìm hai địa điểm này trên bản đồ."
+    },
+    "42-9": {
+      "ref": "3173",
+      "q": "Vì sao cần trùng tu đền tháp?",
+      "a": "Chiến tranh làm hư hại nhiều công trình tại Mỹ Sơn. Trùng tu giúp gìn giữ những phần còn lại và khôi phục một phần dáng vẻ xưa."
+    },
+    "42-10": {
+      "ref": "4173",
+      "q": "Ở đâu còn gặp hình ảnh nghệ thuật Chăm?",
+      "a": "Trong các tác phẩm đá ở Non Nước có hình vũ nữ Apsara. Em hãy phân biệt sản phẩm của nghệ nhân hôm nay với hiện vật cổ ở bảo tàng."
+    },
+    "43-6": {
+      "ref": "E12",
+      "q": "Chợ Hàn và chợ Cồn có gì nổi bật?",
+      "a": "Chợ Hàn có nhiều đặc sản địa phương. Chợ Cồn được nhiều người biết đến với món ăn đường phố. Cả hai đều là nơi mua bán và trải nghiệm ẩm thực."
+    },
+    "43-7": {
+      "ref": "E0,3031",
+      "q": "Cầu quay liên quan gì đến vận chuyển hàng?",
+      "a": "Khi nhịp giữa cầu Sông Hàn quay, tàu lớn có thêm lối đi. Đường thủy giúp hàng hóa di chuyển giữa các bến cảng."
+    },
+    "43-8": {
+      "ref": "2455,2497",
+      "q": "Một làng chài có thể có những nghề nào?",
+      "a": "Nam Ô cho thấy các nghề có liên hệ với nhau. Ngư dân đánh cá, người làm mắm chế biến rồi sản phẩm được đóng chai và đưa đi bán."
+    },
+    "43-9": {
+      "ref": "E8",
+      "q": "Vật liệu xây dựng nào cũng do làng nghề làm ra?",
+      "a": "Thanh Hà từng sản xuất cả gạch và ngói. Sản phẩm thủ công có thể hiện diện ngay trên mái nhà và trong những bức tường."
+    },
+    "43-10": {
+      "ref": "4473,4475",
+      "q": "Sản vật miền núi được giới thiệu bằng cách nào?",
+      "a": "Lễ hội sâm Ngọc Linh là dịp để giới thiệu sản phẩm và công sức của cộng đồng trồng sâm. Đây là ví dụ về quảng bá sản vật địa phương."
+    },
+    "44-6": {
+      "ref": "E0",
+      "q": "Cầu Sông Hàn quay bao nhiêu độ?",
+      "a": "Phần giữa cầu có thể quay một góc vuông, tức 90 độ. Em thử xoay chiếc bút từ ngang sang dọc trên tờ giấy vẽ sông."
+    },
+    "44-7": {
+      "ref": "3689,3233",
+      "q": "Sông Túy Loan có bắt nguồn từ vùng Ngọc Linh không?",
+      "a": "Bài học giới thiệu sông Túy Loan có thượng nguồn ở Bà Nà. Vùng Ngọc Linh gắn với thượng nguồn sông Thu Bồn."
+    },
+    "44-8": {
+      "ref": "3293",
+      "q": "Chi tiết nào ở Hòn Kẽm Đá Dừng là chuyện kể?",
+      "a": "Đoạn nói về một dãy núi xưa bị xẻ thành hai vách bắt đầu bằng “tương truyền”. Đó là cách người viết báo cho em biết đây là chuyện được truyền lại."
+    },
+    "44-9": {
+      "ref": "E18",
+      "q": "Cầu Nguyễn Văn Trỗi nối hai bờ sông nào?",
+      "a": "Cầu Nguyễn Văn Trỗi nối hai bờ sông Hàn. Em có thể đặt tên cầu bên cạnh tên sông để không nhầm với Thu Bồn."
+    },
+    "44-10": {
+      "ref": "3233,3319",
+      "q": "Vì sao có thể phát triển du lịch ở Hòn Kẽm Đá Dừng?",
+      "a": "Du khách vừa được ngắm cảnh sông núi vừa có thể tìm hiểu những câu chuyện lịch sử gắn với vùng đất này."
+    },
+    "45-6": {
+      "ref": "3431",
+      "q": "Làng đúc đồng làm sản phẩm mới nào?",
+      "a": "Ngoài các nhạc cụ và đồ thờ, nghệ nhân còn làm tượng và quà lưu niệm để đáp ứng nhu cầu của khách."
+    },
+    "45-7": {
+      "ref": "3427,2229",
+      "q": "Sản phẩm đúc đồng nào xuất hiện trong sinh hoạt văn hóa?",
+      "a": "Chiêng là một ví dụ. Người thợ Phước Kiều có đúc chiêng và trong lễ hội Cơ Tu cũng có tiếng chiêng. Hai thông tin này chưa xác định nơi làm ra từng chiếc chiêng."
+    },
+    "45-8": {
+      "ref": "3551",
+      "q": "Ở Đà Nẵng có tượng nào làm từ vật liệu đồng?",
+      "a": "Tượng Mẹ Dũng sĩ được nhà điêu khắc Phạm Văn Hạng tạo tác từ vỏ đạn bằng đồng. Đây là một ví dụ về việc dùng lại vật liệu."
+    },
+    "45-9": {
+      "ref": "3435,4315",
+      "q": "Hoàn thiện đồ đồng và trang trí lụa có gì chung?",
+      "a": "Sau khi tạo hình, người thợ còn chăm chút sản phẩm. Với lụa, có thể là nhuộm, in hoặc thêu. Với đồng, sản phẩm được làm nguội rồi hoàn thiện."
+    },
+    "45-10": {
+      "ref": "3391,3431",
+      "q": "Sản phẩm Phước Kiều đã thay đổi thế nào?",
+      "a": "Xưa kia nghề đúc gắn với nhu cầu của dinh trấn Thanh Chiêm. Ngày nay, làng còn làm nhạc cụ và quà lưu niệm cho khách."
+    },
+    "51-6": {
+      "ref": "3525",
+      "q": "Địa đạo Kỳ Anh được đào trong thời gian nào?",
+      "a": "Công việc bắt đầu từ tháng 5 năm 1965 và hoàn thành vào cuối năm 1967. Em hãy đặt hai mốc này trước năm di tích được xếp hạng."
+    },
+    "51-7": {
+      "ref": "3525",
+      "q": "Sơ đồ địa đạo có giống một đường thẳng không?",
+      "a": "Không. Địa đạo có nhiều nhánh nối nhau giống bàn cờ. Vì thế tổng chiều dài cả hệ thống khác với khoảng cách giữa hai điểm trên mặt đất."
+    },
+    "51-8": {
+      "ref": "3551",
+      "q": "Ai tạo tác tượng Mẹ Dũng sĩ?",
+      "a": "Nhà điêu khắc Phạm Văn Hạng đã tạo tác bức tượng trong giai đoạn 1983–1985 để tưởng nhớ Mẹ Nhu và những người mẹ Thanh Khê."
+    },
+    "51-9": {
+      "ref": "3551",
+      "q": "Chất liệu của tượng Mẹ Dũng sĩ gợi điều gì?",
+      "a": "Tượng được làm từ vỏ đạn đồng. Từ vật liệu gắn với chiến tranh, em có thể nghĩ đến khát vọng hòa bình. Đó là một cách cảm nhận cá nhân."
+    },
+    "51-10": {
+      "ref": "3541,3557",
+      "q": "Em có thể viết lời tri ân như thế nào?",
+      "a": "Em có thể bắt đầu từ một việc có thật. Chẳng hạn, “Con biết ơn mẹ đã che chở các chiến sĩ. Con sẽ kể câu chuyện của mẹ cho bạn nghe.”"
+    },
+    "52-6": {
+      "ref": "3689",
+      "q": "Đỉnh Núi Chúa cao bao nhiêu?",
+      "a": "Đỉnh Núi Chúa ở Bà Nà cao 1.487 mét so với mực nước biển. Con số này chỉ độ cao, không phải chiều dài đường lên núi."
+    },
+    "52-7": {
+      "ref": "3695",
+      "q": "Mùa mưa ở đỉnh Bà Nà kéo dài khi nào?",
+      "a": "Tài liệu mô tả mùa mưa thường từ tháng 9 đến tháng 2 năm sau. Muốn biết thời tiết một ngày cụ thể, em cần xem dự báo ngày đó."
+    },
+    "52-8": {
+      "ref": "3689",
+      "q": "Bà Nà còn được gọi là gì?",
+      "a": "Bài học còn dùng tên núi Lỗ Đông. Lỗ Đông cũng là tên một dòng sông có thượng nguồn ở vùng núi này."
+    },
+    "52-9": {
+      "ref": "3773",
+      "q": "Hải Vân Quan được công nhận di tích quốc gia năm nào?",
+      "a": "Hải Vân Quan được công nhận là di tích quốc gia năm 2017. Đến năm 2021, dự án bảo tồn và tu bổ được khởi công."
+    },
+    "52-10": {
+      "ref": "3743",
+      "q": "Thiên hạ đệ nhất hùng quan nghĩa là gì?",
+      "a": "Có thể hiểu là cửa ải hùng vĩ bậc nhất trong thiên hạ. Đây là lời ca ngợi được khắc trên cửa quan nhìn về phía Huế."
+    },
+    "53-6": {
+      "ref": "4099,4101,4103",
+      "q": "Ngũ Hành Sơn có những hang động nào?",
+      "a": "Một số tên em có thể tìm trên sơ đồ là Huyền Không, Âm Phủ, Linh Nham, Hoa Nghiêm và Vân Thông."
+    },
+    "53-7": {
+      "ref": "4105",
+      "q": "Động Huyền Không nằm trên ngọn núi nào?",
+      "a": "Động Huyền Không nằm trên ngọn Thủy Sơn. Khi lập sơ đồ, em có thể vẽ một nhánh từ tên ngọn núi đến tên động."
+    },
+    "53-8": {
+      "ref": "4165",
+      "q": "Nghệ nhân Non Nước thường dùng đá gì?",
+      "a": "Một vật liệu thường dùng là đá cẩm thạch, có màu sắc và đường vân đa dạng. Quan sát kĩ, em có thể phân biệt vân đá với nét chạm."
+    },
+    "53-9": {
+      "ref": "4169",
+      "q": "Đá có thể làm đồ dùng trong nhà không?",
+      "a": "Có. Ở Non Nước có những sản phẩm như bình hoa, ấm chén và bàn ghế bằng đá. Em thử phân loại theo công dụng."
+    },
+    "53-10": {
+      "ref": "4091,4093",
+      "q": "Những dòng chữ trên đá có cùng thời không?",
+      "a": "Các văn bản được nhắc trong bài trải từ nửa đầu thế kỉ XVII đến thế kỉ XX. Nhiều thế hệ đã để lại dấu tích trên đá."
+    },
+    "54-6": {
+      "ref": "4299",
+      "q": "Sau khi nhả tơ, tằm biến thành gì?",
+      "a": "Con tằm ở trong kén và chuyển thành nhộng. Kén là lớp tơ bên ngoài, còn nhộng ở bên trong."
+    },
+    "54-7": {
+      "ref": "4295,4297",
+      "q": "Sợi tơ hình thành như thế nào?",
+      "a": "Chất tơ ban đầu ở dạng lỏng. Khi tiếp xúc với không khí, chất này đông lại thành sợi giúp tằm làm kén."
+    },
+    "54-8": {
+      "ref": "4301",
+      "q": "Ươm tơ là gì?",
+      "a": "Trong nghề tơ lụa, ươm tơ là công đoạn lấy những sợi tơ từ kén để chuẩn bị cho việc dệt."
+    },
+    "54-9": {
+      "ref": "E16",
+      "q": "Tơ tằm có thể dùng may trang phục nào?",
+      "a": "Một ví dụ là áo dài. Trong chương trình về lụa ở Hội An, các nhà thiết kế còn dùng nhiều chất liệu tơ tằm như đũi và the."
+    },
+    "54-10": {
+      "ref": "4315,E15",
+      "q": "Nếu thiết kế khăn lụa Hội An, em có thể chọn họa tiết nào?",
+      "a": "Em có thể chọn dáng Chùa Cầu rồi đề xuất in, vẽ hoặc thêu lên khăn. Đây là ý tưởng thiết kế của em, không phải mẫu bắt buộc của làng nghề."
+    },
+    "55-6": {
+      "ref": "4453",
+      "q": "Sâm Ngọc Linh thuộc họ thực vật nào?",
+      "a": "Cây thuộc họ Ngũ gia bì. Tên họ giúp người nghiên cứu xếp những loài có quan hệ gần nhau vào cùng nhóm."
+    },
+    "55-7": {
+      "ref": "4453",
+      "q": "Cây sâm trong tài liệu cao khoảng bao nhiêu?",
+      "a": "Khoảng 40 đến 60 xăng-ti-mét. Em thử ước lượng bằng hai chiếc thước học sinh dài 30 xăng-ti-mét đặt nối tiếp."
+    },
+    "55-8": {
+      "ref": "4473",
+      "q": "Vì sao khó trồng sâm Ngọc Linh ở mọi nơi?",
+      "a": "Cây cần những điều kiện sinh trưởng khá đặc biệt. Trồng và nhân giống đòi hỏi hiểu biết về sinh cảnh và kĩ thuật phù hợp."
+    },
+    "55-9": {
+      "ref": "4473",
+      "q": "Sâm Ngọc Linh chỉ có ở Đà Nẵng phải không?",
+      "a": "Không. Vùng núi Ngọc Linh còn trải sang địa bàn tỉnh Quảng Ngãi. Bài học nhắc đến cả khu vực Tu Mơ Rông."
+    },
+    "55-10": {
+      "ref": "4453,3689",
+      "q": "Đỉnh Núi Chúa và vùng sâm tự nhiên có cùng độ cao không?",
+      "a": "Theo các số liệu trong bài, đỉnh Núi Chúa cao 1.487 m, thấp hơn mốc 1.500 m khoảng 13 m. Chỉ so độ cao chưa đủ để kết luận nơi nào trồng được sâm."
+    }
+  },
+  "paths": {
+    "g1-station-1": [
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "11-6",
+      "11-7",
+      "11-8",
+      "11-9",
+      "11-10"
+    ],
+    "g1-station-2": [
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "12-6",
+      "12-7",
+      "12-8",
+      "12-9",
+      "12-10"
+    ],
+    "g1-station-3": [
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "13-6",
+      "13-7",
+      "13-8",
+      "13-9",
+      "13-10"
+    ],
+    "g1-station-4": [
+      "141",
+      "142",
+      "143",
+      "144",
+      "145",
+      "14-6",
+      "14-7",
+      "14-8",
+      "14-9",
+      "14-10"
+    ],
+    "g1-station-5": [
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "15-6",
+      "15-7",
+      "15-8",
+      "15-9",
+      "15-10"
+    ],
+    "g2-station-1": [
+      "211",
+      "212",
+      "213",
+      "214",
+      "215",
+      "21-6",
+      "21-7",
+      "21-8",
+      "21-9",
+      "21-10"
+    ],
+    "g2-station-2": [
+      "221",
+      "222",
+      "223",
+      "224",
+      "225",
+      "22-6",
+      "22-7",
+      "22-8",
+      "22-9",
+      "22-10"
+    ],
+    "g2-station-3": [
+      "231",
+      "232",
+      "233",
+      "234",
+      "235",
+      "23-6",
+      "23-7",
+      "23-8",
+      "23-9",
+      "23-10"
+    ],
+    "g2-station-4": [
+      "241",
+      "242",
+      "243",
+      "244",
+      "245",
+      "24-6",
+      "24-7",
+      "24-8",
+      "24-9",
+      "24-10"
+    ],
+    "g2-station-5": [
+      "251",
+      "252",
+      "253",
+      "254",
+      "255",
+      "25-6",
+      "25-7",
+      "25-8",
+      "25-9",
+      "25-10"
+    ],
+    "g3-station-1": [
+      "311",
+      "312",
+      "313",
+      "314",
+      "315",
+      "31-6",
+      "31-7",
+      "31-8",
+      "31-9",
+      "31-10"
+    ],
+    "g3-station-2": [
+      "321",
+      "322",
+      "323",
+      "324",
+      "325",
+      "32-6",
+      "32-7",
+      "32-8",
+      "32-9",
+      "32-10"
+    ],
+    "g3-station-3": [
+      "331",
+      "332",
+      "333",
+      "334",
+      "335",
+      "33-6",
+      "33-7",
+      "33-8",
+      "33-9",
+      "33-10"
+    ],
+    "g3-station-4": [
+      "341",
+      "342",
+      "343",
+      "344",
+      "345",
+      "34-6",
+      "34-7",
+      "34-8",
+      "34-9",
+      "34-10"
+    ],
+    "g3-station-5": [
+      "351",
+      "352",
+      "353",
+      "354",
+      "355",
+      "35-6",
+      "35-7",
+      "35-8",
+      "35-9",
+      "35-10"
+    ],
+    "g4-station-1": [
+      "411",
+      "412",
+      "413",
+      "414",
+      "415",
+      "41-6",
+      "41-7",
+      "41-8",
+      "41-9",
+      "41-10"
+    ],
+    "g4-station-2": [
+      "421",
+      "422",
+      "423",
+      "424",
+      "425",
+      "42-6",
+      "42-7",
+      "42-8",
+      "42-9",
+      "42-10"
+    ],
+    "g4-station-3": [
+      "431",
+      "432",
+      "433",
+      "434",
+      "435",
+      "43-6",
+      "43-7",
+      "43-8",
+      "43-9",
+      "43-10"
+    ],
+    "g4-thu-bon-hon-kem": [
+      "441",
+      "442",
+      "443",
+      "444",
+      "445",
+      "44-6",
+      "44-7",
+      "44-8",
+      "44-9",
+      "44-10"
+    ],
+    "g4-station-4": [
+      "451",
+      "452",
+      "453",
+      "454",
+      "455",
+      "45-6",
+      "45-7",
+      "45-8",
+      "45-9",
+      "45-10"
+    ],
+    "g5-ky-anh-me-nhu": [
+      "511",
+      "512",
+      "513",
+      "514",
+      "515",
+      "51-6",
+      "51-7",
+      "51-8",
+      "51-9",
+      "51-10"
+    ],
+    "g5-station-3": [
+      "521",
+      "522",
+      "523",
+      "524",
+      "525",
+      "52-6",
+      "52-7",
+      "52-8",
+      "52-9",
+      "52-10"
+    ],
+    "g5-station-4": [
+      "531",
+      "532",
+      "533",
+      "534",
+      "535",
+      "53-6",
+      "53-7",
+      "53-8",
+      "53-9",
+      "53-10"
+    ],
+    "g5-lua-ma-chau": [
+      "541",
+      "542",
+      "543",
+      "544",
+      "545",
+      "54-6",
+      "54-7",
+      "54-8",
+      "54-9",
+      "54-10"
+    ],
+    "g5-station-5": [
+      "551",
+      "552",
+      "553",
+      "554",
+      "555",
+      "55-6",
+      "55-7",
+      "55-8",
+      "55-9",
+      "55-10"
+    ]
+  }
+}

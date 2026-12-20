@@ -4,7 +4,7 @@ import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {ALL_25_STATIONS as stations} from './src/data/allStations';
 import {themes, connections, discoveryAnswer, norm} from './src/components/station/discovery';
-import {DiscoveryPanel} from './src/components/station/SeaExtra';
+import {DiscoveryPanel, QuestionCard, moveIndex} from './src/components/station/SeaExtra';
 import {childSafetyResponse} from './src/services/DanangAssistantRetrievalService';
 import {maskStudentPrivateQuestion} from './src/components/common/DanangAssistantChat';
 assert.equal(stations.length,25);
@@ -25,3 +25,34 @@ for(const {id} of stations) {
  assert.ok(html.includes(id==='g3-station-1'?'Nam Ô':question),id);
 }
 console.log('25 station panels, 50 prompts, 25 tasks, 75 linked facts passed');
+import {questionsFor,sourceLabel,sources} from './src/components/station/knowledge';
+import data from './src/components/station/knowledge.json';
+assert.equal(Object.keys(data.cards).length,250);
+const unique=new Set<string>();
+for(const {id} of stations) {
+  const deck=questionsFor(id);
+  assert.equal(deck.length,10,id);
+  assert.equal(new Set(deck.map(c=>norm(c.q))).size,10,id);
+  assert.equal(moveIndex(0,-1,deck.length),9);
+  assert.equal(moveIndex(9,1,deck.length),0);
+  for(const [index,{q,a,ref}] of deck.entries()){
+    const html=renderToStaticMarkup(<QuestionCard card={deck[index]} index={index} total={deck.length} choose={()=>{}}/>);
+    assert.ok(html.includes(q) && html.includes(a) && html.includes(sourceLabel(ref)),q);
+    assert.ok(html.includes('Câu trước') && html.includes('Câu tiếp'));
+    assert.equal(moveIndex(moveIndex(index,1,10),-1,10),index);
+    unique.add(norm(q));
+    assert.ok(a.trim().length>20 && sourceLabel(ref).length>0);
+    for (const token of ref.split(',')) {
+      assert.ok(sources[token]?.startsWith('https://danangfantasticity.com/') || (+token>0 && +token<=4607),ref);
+    }
+    for(const input of [q,norm(q),'Cô ơi '+norm(q)+' ạ']) {
+      assert.equal(maskStudentPrivateQuestion(input),input);
+      assert.equal(childSafetyResponse(input),null,input);
+      assert.equal(discoveryAnswer(id,input),a,id+' '+input);
+    }
+    assert.equal(discoveryAnswer(id,'Mật khẩu của em '+q),undefined);
+  }
+}
+assert.equal(unique.size,250);
+assert.deepEqual(questionsFor('unknown'),[]);
+console.log('250 unique, 250 placements, 750 supported questions, 250 negative tests');

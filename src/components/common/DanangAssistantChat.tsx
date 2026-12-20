@@ -1,4 +1,4 @@
-import {seaAnswer} from '../station/SeaExtra';
+import {discoveryAnswer} from '../station/discovery';
 import type { GradeOneQuestionChoice } from '../../data/grade1AssistantQuestions';
 import { GRADE_ONE_PAGE_INTROS, getGradeOneReviewQuestion, getGradeOneStationGuide, gradeOneStationWelcome, type StudentAssistantPage } from '../../data/grade1AssistantNavigation';
 import { progressService } from '../../services/ProgressService';
@@ -471,8 +471,8 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
           return;
         }
       }
-      if (!isAdmin && !isTeacher && station?.id === "g3-station-1" && !pending && !practiceTopic && !childSafetyResponse(question) && maskStudentPrivateQuestion(question) === question) {
-        const extra = seaAnswer(question);
+      if (!isAdmin && !isTeacher && station && !pending && !practiceTopic && !childSafetyResponse(question) && maskStudentPrivateQuestion(question) === question) {
+        const extra = discoveryAnswer(station.id, question);
         if (extra) { append({id: `sea-${Date.now()}`, role:"assistant", text:extra}); setInput(""); return; }
       }
       const result = retrieveDanangAssistantAnswer(question, { ...context, previousQuery: messages.filter(message => message.role === 'student').slice(-1)[0]?.text, previousTopic:messages.filter(message=>message.role==='assistant').slice(-1)[0]?.topic, previousAnswer:messages.filter(message=>message.role==='assistant'&&!message.ai).slice(-1)[0]?.text, pendingTask:messages.filter(message=>message.role==='assistant').slice(-1)[0]?.pendingTask, practiceIndex:practiceCounts.current[practiceTopic || messages.filter(message=>message.role==='assistant').slice(-1)[0]?.topic || ''] || 0 });

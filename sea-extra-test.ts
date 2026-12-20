@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {seaAnswer} from './src/components/station/SeaExtra';
+import {seaAnswer} from './src/components/station/discovery';
 for(const name of ['Nam Ô','Mân Thái','Non Nước','Mỹ An','Phạm Văn Đồng']){
  assert.ok(seaAnswer(name+' có gì thú vị?'));
 }

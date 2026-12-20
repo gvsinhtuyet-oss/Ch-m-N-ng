@@ -1,4 +1,4 @@
-import {SeaExtra} from './SeaExtra';
+import {StationExtra} from './SeaExtra';
 import {LessonOverlay} from '../common/LessonOverlay';
 import {StationExplorationTools} from './StationExplorationTools';
 import {stage1Options} from '../../features/stations/stage1Options';
@@ -428,7 +428,7 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
           {/* RIGHT: information rail */}
           <aside className="hoi-an-right-rail flex min-h-0 min-w-0 flex-col gap-3">
             <div className="stage1-reading shrink-0 rounded-[1.5rem] border-2 border-amber-300 bg-gradient-to-br from-amber-50 via-white to-orange-50 p-4 shadow-sm">
-              {station.id === "g3-station-1" && <SeaExtra />}
+              <StationExtra key={station.id} id={station.id} />
               {hotspot.subtitleVi && <h3 className="stage1-phone-only stage1-reading-title">{hotspot.subtitleVi}</h3>}
               <p className="mt-3 pr-1 text-[13px] font-semibold leading-6 text-slate-700 sm:text-[14px]">
                 {hotspot.narrationVi}

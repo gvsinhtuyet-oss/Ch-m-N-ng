@@ -1,3 +1,4 @@
+import {checkDiscovery} from './discovery-browser-qa.mjs';
 import assert from 'node:assert/strict';
 import { mkdirSync, existsSync } from 'node:fs';
 import puppeteer from 'puppeteer-core';
@@ -29,7 +30,9 @@ const rootProbe = () => {
 };
 
 async function openGame(stationId, viewport) {
-  const page = await browser.newPage();
+  const ctx = await browser.createBrowserContext();
+  const page = await ctx.newPage();
+  console.log("Opening",stationId,viewport.width);
   const errors=[];
   page.on('pageerror', error => errors.push(error.message));
   await page.setViewport({...viewport,isMobile:viewport.width<=820,hasTouch:true,deviceScaleFactor:1});
@@ -153,6 +156,7 @@ async function shadowWait(page,predicate,timeout=9000){
 }
 
 try{
+  await checkDiscovery(browser,url);
   const phone={width:390,height:844};
   for(const station of ALL_25_STATIONS){
     const {page,metrics,errors}=await openGame(station.id,phone);
@@ -177,7 +181,7 @@ try{
     if(['g3-station-1','g3-station-2','g1-station-1','g2-station-1','g4-station-1','g5-station-1'].includes(station.id)){
       await page.screenshot({path:'stage2-qa-screenshots/'+station.id+'-390x844.png',fullPage:true});
     }
-    await page.close();
+    await page.browserContext().close();
   }
   for(const [width,height,label] of [
     [320,640,'small-iphone'],[375,667,'iphone'],[412,915,'android'],
@@ -188,7 +192,7 @@ try{
       assertLayout(id+' '+label,metrics,width<=650);
       assert.deepEqual(errors,[],id+' '+label+': JavaScript errors');
       await page.screenshot({path:'stage2-qa-screenshots/'+id+'-'+label+'.png',fullPage:true});
-      await page.close();
+      await page.browserContext().close();
       console.log('DEVICE OK',label,id);
     }
   }
@@ -208,7 +212,7 @@ try{
     if(width===1366)assert.ok(visual.keysRight>visual.iframeWidth-125,'Hoang Dieu keys should sit in right corner');
     assert.deepEqual(errors,[],'Hoang Dieu JavaScript errors');
     await page.screenshot({path:'stage2-qa-screenshots/g3-station-2-user-fix-'+width+'.png',fullPage:true});
-    await page.close();
+    await page.browserContext().close();
   }
 
   // One real in-app React interaction path: wrong feedback, mute, keys, replay, Stage 3.
@@ -258,7 +262,7 @@ try{
   await page.waitForFunction(()=>document.body.textContent?.includes('Bản chơi thử · Chặng 3'),{timeout:20000});
   console.log('INTERACTION OK five keys and Stage 3 transition');
   assert.deepEqual(errors,[],'grade2 game JavaScript errors');
-  await page.close();
+  await page.browserContext().close();
   console.log('STAGE 2 BROWSER QA PASSED: 25 phone renderers + device sizes + interactive progression');
 }finally{
   await browser.close();

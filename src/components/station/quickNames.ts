@@ -96,3 +96,21 @@ Object.assign(pictures, {
  'Trần Quý Cáp':'/learning/grade3/photos/tran-quy-cap.webp',
  'Huỳnh Thúc Kháng':'/learning/grade3/photos/huynh-thuc-khang.webp'
 });
+
+Object.assign(pictures,{
+ 'Chùa Cầu':'/learning/grade2/media/hoi-an-cong-trinh.webp',
+ 'Chiếu Cẩm Nê':'/learning/grade2/media/g2s1-lang-chieu.webp',
+ 'Sơn Trà':'/learning/grade2/media/g2s2-son-tra.webp',
+ 'Thọ Quang':'/learning/grade3/photos/tho-quang-2024.webp',
+ 'Trà Quế':pictures['Rau Trà Quế'],
+ 'Mẹ Nhu':'/images/real-photos/me-nhu-tuong.webp',
+ 'Hoàng Diệu':'/images/real-photos/hoang-dieu-lang.webp'
+});
+export const photoNotes:Record<string,string>={
+ 'Chùa Cầu':'Chùa Cầu, Hội An · Tài liệu GDĐP lớp 2, hình 4.2',
+ 'Chiếu Cẩm Nê':'Cổng làng Cẩm Nê · Tài liệu GDĐP lớp 2, hình 5.1',
+ 'Sơn Trà':'Voọc chà vá chân nâu · Tài liệu GDĐP lớp 2, hình 4.16',
+ 'Thọ Quang':'Bờ biển Thọ Quang · Alexey Komarov, 2024 · CC BY 4.0 · WebP',
+ 'Mẹ Nhu':'Tượng Mẹ Nhu',
+ 'Hoàng Diệu':'Lăng Hoàng Diệu'
+};

@@ -22,7 +22,8 @@ for(const {id} of stations) {
  assert.equal(new Set(cards.map(c=>c.ref)).size,3);
  for(const c of cards) assert.ok(c.image && existsSync('public'+c.image) && c.label && c.keyFactVi && !c.ref.startsWith(id+':'),c.ref);
  const html=renderToStaticMarkup(<DiscoveryPanel id={id} close={()=>{}}/>);
- assert.ok(html.includes(id==='g3-station-1'?'Nam Ô':question),id);
+ assert.equal(html.split('class="cdn-tile"').length-1,4,id);
+ assert.ok(html.includes('Vì sao nhỉ?') && html.includes('Em kể nhé!') && html.includes('Em có biết?'),id);
 }
 console.log('25 station panels, 50 prompts, 25 tasks, 75 linked facts passed');
 import {questionsFor,sourceLabel,sources} from './src/components/station/knowledge';

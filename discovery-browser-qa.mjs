@@ -10,13 +10,13 @@ export async function checkDiscovery(browser, url) {
       createRoot(document.querySelector('main')).render(<StationExtra id="g1-station-3" />);`,
     resolveDir:process.cwd(),loader:'tsx'},bundle:true,write:false,
     define:{'import.meta.env':'{}','process.env.NODE_ENV':'"production"'},loader:{'.css':'empty'}});
-  for(const width of [320,390,412,810]) {
+  for(const width of [320,390,412,810,1366,1920]) {
     const ctx=await browser.createBrowserContext();
     try {
       const page=await ctx.newPage();
       const errors=[];
       page.on('pageerror',e=>errors.push(e.message));
-      await page.setViewport({width,height:width===320?568:844,isMobile:true,hasTouch:true});
+      await page.setViewport({width,height:width===320?568:844,isMobile:width<960,hasTouch:true});
       await page.setRequestInterception(true);
       page.on('request',r=>{
         if(r.isNavigationRequest()) return r.respond({status:200,contentType:'text/html',body:'<!DOCTYPE html><meta name="viewport" content="width=device-width, initial-scale=1"><main></main>'});
@@ -30,7 +30,9 @@ export async function checkDiscovery(browser, url) {
         await handle.asElement().tap();
       };
       await tap('Khám phá thêm');
-      await tap('Tên và ảnh');
+      assert.equal(await page.$eval('.cdn-tile',els=>els.length),4);
+      assert.ok(await page.$eval('dialog',d=>d.scrollWidth<=d.clientWidth+1 && d.scrollHeight<=d.clientHeight+1));
+      await tap('Suối và thác');
       await page.waitForFunction(()=>document.querySelector('dialog img')?.naturalWidth>0,{timeout:8000});
       await tap('Suối Tiên');
       await page.waitForSelector('dialog figcaption');
@@ -38,6 +40,13 @@ export async function checkDiscovery(browser, url) {
       await page.screenshot({path:'stage2-qa-screenshots/streams-'+width+'.png'});
       await tap('Xem nhóm tiếp');
       await page.waitForFunction(()=>document.querySelector('dialog').textContent.includes('Suối Nà Nghệ'),{timeout:5000});
+      await tap('Quay lại');
+      await tap('Em có biết?');
+      await page.waitForSelector('dialog article');
+      await tap('Quay lại');
+      await tap('Em kể nhé!');
+      await tap('Quay lại');
+      await tap('Vì sao nhỉ?');
       await tap('10 câu hỏi');
       await tap('Câu tiếp');
       await page.waitForFunction(()=>document.querySelector('dialog article')?.textContent.includes('2/10'),{timeout:5000});

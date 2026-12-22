@@ -79,8 +79,8 @@ export function taskProgressSummary(report:RealClassProgress,stationId:string){
 }
 
 export async function taskEvidenceExcel(task:ClassLearningTask,stationTitle:string,report:RealClassProgress,capturedAt:string,names:boolean){
-  const {Workbook}=await import('exceljs');
-  const workbook=new Workbook();workbook.creator='CHẠM ĐÀ NẴNG';
+  const {default:ExcelJS}=await import('exceljs');
+  const workbook=new ExcelJS.Workbook();workbook.creator='CHẠM ĐÀ NẴNG';
   const summary=taskProgressSummary(report,task.stationId);
   const sheet=workbook.addWorksheet('Minh chứng tiến độ');
   sheet.addRows([
@@ -102,10 +102,10 @@ export async function taskEvidenceExcel(task:ClassLearningTask,stationTitle:stri
   observation.addRow(['STT',names?'Họ tên (hồ sơ riêng)':'Mã dòng (không định danh)','Tiến độ đồng bộ',...observationCriteria.map(c=>c[0]),'Nhận xét / hỗ trợ tiếp theo','Minh chứng quan sát']);
   report.students.forEach((st,i)=>{
     const progress=st.stations.find(p=>p.stationId===task.stationId);
-    observation.addRow([i+1,names?st.name:'HS-'+String(i+1).padStart(3,'0'),!progress?'Chưa có bản ghi':progress.completed?'Hoàn thành trạm':progress.completedStages+'/4 chặng','','','','','']);
+    observation.addRow([i+1,names?st.name:'HS-'+String(i+1).padStart(3,'0'),!progress?'Chưa có bản ghi':progress.completed?'Hoàn thành trạm':progress.completedStages+'/4 chặng',null,null,null,null,null]);
   });
   // Unlinked students are not identified by this report; never invent names or results.
-  for(let i=0;i<summary.unlinked;i++)observation.addRow([report.students.length+i+1,'','Chưa liên kết','','','','','']);
+  for(let i=0;i<summary.unlinked;i++)observation.addRow([report.students.length+i+1,null,'Chưa liên kết',null,null,null,null,null]);
   observation.columns=[{width:9},{width:34},{width:27},{width:32},{width:32},{width:32},{width:45},{width:40}];
   for(const tab of [sheet,observation]){tab.eachRow(row=>row.alignment={vertical:'top',wrapText:true});tab.getRow(1).font={bold:true,color:{argb:'FF1D4ED8'},size:14};}
   observation.getRow(6).font={bold:true};observation.views=[{state:'frozen',ySplit:6}];

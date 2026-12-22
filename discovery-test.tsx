@@ -40,6 +40,7 @@ for(const {id} of stations) {
     const html=renderToStaticMarkup(<QuestionCard card={deck[index]} index={index} total={deck.length} choose={()=>{}}/>);
     assert.ok(html.includes(q) && html.includes(a) && html.includes(sourceLabel(ref)),q);
     assert.ok(html.includes('Câu trước') && html.includes('Câu tiếp'));
+    for(const code of ref.split(',').filter(code=>sources[code])) assert.ok(html.includes('href="'+sources[code]+'"')&&html.includes('noopener noreferrer'),code);
     assert.equal(moveIndex(moveIndex(index,1,10),-1,10),index);
     unique.add(norm(q));
     assert.ok(a.trim().length>20 && sourceLabel(ref).length>0);

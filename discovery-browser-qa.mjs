@@ -41,6 +41,15 @@ export async function checkDiscovery(browser, url) {
       await page.waitForSelector('dialog figcaption');
       assert.ok(await page.$eval('dialog',d=>d.scrollWidth<=d.clientWidth+1));
       await page.screenshot({path:'stage2-qa-screenshots/streams-'+width+'.png'});
+      await tap('Suối Hoa');
+      await page.waitForSelector('dialog article[aria-label="Kiến thức về Suối Hoa"]');
+      const fact='dialog article[aria-label="Kiến thức về Suối Hoa"]';
+      assert.ok(await page.$eval(fact,el=>el.textContent.includes('Chưa có ảnh riêng được đối chiếu')&&el.textContent.includes('Nghe kiến thức')));
+      await page.$eval(fact+' summary',el=>el.click());
+      assert.ok(await page.$eval(fact+' details',el=>el.open));
+      assert.equal(await page.$eval(fact+' a',a=>a.hostname),'hoavang.danang.gov.vn');
+      assert.ok(await page.$eval('dialog',d=>d.scrollWidth<=d.clientWidth+1));
+      await page.screenshot({path:'stage2-qa-screenshots/knowledge-source-'+width+'.png'});
       await tap('Xem nhóm tiếp');
       await page.waitForFunction(()=>document.querySelector('dialog').textContent.includes('Suối Nà Nghệ'),{timeout:5000});
       await tap('Quay lại');

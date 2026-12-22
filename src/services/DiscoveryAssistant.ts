@@ -144,14 +144,15 @@ export function buildDiscoveryCommunicationGuide(query:string,context:AssistantR
   if(!material)return {answer:teacher?'Thầy cô hãy chọn một trạm hoặc nêu đúng tên chủ đề đã có trong kho. Em chưa có căn cứ để gợi ý theo chủ đề này.':'Em chọn một trạm hoặc nói đúng tên điều muốn kể nhé. Mình chưa biết chắc nội dung này.',found:false,confidence:'low',layer:'unknown'};
   const {topic,fact,sources:refs}=material;
   const count=['1–2 câu','2–3 câu','3–4 câu','4–5 câu','5–6 câu'][grade-1];
+  const speaking=mode==='nói';
   const steps=[
-    ['Nêu tên điều em vừa khám phá.','Nói hoặc viết một điều em thấy/đọc được.','Đọc lại câu; nếu viết, nhớ chữ hoa đầu câu và dấu chấm.'],
-    ['Giới thiệu tên chủ đề.','Chọn một chi tiết đúng và nói điều em thích hoặc nhớ.','Tự đọc lại, kiểm tra câu đủ ý, chữ hoa và dấu câu.'],
+    ['Nêu tên điều em vừa khám phá.',speaking?'Nói một điều em thấy hoặc đọc được.':'Viết một điều em thấy hoặc đọc được.',speaking?'Nói lại thật rõ, đủ ý và ngắt nghỉ giữa các câu.':'Đọc lại câu, nhớ chữ hoa đầu câu và dấu chấm.'],
+    ['Giới thiệu tên chủ đề.',speaking?'Chọn một chi tiết đúng và nói điều em thích hoặc nhớ.':'Chọn một chi tiết đúng và viết điều em thích hoặc nhớ.',speaking?'Nói lại, kiểm tra câu đủ ý, nói rõ ràng và ngắt nghỉ phù hợp.':'Tự đọc lại, kiểm tra câu đủ ý, chữ hoa và dấu câu.'],
     ['Nêu chủ đề và một chi tiết từ tư liệu.','Giải thích chi tiết đó bằng lời của mình.','Nêu điều em học được; kiểm tra ý nào có căn cứ.'],
     ['Mở đầu bằng tên chủ đề và điều muốn giới thiệu.','Chọn chi tiết từ học liệu và giải thích ý nghĩa của chi tiết.','Kết lại bằng cảm nhận hoặc việc em có thể làm; phân biệt dữ kiện với suy nghĩ.'],
     ['Nêu chủ đề và mục đích giới thiệu.','Dùng chi tiết có căn cứ, giải thích mối liên hệ hoặc ý nghĩa.','Kết lại bằng nhận xét/việc làm; kiểm tra nguồn, trình tự ý và từ ngữ.'],
   ][grade-1];
-  const checklist=grade<=2?'Đã nêu tên? Có một chi tiết đúng? Câu rõ ý?':grade===3?'Có ý chính, chi tiết có căn cứ và cảm nhận?':'Có ý chính, chi tiết có căn cứ, lời giải thích và phân biệt cảm nhận với sự thật?';
+  const checklist=(grade<=2?'Đã nêu tên? Có một chi tiết đúng? Câu rõ ý?':grade===3?'Có ý chính, chi tiết có căn cứ và cảm nhận?':'Có ý chính, chi tiết có căn cứ, lời giải thích và phân biệt cảm nhận với sự thật?')+(speaking?' Nói rõ ràng, ngắt nghỉ phù hợp?':' Đã đọc lại bài viết?');
   const goal=teacher?'Mời học sinh tự '+mode+' '+count+', đối chiếu với tư liệu; không đọc hộ đoạn mẫu.':'Em thử '+mode+' '+count+' bằng lời của mình nhé.';
   const result=hit(`**Luyện ${mode} · Lớp ${grade} · ${topic}**\n${goal}\n\n**3 bước:**\n${steps.map((step,i)=>(i+1)+'. '+step).join('\n')}\n\n**Tự kiểm tra:** ${checklist}`,topic,refs);
   if(teacher||mode==='nói')return {...result,answer:result.answer+'\n\n**Chi tiết đối chiếu trong học liệu:** '+fact+(mode==='nói'?'\nLuyện nói thành tiếng với bạn hoặc người thân; trợ lý không thu âm giọng nói.':'')};

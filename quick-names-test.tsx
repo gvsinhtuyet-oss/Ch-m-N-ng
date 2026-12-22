@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import {existsSync} from 'node:fs';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {QuickGallery,online,sourcePages} from './src/components/station/SeaExtra';
-import {shelves,streamRefs,streamSources,pictures} from './src/components/station/quickNames';
+import {shelves,streamRefs,streamSources,pictures,photoNotes} from './src/components/station/quickNames';
+import {galleryReferences,galleryPhotoCredits} from './src/components/station/galleryKnowledge';
 import {themes,discoveryAnswer} from './src/components/station/discovery';
 assert.deepEqual(Object.keys(shelves).sort(),Object.keys(themes).sort());
 const names=new Set<string>();
@@ -39,3 +40,40 @@ for(const name of names){
 }
 for(const name of [...Object.keys(online),...Object.keys(sourcePages)])assert.ok(names.has(name),name);
 assert.notEqual(pictures['Suối Mơ – Hà Nha'],pictures['Suối Mơ – Bà Nà']);
+
+// Stage 2 provenance coverage: keep the exact 140-name inventory and never confuse a reading source with an image.
+const readingOnly=[...names].filter(name=>!pictures[name]&&!online[name]&&!sourcePages[name]);
+assert.deepEqual(Object.keys(galleryReferences).sort(),readingOnly.sort());
+assert.equal(readingOnly.length,20);
+const localAssets=new Set(Object.values(pictures));
+assert.equal(Object.keys(galleryPhotoCredits).length,37);
+for(const [file,credit] of Object.entries(galleryPhotoCredits)){
+ assert.ok(localAssets.has(file)&&credit.caption&&credit.manifest,file);
+ if(credit.sourceUrl)assert.equal(new URL(credit.sourceUrl).protocol,'https:');
+ if(credit.licenseUrl)assert.equal(new URL(credit.licenseUrl).protocol,'https:');
+}
+for(const [name,file] of Object.entries(pictures)){
+ assert.ok(galleryPhotoCredits[file]||photoNotes[name],name);
+}
+assert.equal(galleryPhotoCredits[pictures['Mỹ Sơn']].reviewNeeded,true);
+assert.equal(galleryPhotoCredits[pictures['Mỹ Sơn']].sourceUrl,undefined);
+assert.match(galleryPhotoCredits[pictures['Thúng chai Thọ Quang']].caption,/Trà Bồng/);
+for(const [name,ref] of Object.entries(galleryReferences)){
+ assert.equal(new URL(ref[2]).protocol,'https:',name);
+ assert.ok(ref[0].length>25 && ref[1].length>10,name);
+ const station=Object.entries(shelves).find(([,groups])=>groups.some(g=>g[1].includes(name)))!;
+ const group=station[1].findIndex(g=>g[1].includes(name));
+ const markup=renderToStaticMarkup(<QuickGallery id={station[0]} group={group} photo={name} pick={()=>{}} switchGroup={()=>{}} speak={()=>{}}/>);
+ assert.ok(markup.includes('Nguồn kiến thức')&&markup.includes('Chưa có ảnh riêng được đối chiếu')&&markup.includes('Nghe kiến thức'),name);
+ assert.ok(markup.includes(ref[2])&&markup.includes('noopener noreferrer'),name);
+}
+for(const [name,file] of Object.entries(pictures)){
+ const station=Object.entries(shelves).find(([,groups])=>groups.some(g=>g[1].includes(name)))!;
+ const group=station[1].findIndex(g=>g[1].includes(name));
+ const markup=renderToStaticMarkup(<QuickGallery id={station[0]} group={group} photo={name} pick={()=>{}} switchGroup={()=>{}}/>);
+ assert.ok(markup.includes('Nguồn ảnh'),name);
+ const credit=galleryPhotoCredits[file];
+ if(credit?.sourceUrl) assert.ok(markup.includes(credit.sourceUrl),name);
+ if(credit?.reviewNeeded) assert.ok(markup.includes('Chưa xác nhận được nguồn ảnh gốc'),name);
+}
+console.log('140/140 names with image/reading provenance; 20 new reading cards; 77 local photo entries with notes or manifest');

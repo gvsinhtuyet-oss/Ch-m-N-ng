@@ -155,6 +155,8 @@ try{
     const privateInput=await page.$('input[type="file"][accept*=".xlsx"]');
     await privateInput.uploadFile(excelFixture);
     await page.waitForFunction(()=>document.body.textContent.includes('Xem trước dữ liệu nhập:'));
+    await page.click('input[name="plan-import-mode"][value="replace"]');
+    await page.evaluate(()=>[...document.querySelectorAll('label')].find(x=>x.textContent?.includes('Tôi đã kiểm tra các dòng đọc được')).querySelector('input').click());
     page.once('dialog',dialog=>void dialog.accept());
     await clickButton(page,'Dùng bảng đã xem');
     await clickButton(page,'Duyệt học liệu');
@@ -280,3 +282,4 @@ try{
     await page.close();
   }
 } finally {await browser.close();}
+

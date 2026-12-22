@@ -1,3 +1,4 @@
+import {StudentLearningTasks} from './StudentLearningTasks';
 import {LearningImage} from '../../components/LearningImage';
 import {journeyCompleted,journeyStarted,recommendJourney,resumeStage} from '../stations/stageAccess';
 import {GRADE4_MA_CHAU_EXTENSION} from '../../data/grade4ExtensionContent';
@@ -5,7 +6,7 @@ import {LearningMediaCredit} from '../../components/LearningMediaCredit';
 import {audioService} from '../../services/AudioService';
 import React, { useEffect, useState } from 'react';
 import { useApp } from '../../contexts/AppContext';
-import { Station } from '../../types';
+import { Station, Student } from '../../types';
 import { progressService } from '../../services/ProgressService';
 import { DEMO_STATION_IDS } from '../../data/demoStations';
 import { DEFAULT_APP_BACKGROUND_DATA_URL } from '../../assets/defaultAppBackground';
@@ -176,6 +177,8 @@ export const StudentJourneyView: React.FC = () => {
         </div>
       </section>
 
+      {role==='student' && currentUser && !(currentUser as Student).isGuest && /^[a-f0-9]{64}$/.test((currentUser as Student).classId||'') &&
+        <StudentLearningTasks key={studentId} student={currentUser as Student} stations={stations} onOpen={continueJourney}/>}
       <section className="journey-overview-stats grid grid-cols-2 gap-2 lg:grid-cols-4">
         {stats.map(item => {
           const Icon = item.icon;
@@ -349,3 +352,4 @@ export const StudentJourneyView: React.FC = () => {
     </div>
   );
 };
+

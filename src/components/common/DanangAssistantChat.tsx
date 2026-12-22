@@ -1,4 +1,4 @@
-import {discoveryAnswer} from '../station/discovery';
+import {isDiscoveryGuideRequest} from '../../services/DiscoveryAssistant';
 import type { GradeOneQuestionChoice } from '../../data/grade1AssistantQuestions';
 import { GRADE_ONE_PAGE_INTROS, getGradeOneReviewQuestion, getGradeOneStationGuide, gradeOneStationWelcome, type StudentAssistantPage } from '../../data/grade1AssistantNavigation';
 import { progressService } from '../../services/ProgressService';
@@ -340,10 +340,11 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
     setLookupBusy(false);
     setLessonPanel(null);
     practiceCounts.current={};setShowSuggestions(true);setShowGradeOneExtension(false);setWriting(null);
+    if(ownSpeechActive.current){ownSpeechActive.current=false;audioService.stopNarration();setSpokenMessageId(null);}
     setMessages([{ id: 'welcome', role: 'assistant', text: welcome }]);
     setInput('');
     return()=>{chatEpoch.current++;};
-  }, [station?.id, welcome, storageScope, currentGrade]);
+  }, [station?.id, welcome, storageScope, currentGrade, stage]);
 
   useEffect(() => {
     if (open && messages.length > 1) endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -455,11 +456,17 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
 
     const epoch=chatEpoch.current;
     setShowSuggestions(false);
-    append({ id: `q-${Date.now()}`, role: 'student', text: isTeacher ? question : maskStudentPrivateQuestion(question) });
+    const shownQuestion=isTeacher?question:maskStudentPrivateQuestion(question);
+    append({ id: `q-${Date.now()}`, role: 'student', text: shownQuestion });
+    if(!isTeacher&&shownQuestion!==question){
+      append({id:`private-${Date.now()}`,role:'assistant',text:childSafetyResponse(question)?.answer||'Em không cần gửi thông tin riêng tư. Em hãy hỏi về điều em vừa khám phá nhé!'});
+      setInput('');
+      return;
+    }
     try {
       if(isAdmin){const response=await staffAssistantAnswer(question,isExperienceMode());if(epoch!==chatEpoch.current)return;if(response){append({id:`admin-${Date.now()}`,role:'assistant',text:response.answer,adminPage:response.adminPage});setInput('');return;}}
       const pending=messages.filter(message=>message.role==='assistant').slice(-1)[0]?.pendingTask;
-      if (isTeacher && detectLearningTask(question)==='knowledge'&&(!pending||/^(?:mở|tìm|tra cứu|mo|tim)(?:\s|$)/i.test(question))) {
+      if (isTeacher && !isDiscoveryGuideRequest(question) && detectLearningTask(question)==='knowledge'&&(!pending||/^(?:mở|tìm|tra cứu|mo|tim)(?:\s|$)/i.test(question))) {
         lookupLock.current = true;
         setLookupBusy(true);
         const {catalog, source} = await loadLessonCatalog();
@@ -471,10 +478,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
           return;
         }
       }
-      if (!isAdmin && !isTeacher && station && !pending && !practiceTopic && !childSafetyResponse(question) && maskStudentPrivateQuestion(question) === question) {
-        const extra = discoveryAnswer(station.id, question);
-        if (extra) { append({id: `sea-${Date.now()}`, role:"assistant", text:extra}); setInput(""); return; }
-      }
+      // All learning answers, including discovery extras, use the safety/stage gate in retrieval.
       const result = retrieveDanangAssistantAnswer(question, { ...context, previousQuery: messages.filter(message => message.role === 'student').slice(-1)[0]?.text, previousTopic:messages.filter(message=>message.role==='assistant').slice(-1)[0]?.topic, previousAnswer:messages.filter(message=>message.role==='assistant'&&!message.ai).slice(-1)[0]?.text, pendingTask:messages.filter(message=>message.role==='assistant').slice(-1)[0]?.pendingTask, practiceIndex:practiceCounts.current[practiceTopic || messages.filter(message=>message.role==='assistant').slice(-1)[0]?.topic || ''] || 0 });
       if(result.practice)practiceCounts.current[result.topic || '']=(result.practice.sequence??0)+1;
       append({
@@ -667,7 +671,7 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                       </article>)}
                       <details className="text-[11px] text-slate-500"><summary className="cursor-pointer py-1">Nguồn học liệu</summary><p>{message.catalogSource}</p></details>
                     </div>}
-                    {message.practice && <AssistantPracticeCard practice={message.practice} onNext={message.id.startsWith('station-quiz-') ? undefined : ()=>void ask(`Hỏi em câu tiếp theo về ${message.practice!.topic}`,message.practice!.topic)} />}
+                    {message.practice && <AssistantPracticeCard practice={message.practice} onNext={message.id.startsWith('station-quiz-') || message.practice.id.startsWith('discovery-guide-') ? undefined : ()=>void ask(`Hỏi em câu tiếp theo về ${message.practice!.topic}`,message.practice!.topic)} />}
                     {message.role==='assistant'&&message.id!=='welcome'&&!message.lessons&&<button
                       type="button" onClick={()=>readAnswer(message)}
                       aria-label={spokenMessageId===message.id?'Dừng đọc câu trả lời':'Nghe đọc câu trả lời'}
@@ -766,6 +770,14 @@ export const DanangAssistantChat: React.FC<Props> = ({ station = null, hotspot =
                  onClick={() => selectSuggestion(item)}
                  className="min-h-11 rounded-2xl border border-sky-100 bg-white px-3 py-2 text-xs font-semibold text-sky-800 transition hover:border-sky-200 hover:bg-sky-50 disabled:opacity-40">{item.label}</button>)}
              </div>}
+            {showSuggestions && !isAdmin && stage!==2 && !writingActive && (station || (latestAnswer?.topic && latestAnswer.found!==false)) &&
+              <div className="mt-3 flex flex-wrap gap-2" aria-label="Luyện nói và viết">
+                {(['nói','viết'] as const).map(mode=><button key={mode} type="button" disabled={aiBusy||lookupBusy}
+                  onClick={()=>void ask('Luyện '+mode+' về '+(latestAnswer?.topic&&latestAnswer.found!==false?'chủ đề vừa hỏi':'bài đang học'))}
+                  className="min-h-11 rounded-xl border border-sky-200 bg-white px-3 py-2 text-xs font-bold text-sky-900 hover:bg-sky-50 disabled:opacity-40">
+                  {isTeacher?'Gợi ý luyện '+mode:'Luyện '+mode}
+                </button>)}
+              </div>}
             {writingActive && writing && (writing.choices?.length || writing.canReviewLesson) && <div className="mt-2 flex flex-wrap gap-1.5" aria-label="Gợi ý kể">
               {writing.choices?.map(choice => <button key={choice} type="button" onClick={() => void ask(choice)}
                 className="min-h-11 rounded-xl border border-sky-100 bg-white px-3 text-sm font-semibold text-sky-900">{choice}</button>)}

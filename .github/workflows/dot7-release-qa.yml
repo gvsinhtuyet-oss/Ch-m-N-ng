@@ -1,0 +1,160 @@
+name: Dot 7 - integrated release qualification (no deploy)
+
+on:
+  push:
+    branches: [feature/dot7-release-readiness-20261222]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dot7-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  isolated-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      AUTH_FIRESTORE_PROJECT: ''
+      AUTH_FIRESTORE_DATABASE: ''
+      AUTH_ADMIN_EMAIL: ''
+      AUTH_ADMIN_PASSWORD: ''
+      FIRESTORE_PROJECT_ID: ''
+      GOOGLE_CLOUD_PROJECT: ''
+      GEMINI_API_KEY: ''
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Reproducible production dependencies
+        run: npm ci --no-audit --no-fund
+      - name: TypeScript
+        run: npm run lint
+      - name: Resume and downloadable handout across catalog, progress and sound regressions
+        run: |
+          node --import tsx --test student-experience-upgrade-test.ts student-experience-catalog-test.ts stage-access-test.ts audio-narration-test.ts narration-review-test.ts journey-maps-test.ts
+          node --test mobile-layout-regression-test.mjs auth-storage-test.mjs auth-test.mjs teacher-workspace-test.mjs student-access-test.mjs student-sync-test.cjs
+          npm run test:assistant
+      - name: Teacher task isolation, PDF, integration and Word regressions
+        run: |
+          node --test class-learning-tasks-test.mjs production-staff-ui-test.mjs experience-workspace-test.mjs
+          node --import tsx --test teacher-station-lesson-test.ts teacher-plan-import-test.ts teacher-integration-plan-test.ts lesson-plan-test.ts gddp-teacher-routing-test.ts gddp-teacher-five-grades-test.ts
+      - name: School reports, permissions, budgets, exports and admin regressions
+        run: |
+          node --test school-admin-report-test.mjs admin-report-visual-regression-test.mjs effectiveness-test.mjs
+          node --import tsx --test school-admin-report-ui-test.ts admin-experience-analytics-test.ts
+      - name: Existing platform, source content, data preservation and new release contract
+        run: |
+          node --test deployment-test.mjs production-api-test.mjs content-storage-test.mjs learning-feedback-test.mjs google-identity-test.mjs release-readiness-test.mjs
+          node --test gddp-catalog-test.mjs gddp-ai-test.mjs hoi-vui-game-test.mjs named-ratings-test.mjs named-visitor-client-test.mjs
+          node --import tsx --test discovery-test.tsx quick-names-test.tsx grade1-lesson-decks-test.ts grade2-lesson-decks-test.ts grade1-content-test.ts grade2-content-image-test.ts grade3-content-test.ts grade45-content-test.ts grade4-review-test.ts grade5-review-test.ts stage2-mobile-hud-test.mjs stage2-shared-test.ts stage2-distinct-test.ts
+          node --import tsx --test assistant-quality-admin-test.ts experience-no-network-test.ts assistant-three-roles-test.ts mobile-assistant-compat-test.ts demo-student-qr-test.ts
+          node --experimental-strip-types --test student-qr-payload-test.mjs
+      - name: Production build (no deploy)
+        run: npm run build
+      - name: Isolated production server, package and release fingerprint
+        run: |
+          node scripts/package-production.mjs
+          node --test production-package-test.mjs production-package-audit-test.mjs
+          node scripts/verify-release-package.mjs
+          cp .production-build/runtime-manifest.json dist/runtime-manifest-ci.json
+      - name: Candidate release identity and package manifest (no credentials)
+        uses: actions/upload-artifact@v4
+        with:
+          name: dot7-release-identity
+          path: |
+            dist/cham-release.json
+            dist/runtime-manifest-ci.json
+          if-no-files-found: error
+      - name: Chromium browser QA against local preview only
+        env:
+          AUTH_FIRESTORE_PROJECT: ''
+          AUTH_ADMIN_EMAIL: ''
+          AUTH_ADMIN_PASSWORD: ''
+          AUTH_FIRESTORE_DATABASE: ''
+          FIRESTORE_PROJECT_ID: ''
+          GOOGLE_CLOUD_PROJECT: ''
+          PUBLIC_URL: http://127.0.0.1:4173/
+          STAGE2_QA_URL: http://127.0.0.1:4173
+          QA_URL: http://127.0.0.1:4173/
+        run: |
+          npm install --no-save --no-package-lock --no-audit --no-fund puppeteer-core
+          npm run preview -- --host 127.0.0.1 --port 4173 >/tmp/cham-dot4-preview.log 2>&1 &
+          for i in $(seq 1 40); do
+            if curl --silent --fail http://127.0.0.1:4173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node dot6-admin-browser-qa.mjs
+          node dot5-teacher-browser-qa.mjs
+          node teacher-integration-browser-qa.mjs
+          node --import tsx student-experience-browser-qa.mjs
+          node --import tsx stage2-browser-qa.mjs
+          node assistant-mobile-browser-qa.mjs
+          node staff-admin-demo-qa.mjs
+          node stage2-my-khe-intro-qa.mjs
+          node student-qr-entry-browser-qa.mjs
+          node student-qr-scan-browser-qa.mjs
+          node access-portal-browser-qa.mjs
+          node mobile-assistant-recovery-browser-qa.mjs
+      - name: Screenshots and synthetic test documents
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dot7-local-evidence
+          path: |
+            dot6-qa/
+            dot5-qa/
+            teacher-plan-qa/
+            stage2-qa-screenshots/
+            staff-admin-qa/
+            student-qr-qa/
+            access-portal-qa/
+          if-no-files-found: ignore
+
+
+
+
+  live-public-readonly:
+    name: Live Pages and backend qualification (anonymous GET only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Existing public endpoints and new read-only readiness contract
+        run: node scripts/dot7-live-preflight.mjs
+      - name: Preserve sanitized public readiness report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dot7-public-preflight
+          path: dot7-preflight/public.json
+          if-no-files-found: error
+  cloudflare-metadata-readonly:
+    name: Existing Cloudflare Pages project metadata (GET only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify production branch and canonical deployed commit (no deploy)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node scripts/dot7-cloudflare-readonly.mjs
+      - name: Preserve sanitized Cloudflare result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dot7-cloudflare-preflight
+          path: dot7-preflight/cloudflare.json
+          if-no-files-found: error

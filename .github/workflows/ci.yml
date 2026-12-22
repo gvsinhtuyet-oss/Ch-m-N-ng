@@ -78,6 +78,9 @@ jobs:
       - name: Content storage tests
         run: node --test content-storage-test.mjs
 
+      - name: Discovery knowledge provenance, 25 stations and 250 cards
+        run: node --import tsx --test discovery-test.tsx quick-names-test.tsx
+
       - name: Da Nang assistant retrieval tests
         run: npm run test:assistant
 

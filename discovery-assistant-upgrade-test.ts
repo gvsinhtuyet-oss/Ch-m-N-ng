@@ -52,6 +52,8 @@ test('all 25 stations offer oral and written guided self-assessment without stor
   const written=buildDiscoveryCommunicationGuide('Luyện viết về bài đang học',context);
   assert.ok(spoken?.found&&spoken.sources?.length,station.id);assert.equal(spoken.practice,undefined);
   assert.match(spoken.answer,/Tự kiểm tra/);assert.match(spoken.answer,/không thu âm/);
+  assert.match(spoken.answer,/ngắt nghỉ/);assert.doesNotMatch(spoken.answer,/chữ hoa|dấu câu|dấu chấm/);
+  if(station.grade<=2)assert.match(written?.answer||'',/chữ hoa/);
   assert.ok(written?.found&&written.practice,station.id);
   assert.match(written.answer,new RegExp('Lớp '+station.grade));
   assert.match(written.practice.explanation,/không phải bài văn mẫu/);assert.ok(written.practice.answer);

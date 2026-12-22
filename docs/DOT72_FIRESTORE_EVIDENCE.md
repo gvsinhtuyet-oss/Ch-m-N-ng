@@ -27,3 +27,10 @@ Ngày: 22/12/2026. Kế thừa Đợt 7 tại d195c9f7988f97d7e812d7705742026aea
 5. Lập minh chứng SKKN: lưu phiên bản, ảnh minh họa; thu thập phiếu khảo sát trước/sau, sản phẩm học tập, thời gian thực hiện và kết quả thật theo quy trình của trường, ẩn danh học sinh. Không tự tạo số liệu hiệu quả giáo dục.
 
 Tham chiếu: [Runbook Đợt 7](DOT7_RELEASE_RUNBOOK.md), [PR Đợt 7](https://github.com/gvsinhtuyet-oss/Ch-m-N-ng/pull/215).
+
+## Bổ sung: tải học liệu dùng chung
+- `/api/content` vốn dùng cache 5 phút cho học liệu công khai. Nay gộp cả quá trình tải manifest/chunks đang diễn ra, không chỉ từng GET. Không cache tài khoản, hồ sơ, tiến độ hoặc báo cáo.
+- Khi Admin xuất bản học liệu/chủ đề thành công, cache bị vô hiệu và lần tải bắt đầu trước đó không thể ghi đè cache mới. Không thay đổi nội dung hoặc chính sách 5 phút. Khi tải lỗi, trả lỗi và lần sau có thể thử lại, không thay bằng nội dung rỗng.
+- Mô phỏng 40 yêu cầu tải đồng thời: 1 lượt tải bộ học liệu (không phải 1 đơn vị đọc Firestore); kiểm tra hết hạn, xuất bản xen kẽ, lỗi và phục hồi.
+- Kiểm thử mở rộng tại máy thử: 36/36 (9 file test: auth-storage, auth, teacher-workspace, student-access, school-admin-report, class-learning-tasks, release-readiness, content-storage, google-identity). Kiểm tra cú pháp content-server đạt. Toàn bộ I/O giả lập hoặc HTTP loopback.
+- Mã nguồn thay đổi: auth-server, auth-storage-test, content-storage, content-storage-test, content-server; không thay đổi các tài sản giao diện của Đợt 2–7. CI chạy lại toàn bộ sau commit cuối.

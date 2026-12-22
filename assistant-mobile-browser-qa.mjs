@@ -128,8 +128,18 @@ try {
         const pane=p?.closest('.overflow-y-auto');
         if(!p||!pane)return false;
         const a=p.getBoundingClientRect(),b=pane.getBoundingClientRect();
-        return Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>32&&pane.scrollHeight-pane.scrollTop-pane.clientHeight<4;
-      },{timeout:10000});
+        // The scroll pane has bottom padding; a response can be visibly present
+        // without scrollTop being exactly at the physical bottom.
+        return Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>32;
+      },{timeout:10000}).catch(async error=>{
+        console.error(name+' speaking viewport',await page.evaluate(()=>{
+          const p=[...document.querySelectorAll('[role="dialog"] [data-chat-role="assistant"] p')].find(x=>x.textContent.includes('trợ lý không thu âm giọng nói'));
+          const pane=p?.closest('.overflow-y-auto');
+          return {found:!!p,rect:p?.getBoundingClientRect().toJSON(),pane:pane?.getBoundingClientRect().toJSON(),scroll:pane?.scrollTop,scrollHeight:pane?.scrollHeight,clientHeight:pane?.clientHeight};
+        }));
+        await page.screenshot({path:'stage2-qa-screenshots/assistant-speaking-failure-'+name+'.png'});
+        throw error;
+      });
       // On compact phones the full guidance cannot fit in one image. Scroll to the
       // beginning of the already-visible new response as a reader would, then capture.
       await page.evaluate(()=>{

@@ -42,7 +42,9 @@ try {
       console.log('LIVE PWA SHELL',name,navigation.title);
     }
     await page.waitForFunction(()=>document.body.textContent?.includes('CHẠM ĐỂ KHÁM PHÁ'),{timeout:30000});
-    if (process.env.LIVE_READ_ONLY !== 'true' || process.env.QA_EXPECT_LANDING_ASSISTANT === 'true') {
+    // The landing shortcut is part of the mobile entry layout. Desktop exercises
+    // the same knowledge/language flow from the named journey assistant below.
+    if (name!=='desktop' && (process.env.LIVE_READ_ONLY !== 'true' || process.env.QA_EXPECT_LANDING_ASSISTANT === 'true')) {
       const shortcut = '.landing-assistant-shortcut';
       const chat = '[role="dialog"][aria-label="Trợ lý khám phá Đà Nẵng"]';
       await page.waitForSelector(shortcut, {visible: true, timeout: 10000});

@@ -109,7 +109,7 @@ export function firestoreStore(project, database = '(default)', fetchRequest = f
       storageCode: 'RESOURCE_EXHAUSTED', retryAfterSeconds: Math.ceil(remaining / 1000),
     });
   }
-  async function request(route, method='GET', data, query='') {
+  async function requestRaw(route, method='GET', data, query='') {
     checkQuotaPause();
     let lastError;
     for (let attempt = 0; attempt < 3; attempt++) {
@@ -236,6 +236,33 @@ export function firestoreStore(project, database = '(default)', fetchRequest = f
       }
     }
     throw lastError || fail(503, 'Chưa kết nối được kho tài khoản.');
+  }
+  // Share identical reads only while the underlying request is in flight.
+  // No TTL cache: a later request still observes fresh storage, including revocations.
+  // A mutation creates a barrier so reads starting during/after it never join older reads.
+  const inFlightReads = new Map();
+  let pendingWrites = 0;
+  async function request(route, method='GET', data, query='') {
+    checkQuotaPause();
+    if (method !== 'GET') {
+      pendingWrites++;
+      inFlightReads.clear();
+      try { return await requestRaw(route, method, data, query); }
+      finally { pendingWrites--; inFlightReads.clear(); }
+    }
+    if (pendingWrites > 0) return requestRaw(route, method, data, query);
+    const key = JSON.stringify([route, query]);
+    const existing = inFlightReads.get(key);
+    if (existing) return existing;
+    // Avoid unbounded retention of concurrent unique requests.
+    if (inFlightReads.size >= 256) return requestRaw(route, method, data, query);
+    const pending = requestRaw(route, method, data, query);
+    inFlightReads.set(key, pending);
+    try { return await pending; }
+    finally {
+      // An older read must not remove a newer read created after a mutation.
+      if (inFlightReads.get(key) === pending) inFlightReads.delete(key);
+    }
   }
   const unpack = doc => doc ? JSON.parse(doc.fields.payload.stringValue) : null;
   return {

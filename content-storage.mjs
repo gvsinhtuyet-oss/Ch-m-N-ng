@@ -43,3 +43,26 @@ export function contentStorage(store) {
     },
   };
 }
+
+// This cache is only for public published content, never for account/session/student data.
+// Keep the existing freshness window, share refreshes, and discard stale generations after writes.
+export function createSharedContentReader(load, {ttlMs=5*60*1000,now=()=>Date.now()}={}) {
+  let cached=null, cachedAt=0, pending=null, generation=0;
+  return {
+    invalidate() { generation++; cached=null; cachedAt=0; pending=null; },
+    async read() {
+      if(cached && now()-cachedAt<ttlMs)return cached;
+      if(pending)return pending;
+      const version=generation;
+      const request=Promise.resolve().then(load);
+      pending=request;
+      try {
+        const current=await request;
+        if(version===generation){cached=current;cachedAt=now();}
+        return current;
+      } finally {
+        if(pending===request)pending=null;
+      }
+    },
+  };
+}

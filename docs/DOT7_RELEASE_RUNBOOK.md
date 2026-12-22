@@ -29,3 +29,6 @@ Ngày chuẩn bị: 22/12/2026. Không phải quyết định phát hành. Mã n
 
 ## Trạng thái
 Chờ kết quả workflow Dot 7 và kiểm tra quản lý trực tiếp. Bất kỳ cổng live/backup/quota/thiết bị thật chưa đạt hoặc chưa xác minh đều phải ghi là BLOCKED, không phải READY.
+
+### Bổ sung cổng backend trong bản đề xuất
+Workflow publish hiện có được giữ nguyên; không thay đổi workflow có quyền phát hành khi chưa có phê duyệt. Chuẩn bị hai lệnh kiểm tra chỉ đọc: node scripts/dot7-live-preflight.mjs --backend-only trước publish và node scripts/verify-deployed-release.mjs sau publish (dùng đúng build). Chỉ tích hợp vào quy trình publish khi chủ sở hữu chấp thuận. Cơ chế Cloudflare Git integration có thể tự chạy ngoài cổng GitHub này, vì vậy không merge production trước khi xác nhận backend và cấu hình Cloudflare. Gói ứng viên sạch được kiểm tra trước khi máy chủ test khởi động. Chỉ lưu mã phiên bản, SHA256 tài sản và runtime manifest đã lọc; không xuất mã backend/dependency của gói runtime dưới dạng artifact. Tái tạo gói từ commit đã nghiệm thu trong môi trường triển khai được cấp quyền.

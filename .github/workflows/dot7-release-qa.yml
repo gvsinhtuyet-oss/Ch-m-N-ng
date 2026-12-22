@@ -57,16 +57,18 @@ jobs:
       - name: Isolated production server, package and release fingerprint
         run: |
           node scripts/package-production.mjs
-          node --test production-package-test.mjs production-package-audit-test.mjs
           node scripts/verify-release-package.mjs
-          cp .production-build/runtime-manifest.json dist/runtime-manifest-ci.json
+          mkdir -p dot7-candidate
+          node -e 'const fs=require("node:fs"),m=JSON.parse(fs.readFileSync(".production-build/runtime-manifest.json"));fs.writeFileSync("dot7-candidate/runtime-manifest.json",JSON.stringify({sizes:m.sizes,backendModuleCount:m.backendModules.length,dependencyCount:m.dependencies.length},null,2)+"\n");'
+          cp dist/cham-release.json dot7-candidate/cham-release.json
+          node --test production-package-test.mjs production-package-audit-test.mjs
       - name: Candidate release identity and package manifest (no credentials)
         uses: actions/upload-artifact@v4
         with:
           name: dot7-release-identity
           path: |
-            dist/cham-release.json
-            dist/runtime-manifest-ci.json
+            dot7-candidate/cham-release.json
+            dot7-candidate/runtime-manifest.json
           if-no-files-found: error
       - name: Chromium browser QA against local preview only
         env:

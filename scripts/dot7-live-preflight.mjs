@@ -52,11 +52,13 @@ async function probe(origin,{path,kind}){
  console.log('DOT7 PUBLIC',JSON.stringify(info));return info;
 }
 // Run each route once per host, no retry storms. No actual IDs or user objects.
+const backendOnly=process.argv.includes('--backend-only');
+const selectedCases=backendOnly?cases.filter(c=>!['html','release-marker'].includes(c.kind)):cases;
 const results=[];
 for(const origin of origins){
- for(let i=0;i<cases.length;i+=3)results.push(...await Promise.all(cases.slice(i,i+3).map(c=>probe(origin,c))));
+ for(let i=0;i<selectedCases.length;i+=3)results.push(...await Promise.all(selectedCases.slice(i,i+3).map(c=>probe(origin,c))));
 }
-results.push(await probe(origins[0],{path:'/api/gddp/catalog',kind:'catalog'}));
+if(!backendOnly)results.push(await probe(origins[0],{path:'/api/gddp/catalog',kind:'catalog'}));
 const blockers=results.filter(r=>r.kind!=='catalog'&&!r.ok).map(r=>({origin:r.origin,path:r.path,status:r.status,kind:r.kind}));
 const report={checkedAt:new Date().toISOString(),mode:'anonymous-read-only',results,blockers,releaseReady:false,reason:'Independent backup, quota and approved staged rehearsal remain required; this probe does not test writes.'};
 await mkdir('dot7-preflight',{recursive:true});await writeFile('dot7-preflight/public.json',JSON.stringify(report,null,2)+'\n');

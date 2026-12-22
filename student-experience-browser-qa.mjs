@@ -42,7 +42,7 @@ try{
    await page.waitForSelector(`.station-viewport[data-stage="${stage}"]`,{timeout:25000});
    if(stage===1){await page.waitForFunction(title=>document.querySelector('.stage1-point-heading h2')?.textContent?.includes(title),{timeout:10000},station.hotspots[1].titleVi.replace(/^\d+\.\s*/,''));}
    // On smaller layouts the download button lives in the existing tools menu.
-   const visibleTool=()=>[...document.querySelectorAll('button')].find(b=>(b.getAttribute('aria-label')==='Học liệu ngoại tuyến'||b.textContent?.trim()==='Học liệu ngoại tuyến')&&b.getBoundingClientRect().width>0&&b.getBoundingClientRect().height>0);
+   const visibleTool=()=>[...document.querySelectorAll('button')].some(b=>(b.getAttribute('aria-label')==='Học liệu ngoại tuyến'||b.textContent?.trim()==='Học liệu ngoại tuyến')&&b.getBoundingClientRect().width>0&&b.getBoundingClientRect().height>0);
    if(!await page.evaluate(visibleTool))await page.click('.station-touch-tools summary');
    await page.evaluate(()=>{const b=[...document.querySelectorAll('button')].find(b=>(b.getAttribute('aria-label')==='Học liệu ngoại tuyến'||b.textContent?.trim()==='Học liệu ngoại tuyến')&&b.getBoundingClientRect().width>0&&b.getBoundingClientRect().height>0);b?.click();});
    await page.waitForSelector('dialog[open][aria-labelledby="study-pack-title"]',{visible:true,timeout:10000});

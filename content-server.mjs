@@ -1,3 +1,4 @@
+import { createReleaseReadiness } from './release-readiness.mjs';
 import { createSchoolAdminReport } from './school-admin-report.mjs';
 import {createLearningFeedback} from './learning-feedback.mjs';
 import {createClassLearningTasks} from './class-learning-tasks.mjs';
@@ -31,6 +32,7 @@ const auth = createAuth({
   adminEmail: process.env.AUTH_ADMIN_EMAIL, adminPassword: process.env.AUTH_ADMIN_PASSWORD,
   secureCookie: process.env.AUTH_LOCAL_HTTP !== 'true' || !!process.env.K_SERVICE,
 });
+const releaseReadiness=createReleaseReadiness({store:cloudStore});
 const studentAccess=createStudentAccess({store:cloudStore,auth});
 const classLearningTasks=createClassLearningTasks({store:cloudStore,auth});
 const schoolAdminReport=createSchoolAdminReport({store:cloudStore,auth});
@@ -180,6 +182,7 @@ const server = createServer(async (req,res) => {
   try {
     if(await educationAssistant(req,res))return;
     const pathname = new URL(req.url, 'http://localhost').pathname;
+    if(await releaseReadiness(req,res,pathname,json))return;
     if(await schoolAdminReport(req,res,pathname,json))return;
     if(await classLearningTasks(req,res,pathname,body,json))return;
     if(await learningFeedback(req,res,pathname,body,json))return;

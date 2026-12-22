@@ -23,6 +23,15 @@ test('isolated production package serves original assets and protects AI API',as
    const r=await fetch(base+path); assert.equal(r.status,200,path);
    assert.deepEqual(Buffer.from(await r.arrayBuffer()),await readFile(root+'/dist'+(path==='/'?'/index.html':path)),path);
   }
+  const readiness=await fetch(base+'/api/release/readiness');
+  assert.equal(readiness.status,503);
+  assert.deepEqual(await readiness.json(),{contract:'cham-dot7-read-only-v1',storage:'unconfigured',writeTest:'not-run'});
+  for(const path of ['/api/teacher/learning-tasks','/api/admin/school-report','/api/admin/school-class-report']){
+   const protectedRoute=await fetch(base+path);assert.equal(protectedRoute.status,401,path);
+   assert.match(protectedRoute.headers.get('content-type'),/application\/json/);
+  }
+  const stamp=await fetch(base+'/cham-release.json');
+  assert.equal(stamp.status,200);assert.equal((await stamp.json()).schema,'cham-release-v1');
   const request={method:'POST',headers:{'content-type':'application/json',origin:base},body:'{"query":"Xin chào"}'};
   assert.equal((await fetch(base+'/api/education-assistant',request)).status,401);
   request.headers.origin='https://untrusted.example';

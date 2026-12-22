@@ -1,8 +1,9 @@
-import {learningThumbnail} from '../../utils/learningThumbnail';
+import {LearningImage} from '../../components/LearningImage';
+import {journeyCompleted,journeyStarted,recommendJourney,resumeStage} from '../stations/stageAccess';
 import {GRADE4_MA_CHAU_EXTENSION} from '../../data/grade4ExtensionContent';
 import {LearningMediaCredit} from '../../components/LearningMediaCredit';
 import {audioService} from '../../services/AudioService';
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { useApp } from '../../contexts/AppContext';
 import { Station } from '../../types';
 import { progressService } from '../../services/ProgressService';
@@ -32,6 +33,12 @@ export const StudentJourneyView: React.FC = () => {
   } = useApp();
 
   const studentId = currentUser?.id || 'guest';
+  const [,refreshProgress]=useState(0);
+  useEffect(()=>{
+    const refresh=()=>refreshProgress(value=>value+1);
+    window.addEventListener('cham-progress-changed',refresh);
+    return ()=>window.removeEventListener('cham-progress-changed',refresh);
+  },[]);
   const stations: Station[] = allStationsInCurrentGrade;
   const demoStations = stations.filter(station => DEMO_STATION_IDS.has(station.id));
   const displayStations = [...stations].sort((a, b) => a.number - b.number);
@@ -51,13 +58,10 @@ export const StudentJourneyView: React.FC = () => {
   const keysCollected = progressByStation.filter(item => item.progress.keyFragmentReceived).length;
   const stampsCollected = progressByStation.filter(item => item.progress.stampReceived).length;
 
-  const nextStation =
-    progressByStation.find(item =>
-      !item.progress.stationCompleted &&
-      (item.progress.stage1Completed || item.progress.exploredHotspotIds.length > 0)
-    )?.station ||
-    progressByStation.find(item => !item.progress.stationCompleted)?.station ||
-    demoStations[0];
+  const recommendation=recommendJourney(progressByStation);
+  const nextStation=recommendation?.station;
+  const nextStage=recommendation?resumeStage(recommendation.station,recommendation.progress):1;
+  const continueJourney=(station:Station)=>openStation(station,role==='student'?resumeStage(station,progressService.getStationProgress(studentId,station.id)):1);
 
   const completed = gradeProgress.completedStations;
   // Progress is measured only against stations that are actually open.
@@ -86,7 +90,7 @@ export const StudentJourneyView: React.FC = () => {
             <ul>
               {stats.slice(1).map(item => <li key={item.label}>{item.label} <strong>{item.value}</strong></li>)}
             </ul>
-            {nextStation && <button type="button" onClick={() => openStation(nextStation)}>Tiếp tục hành trình</button>}
+            {nextStation ? <button type="button" onClick={() => continueJourney(nextStation)}>Tiếp tục hành trình · Chặng {nextStage}</button> : <p>Em đã hoàn thành các trạm đang mở. Hãy khám phá lại trạm em yêu thích!</p>}
             <button type="button" onClick={() => setCurrentView('student-maps')}>Bản đồ</button>
           </div>
         </details>
@@ -151,11 +155,11 @@ export const StudentJourneyView: React.FC = () => {
             {nextStation && (
               <button
                 type="button"
-                onClick={() => openStation(nextStation)}
+                onClick={() => continueJourney(nextStation)}
                 className="inline-flex h-10 min-w-[124px] items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 px-4 text-[12px] font-black text-white shadow-md shadow-orange-500/20 transition hover:-translate-y-0.5"
               >
                 <Play className="h-3.5 w-3.5 fill-current" />
-                Tiếp tục hành trình
+                Tiếp tục · Chặng {nextStage}
                 <span aria-hidden="true">→</span>
               </button>
             )}
@@ -203,11 +207,12 @@ export const StudentJourneyView: React.FC = () => {
                 ? progressService.getStationProgress(studentId, station.id)
                 : null;
 
-              const isCompleted = !!progress && (progress.stationCompleted || progress.stampReceived);
+              const isCompleted = !!progress && journeyCompleted(progress);
               const isInProgress =
                 !!progress &&
                 !isCompleted &&
-                (progress.stage1Completed || progress.exploredHotspotIds.length > 0);
+                journeyStarted(progress);
+              const savedStage=progress?resumeStage(station,progress):1;
 
               const statusLabel = isCompleted
                 ? 'Đã chinh phục'
@@ -236,6 +241,7 @@ export const StudentJourneyView: React.FC = () => {
               return (
                 <article
                   key={station.id}
+                  data-station-id={station.id}
                   className={`group flex min-h-0 flex-col overflow-hidden rounded-[1.65rem] border-4 bg-white/96 shadow-xl transition-all duration-300 ${
                     isDemoReady
                       ? 'border-white hover:-translate-y-1 hover:shadow-2xl'
@@ -243,18 +249,17 @@ export const StudentJourneyView: React.FC = () => {
                   }`}
                 >
                   <div className="relative min-h-[185px] flex-[1.2] overflow-hidden bg-slate-900 xl:min-h-0">
-                    <img
+                    <LearningImage
+                      key={station.id+station.coverImage}
+                      honestFallback
+                      thumbnail
                       loading="lazy"
                       decoding="async"
-                      src={learningThumbnail(station.coverImage)}
+                      src={station.coverImage}
                       alt={station.titleVi}
                       className={`h-full w-full object-cover transition duration-700 ${
                         isDemoReady ? 'group-hover:scale-105' : 'scale-105 grayscale-[15%]'
                       }`}
-                      onError={event => {
-                        event.currentTarget.onerror = null;
-                        event.currentTarget.src = DEFAULT_APP_BACKGROUND_DATA_URL;
-                      }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950/38 via-transparent to-slate-950/10" />
                     <div className={`absolute left-3 top-3 rounded-full px-4 py-1.5 text-xs font-black text-white shadow ${stationBadge}`}>
@@ -293,7 +298,8 @@ export const StudentJourneyView: React.FC = () => {
                     {isDemoReady ? (
                       <button
                         type="button"
-                        onClick={() => openStation(station)}
+                        data-resume-stage={savedStage}
+                        onClick={() => continueJourney(station)}
                         className={`mt-1 flex w-full items-center justify-center gap-2 rounded-2xl px-3 py-3 text-xs font-black text-white shadow-sm transition active:scale-[0.99] ${
                           isCompleted
                             ? 'bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600'
@@ -304,7 +310,7 @@ export const StudentJourneyView: React.FC = () => {
                       >
                         {isCompleted ? <RotateCcw className="h-4 w-4" /> : <Play className="h-4 w-4 fill-current" />}
                         <span className={isCompleted || isInProgress ? undefined : 'journey-desktop-label'}>
-                          {isCompleted ? 'Khám phá lại' : isInProgress ? 'Tiếp tục hành trình' : 'Bắt đầu khám phá'}
+                          {isCompleted ? 'Khám phá lại' : isInProgress ? `Tiếp tục · Chặng ${savedStage}` : 'Bắt đầu khám phá'}
                         </span>
                         {!isCompleted && !isInProgress && <span className="journey-phone-label">Khám phá</span>}
                         <span aria-hidden="true">→</span>

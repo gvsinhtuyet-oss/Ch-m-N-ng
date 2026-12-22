@@ -6,6 +6,7 @@ import { progressService } from '../../services/ProgressService';
 import { Sparkles, ChevronRight } from 'lucide-react';
 import './journey-stages.css';
 import { RewardClaimModal } from '../common/RewardClaimModal';
+import { missingEarnedReward } from '../../features/stations/stageAccess';
 
 interface Props {
   station: Station;
@@ -17,18 +18,18 @@ export const Stage3CheckIn: React.FC<Props> = ({ station, onCompleteStage, readO
   const { currentUser, role } = useApp();
   const isReadOnly = readOnly || role !== 'student';
   const checkIn = station.checkIn;
-
-  const [selectedEmotion, setSelectedEmotion] = useState<string>('');
-  const [selectedRememberIds, setSelectedRememberIds] = useState<string[]>([]);
-  const [selectedActionIds, setSelectedActionIds] = useState<string[]>([]);
-  const [otherEmotion, setOtherEmotion] = useState('');
-  const [otherRemember, setOtherRemember] = useState('');
-  const [otherAction, setOtherAction] = useState('');
-  const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
-  const [showRewardModal, setShowRewardModal] = useState<boolean>(false);
-
   const studentId = currentUser?.id || 'guest';
   const progress = progressService.getStationProgress(studentId, station.id);
+  const saved = !isReadOnly && progress.stage3Completed ? progress.checkInResponse : undefined;
+
+  const [selectedEmotion, setSelectedEmotion] = useState<string>(()=>saved?.emotionId || '');
+  const [selectedRememberIds, setSelectedRememberIds] = useState<string[]>(()=>saved?.rememberOptionIds || []);
+  const [selectedActionIds, setSelectedActionIds] = useState<string[]>(()=>saved?.actionOptionIds || []);
+  const [otherEmotion, setOtherEmotion] = useState(()=>saved?.otherEmotionText || '');
+  const [otherRemember, setOtherRemember] = useState(()=>saved?.otherRememberText || '');
+  const [otherAction, setOtherAction] = useState(()=>saved?.otherActionText || '');
+  const [isSubmitted, setIsSubmitted] = useState<boolean>(()=>!isReadOnly && progress.stage3Completed);
+  const [showRewardModal, setShowRewardModal] = useState<boolean>(()=>!isReadOnly && missingEarnedReward(station,progress,3));
 
   const toggleRemember = (id: string) => {
     audioService.playSfx('click');
@@ -45,7 +46,7 @@ export const Stage3CheckIn: React.FC<Props> = ({ station, onCompleteStage, readO
   };
 
   const handleSubmit = () => {
-    if (selectedEmotion === '' || selectedRememberIds.length === 0 || selectedActionIds.length === 0) return;
+    if (isSubmitted || selectedEmotion === '' || selectedRememberIds.length === 0 || selectedActionIds.length === 0) return;
     setIsSubmitted(true);
 
     if (!isReadOnly) {
@@ -130,7 +131,14 @@ export const Stage3CheckIn: React.FC<Props> = ({ station, onCompleteStage, readO
           <span className="text-6xl">{checkIn.emotions.find(e => e.id === selectedEmotion)?.emoji || '❤️'}</span>
           <h3 className="text-xl font-black text-emerald-950">Cảm ơn em đã chia sẻ!</h3>
           <p className="max-w-lg text-sm text-slate-700">Em đã hoàn thành chặng cảm xúc và chọn việc ý nghĩa để thực hiện.</p>
+          {saved && <div className="w-full max-w-lg rounded-xl bg-white p-3 text-left text-sm text-slate-800">
+            <h4 className="font-black text-emerald-950">Điều em đã chia sẻ</h4>
+            <p className="mt-2"><strong>Điều em nhớ:</strong> {checkIn.rememberOptions.filter(opt=>selectedRememberIds.includes(opt.id)).map(opt=>opt.textVi).join('; ')}{otherRemember && ` · ${otherRemember}`}</p>
+            <p className="mt-2"><strong>Việc em sẽ làm:</strong> {checkIn.actionOptions.filter(opt=>selectedActionIds.includes(opt.id)).map(opt=>opt.textVi).join('; ')}{otherAction && ` · ${otherAction}`}</p>
+            {otherEmotion && <p className="mt-2"><strong>Cảm xúc khác:</strong> {otherEmotion}</p>}
+          </div>}
           <button type="button" onClick={onCompleteStage} className="rounded-xl bg-emerald-700 px-6 py-3 text-sm font-black text-white">Sang Chặng 4 – Dấu ấn hành trình <ChevronRight className="inline h-4 w-4" /></button>
+          {saved && <button type="button" className="min-h-11 rounded-xl border border-emerald-400 bg-white px-4 text-sm font-bold text-emerald-950" onClick={()=>setIsSubmitted(false)}>Chỉnh sửa chia sẻ</button>}
         </div>
       )}
       {/* Stage 3 Reward Claim Modal */}

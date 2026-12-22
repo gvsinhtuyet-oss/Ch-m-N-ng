@@ -3,7 +3,7 @@ import {LessonOverlay} from '../common/LessonOverlay';
 import {StationExplorationTools} from './StationExplorationTools';
 import {stage1Options} from '../../features/stations/stage1Options';
 import {RealPhotoGallery} from '../RealPhotoGallery';
-import {allHotspotsAnswered} from '../../features/stations/stageAccess';
+import {allHotspotsAnswered,missingEarnedReward,resumeHotspotIndex} from '../../features/stations/stageAccess';
 import {LearningImage} from '../LearningImage';
 import React, { useEffect, useMemo, useState, useRef } from 'react';
 import { Station, ExplorationHotspot } from '../../types';
@@ -51,7 +51,7 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
   const studentId = currentUser?.id || 'guest';
   const readOnly = role !== 'student';
 
-  const [index, setIndex] = useState(0);
+  const [index, setIndex] = useState(()=>resumeHotspotIndex(station.hotspots,progressService.getStationProgress(studentId,station.id),readOnly));
   const previousIndex = useRef(index);
   const pointHeadingRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -65,7 +65,9 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
   const [narrationState, setNarrationState] = useState<NarrationState>('idle');
   const [narrationCompleted, setNarrationCompleted] = useState(false);
   const [narrationMessage,setNarrationMessage]=useState('');
+  const [recordingFailed,setRecordingFailed]=useState(false);
   const narrationError=(reason:string)=>setNarrationMessage(reason==='muted'?'Âm thanh đang tắt. Em có thể bật âm thanh hoặc đọc lời thuyết minh.':reason==='voice-unavailable'?'Thiết bị chưa có giọng đọc phù hợp. Em hãy đọc lời thuyết minh hoặc nhờ thầy cô hỗ trợ.':'Chưa phát được thuyết minh. Em có thể thử lại hoặc đọc nội dung bên dưới.');
+  const recordingError=(reason:string)=>{if(reason==='playback-failed'){setRecordingFailed(true);setNarrationMessage('Bản thu chưa phát được. Em bấm Nghe lần nữa để thử giọng đọc trên thiết bị, hoặc đọc nội dung bên dưới.');}else narrationError(reason);};
   const [selected, setSelected] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
   const [correct, setCorrect] = useState(false);
@@ -74,7 +76,7 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
   const advanceTimerRef = useRef<number | null>(null);
   const [showImage, setShowImage] = useState(false);
   const [previewIndex, setPreviewIndex] = useState<number | null>(null);
-  const [showReward, setShowReward] = useState(false);
+  const [showReward, setShowReward] = useState(()=>!readOnly && missingEarnedReward(station,progressService.getStationProgress(studentId,station.id),1));
   const [lockMessage, setLockMessage] = useState('');
   const [sessionCompletedHotspotIds, setSessionCompletedHotspotIds] = useState<string[]>(() =>
     progressService.getStationProgress(studentId, station.id).exploredHotspotIds
@@ -118,6 +120,7 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
     setLockMessage('');
     setNarrationCompleted(false);
     setNarrationMessage('');
+    setRecordingFailed(false);
     audioService.stopNarration();
   }, [station.id, hotspot.id, language]);
 
@@ -136,7 +139,7 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
     setNarrationCompleted(false);
     setNarrationMessage('');
     const recorded = stage1Narration(station, hotspot, language);
-    if (recorded) { audioService.playRecordedNarration(recorded, () => setNarrationCompleted(true), narrationError); return; }
+    if (recorded && !recordingFailed) { audioService.playRecordedNarration(recorded, () => setNarrationCompleted(true), recordingError); return; }
     audioService.speakNarration(
       text,
       language === 'en' && hotspot.narrationEn ? 'en-US' : 'vi-VN',
@@ -145,7 +148,7 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
     );
   };
 
-  useEffect(() => { audioService.stopNarration(); setNarrationMessage(''); }, [previewIndex, showImage]);
+  useEffect(() => { audioService.stopNarration(); setNarrationMessage('');setRecordingFailed(false); }, [previewIndex, showImage]);
 
   const speakPreview = () => {
     const text =
@@ -154,7 +157,7 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
         : previewHotspot.narrationVi;
     setNarrationMessage('');
     const recorded = stage1Narration(station, previewHotspot, language);
-    if (recorded) { audioService.playRecordedNarration(recorded, undefined, narrationError); return; }
+    if (recorded && !recordingFailed) { audioService.playRecordedNarration(recorded, undefined, recordingError); return; }
     audioService.speakNarration(text, language === 'en' && previewHotspot.narrationEn ? 'en-US' : 'vi-VN',undefined,narrationError);
   };
 
@@ -491,6 +494,7 @@ export const HoiAnStage1Exploration: React.FC<Props> = ({ station, onCompleteSta
                 {options.length !== 2 && <p role="alert" className="text-sm text-rose-700">Câu hỏi chưa đủ đáp án hợp lệ. Em hãy báo thầy cô để cập nhật nội dung.</p>}
                 {submitted && (
                   <p
+                    role="status"
                     className={`mt-2 rounded-xl p-3 text-[13px] font-bold leading-5 sm:text-[14px] ${correct
                       ? 'bg-emerald-50 text-emerald-700'
                       : 'bg-rose-50 text-rose-800 border border-rose-300'}`}

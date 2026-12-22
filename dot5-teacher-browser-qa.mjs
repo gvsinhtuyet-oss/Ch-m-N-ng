@@ -83,7 +83,7 @@ async function setup(page,device,mode,state){
  return {calls,errors};
 }
 try{
- for(const device of [['desktop',1366,900],['iphone',390,844],['tablet',810,1080]]){
+ for(const device of [['desktop',1366,900],['iphone',390,844],['tablet',810,1080],['android',412,915]]){
   const [name,width]=device,state={tasks:[]};
   const context=await browser.createBrowserContext();const page=await context.newPage();
   const {calls,errors}=await setup(page,device,'teacher',state);
@@ -136,11 +136,27 @@ try{
   const studentContext=await browser.createBrowserContext();const studentPage=await studentContext.newPage();
   const studentAudit=await setup(studentPage,device,'student',state);
   await studentPage.click('.cham-access-role-card.student');await studentPage.type('#cham-access-student-code','ABCD-EFGH-JKLM');await click(studentPage,'Bắt đầu khám phá');
+  await studentPage.waitForSelector('button[data-task-launcher]',{timeout:20000});
+  const launch=await studentPage.evaluate(()=>{
+    const button=[...document.querySelectorAll('button[data-task-launcher]')].find(b=>{
+      const r=b.getBoundingClientRect();
+      return r.width>0&&r.height>0&&r.top>=0&&r.bottom<=innerHeight&&r.left>=0&&r.right<=innerWidth&&b.contains(document.elementFromPoint(r.left+r.width/2,r.top+r.height/2));
+    });
+    if(!button)return null;
+    const r=button.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2};
+  });
+  assert.ok(launch,'Nhiệm vụ launcher must be visible and physically tappable');
+  await studentPage.screenshot({path:join(evidence,name+'-student-launcher.png')});
+  await studentPage.mouse.click(launch.x,launch.y);
+  await studentPage.waitForSelector('dialog[open][aria-labelledby="student-task-title"]',{visible:true});
   await waitText(studentPage,'Nhiệm vụ thầy cô giao');
   assert.ok(!studentAudit.calls.includes('POST /api/student/learning-tasks'));
-  await click(studentPage,'Xem nhiệm vụ');await waitText(studentPage,'Khám phá Di sản');
+  await click(studentPage,'Xem nhiệm vụ','dialog');await waitText(studentPage,'Khám phá Di sản');
+  const modal=await studentPage.$eval('dialog[open][aria-labelledby="student-task-title"]',element=>{
+    const r=element.getBoundingClientRect();return {visible:r.top>=0&&r.left>=0&&r.bottom<=innerHeight+1&&r.right<=innerWidth+1,overflow:element.scrollWidth>element.clientWidth+2};
+  });assert.equal(modal.visible,true);assert.equal(modal.overflow,false);
   await checkWidth(studentPage);await studentPage.screenshot({path:join(evidence,name+'-student-task.png')});
-  await click(studentPage,'Mở trạm','[aria-label="Nhiệm vụ thầy cô giao"]');await studentPage.waitForSelector('.station-viewport[data-stage="1"]');
+  await click(studentPage,'Mở trạm','dialog');await studentPage.waitForSelector('.station-viewport[data-stage="1"]');
   assert.deepEqual(studentAudit.errors,[]);assert.deepEqual(errors,[]);
   await studentContext.close();await context.close();
   console.log('PASS',name,'35 minute DOCX, task publishing, learner access, anonymous evidence workbook',name==='desktop'?'PDF 1/20/21 pages, scan, 5MB, append':'');

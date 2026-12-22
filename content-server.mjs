@@ -1,3 +1,4 @@
+import { createSchoolAdminReport } from './school-admin-report.mjs';
 import {createLearningFeedback} from './learning-feedback.mjs';
 import {createClassLearningTasks} from './class-learning-tasks.mjs';
 import {createEducationAssistant} from './education-assistant.mjs';
@@ -32,6 +33,7 @@ const auth = createAuth({
 });
 const studentAccess=createStudentAccess({store:cloudStore,auth});
 const classLearningTasks=createClassLearningTasks({store:cloudStore,auth});
+const schoolAdminReport=createSchoolAdminReport({store:cloudStore,auth});
 const learningFeedback = createLearningFeedback({store:cloudStore,auth,secureCookie:process.env.AUTH_LOCAL_HTTP !== 'true' || !!process.env.K_SERVICE});
 const educationAssistant = createEducationAssistant({auth,generate:async(input)=>{
   const {GoogleGenAI}=await import('@google/genai');
@@ -178,6 +180,7 @@ const server = createServer(async (req,res) => {
   try {
     if(await educationAssistant(req,res))return;
     const pathname = new URL(req.url, 'http://localhost').pathname;
+    if(await schoolAdminReport(req,res,pathname,json))return;
     if(await classLearningTasks(req,res,pathname,body,json))return;
     if(await learningFeedback(req,res,pathname,body,json))return;
     if (pathname === '/api/health' && req.method === 'GET') {
@@ -548,4 +551,5 @@ export { server as apiServer };
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   server.listen(Number(process.env.PORT || 3000),'0.0.0.0',() => console.log('CHAM DA NANG content server started port='+server.address().port));
 }
+
 

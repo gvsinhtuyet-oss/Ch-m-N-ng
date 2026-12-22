@@ -250,6 +250,18 @@ export function firestoreStore(project, database = '(default)', fetchRequest = f
       await request(collection+'/'+id,'PATCH',data);
     },
     async remove(collection,id) { await request(collection+'/'+id,'DELETE'); },
+    // Reports stop at a hard read budget; a continuation token means totals are incomplete.
+    async listBounded(collection,limit) {
+      if(!Number.isInteger(limit)||limit<1||limit>2000)throw fail(400,'Giới hạn báo cáo không hợp lệ.');
+      const records=[]; let page='', pages=0;
+      do {
+        const result=await request(collection,'GET',undefined,'?pageSize='+Math.min(100,limit-records.length)+(page?'&pageToken='+encodeURIComponent(page):''));
+        records.push(...(result?.documents||[]).map(unpack));
+        page=result?.nextPageToken||'';
+        if(++pages>Math.ceil(limit/100)+2 && page)return {records:records.slice(0,limit),complete:false};
+      }while(page&&records.length<limit);
+      return {records:records.slice(0,limit),complete:!page&&records.length<=limit};
+    },
     async list(collection) {
       const all=[]; let page='';
       do { const result=await request(collection,'GET',undefined,'?pageSize=100'+(page ? '&pageToken='+encodeURIComponent(page) : ''));
@@ -288,6 +300,7 @@ export function firestoreStoreWithFallback(project, databases, fetchRequest = fe
     put:(...args)=>run('put',args),
     remove:(...args)=>run('remove',args),
     list:(...args)=>run('list',args),
+    listBounded:(...args)=>run('listBounded',args),
     activeDatabase:()=>stores[activeIndex]?.database || candidates[0],
     candidateDatabases:()=>[...candidates],
   };
@@ -608,4 +621,5 @@ export function createAuth({ store, adminEmail, adminPassword, secureCookie=true
   }
   return { handle, requireAdmin, requireTeacher, sameOrigin, userFor };
 }
+
 

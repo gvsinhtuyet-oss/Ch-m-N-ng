@@ -4,6 +4,8 @@ const maxPages = 20;
 const maxParts = 24_000;
 
 export async function readTeacherPlanPdf(buffer: ArrayBuffer) {
+  if(buffer.byteLength>5*1024*1024)throw Error('Chọn file không quá 5 MB, chỉ chứa bảng kế hoạch.');
+  if(!buffer.byteLength)throw Error('Tệp PDF trống.');
   const [pdfjs, worker] = await Promise.all([
     import('pdfjs-dist/legacy/build/pdf.mjs'),
     import('pdfjs-dist/legacy/build/pdf.worker.min.mjs?url'),
@@ -49,3 +51,4 @@ export async function readTeacherPlanPdf(buffer: ArrayBuffer) {
     await task.destroy();
   }
 }
+

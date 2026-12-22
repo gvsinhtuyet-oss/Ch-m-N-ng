@@ -29,6 +29,7 @@ export function recordsFromRows(rows:string[][],grade:number):GddpRecord[]{
 export async function previewPlanImport(file:File,grade:number):Promise<{records:GddpRecord[];warnings:string[]}>{
  if(file.size>5*1024*1024)throw Error('Chọn file không quá 5 MB, chỉ chứa bảng kế hoạch.');
  if(!/\.(?:pdf|docx|xlsx)$/i.test(file.name))throw Error('Hỗ trợ PDF .pdf, Word .docx và Excel .xlsx.');
+ if(file.size===0)throw Error('Tệp trống. Vui lòng chọn tệp kế hoạch có nội dung.');
  const buffer=await file.arrayBuffer();
  if(/\.pdf$/i.test(file.name)){
   const {readTeacherPlanPdf}=await import('./TeacherPlanPdfService');
@@ -48,3 +49,4 @@ export async function importPlan(file:File,grade:number){
  return (await previewPlanImport(file,grade)).records;
 }
 export async function downloadPlanTemplate(){const {default:ExcelJS}=await import('exceljs');const {Workbook}=ExcelJS;const w=new Workbook();const s=w.addWorksheet('Địa chỉ tích hợp');s.addRow(['Môn học','Tuần','Tên bài','Nội dung tích hợp','Địa chỉ tích hợp','Mức độ']);s.columns.forEach(c=>c.width=28);const blob=new Blob([await w.xlsx.writeBuffer() as BlobPart]);const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='Mau-dia-chi-tich-hop.xlsx';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+

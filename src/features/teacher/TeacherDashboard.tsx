@@ -1,5 +1,6 @@
 import {LearningFeedbackForm} from '../../components/station/LearningFeedbackForm';
 import {learningThumbnail} from '../../utils/learningThumbnail';
+import {TeacherLessonTasks} from './TeacherLessonTasks';
 import {TeacherWorkspace} from './TeacherWorkspace';
 import { ExperienceWorkspace } from './ExperienceWorkspace';
 import { ClassRoster } from './ClassRoster';
@@ -30,6 +31,7 @@ import {
 
 const teacherSections = [
   {id:'gddp',label:'Dạy học ngay',icon:Presentation,description:'Tra cứu kế hoạch tích hợp và mở bài học đúng khối'},
+  {id:'lesson-tasks',label:'Tiết dạy · Nhiệm vụ',icon:Clock,description:'Soạn tiết 35 phút, giao nhiệm vụ cho lớp và xuất phiếu nhận xét'},
   {id:'workspace',label:'Kế hoạch bài dạy',icon:FileEdit,description:'Quản lý kế hoạch và hoạt động đã chuẩn bị'},
   {id:'classrooms',label:'Lớp của tôi · Mã QR',icon:Users,description:'Tạo lớp, danh sách, thẻ QR và tiến độ học sinh'},
   {id:'results',label:'Kết quả học tập',icon:BarChart3,description:'Báo cáo kết quả, mức độ tham gia và triển khai'},
@@ -72,7 +74,7 @@ const TeacherDashboardCore: React.FC<{demoClassPanel?:React.ReactNode;demoResult
   const [implementations,setImplementations]=useState<ImplementationRecord[]>([]);
   const [workflowError,setWorkflowError]=useState('');
   const loadImplementations=async()=>{try{setWorkflowError('');setImplementations(isDemo?implementationService.getAll():await authService.implementations());}catch(e){setWorkflowError((e as Error).message);}};
-  useEffect(()=>{void loadImplementations();},[currentUser?.id]);
+  useEffect(()=>{if(activeTab==='teaching'||(isDemo&&activeTab==='results'))void loadImplementations();},[currentUser?.id,activeTab]);
   const teacherClasses = DEMO_CLASSROOMS.filter(classroom =>
     teacher?.assignedClasses?.includes(classroom.id)
   );
@@ -129,6 +131,7 @@ const TeacherDashboardCore: React.FC<{demoClassPanel?:React.ReactNode;demoResult
         </div>
       </header>
 
+      {activeTab === 'lesson-tasks' && <TeacherLessonTasks key={currentUser?.id}/>}
       {activeTab === 'workspace' && <TeacherWorkspace onOpenClassroom={()=>navigateSection('classrooms')} initialStationId={integrationStationId}/>}
       {activeTab === 'gddp' && <GddpTeacherLookup stations={allStationsInCurrentGrade} currentGrade={currentGrade} onGradeChange={setCurrentGrade} onOpenStudentStage1={station=>openStation(station,1)} />}
 
@@ -504,3 +507,4 @@ export const TeacherDashboard: React.FC = () => {
     ? <ExperienceWorkspace teacherPanel={({classesPanel,resultsPanel})=><TeacherDashboardCore demoClassPanel={classesPanel} demoResultsPanel={resultsPanel}/>} />
     : <TeacherDashboardCore />;
 };
+

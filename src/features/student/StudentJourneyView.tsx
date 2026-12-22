@@ -1,3 +1,4 @@
+import {StudentLearningTasks} from './StudentLearningTasks';
 import {LearningImage} from '../../components/LearningImage';
 import {journeyCompleted,journeyStarted,recommendJourney,resumeStage} from '../stations/stageAccess';
 import {GRADE4_MA_CHAU_EXTENSION} from '../../data/grade4ExtensionContent';
@@ -5,7 +6,7 @@ import {LearningMediaCredit} from '../../components/LearningMediaCredit';
 import {audioService} from '../../services/AudioService';
 import React, { useEffect, useState } from 'react';
 import { useApp } from '../../contexts/AppContext';
-import { Station } from '../../types';
+import { Station, Student } from '../../types';
 import { progressService } from '../../services/ProgressService';
 import { DEMO_STATION_IDS } from '../../data/demoStations';
 import { DEFAULT_APP_BACKGROUND_DATA_URL } from '../../assets/defaultAppBackground';
@@ -33,6 +34,9 @@ export const StudentJourneyView: React.FC = () => {
   } = useApp();
 
   const studentId = currentUser?.id || 'guest';
+  const [tasksOpen,setTasksOpen]=useState(false);
+  const managedStudent=role==='student' && currentUser && !(currentUser as Student).isGuest && /^[a-f0-9]{64}$/.test((currentUser as Student).classId||'') ? currentUser as Student : null;
+  useEffect(()=>{setTasksOpen(false);},[studentId]);
   const [,refreshProgress]=useState(0);
   useEffect(()=>{
     const refresh=()=>refreshProgress(value=>value+1);
@@ -81,7 +85,8 @@ export const StudentJourneyView: React.FC = () => {
   return (
     <div className="journey-overview mx-auto flex min-h-[calc(100dvh-70px)] max-w-[1600px] flex-col gap-3 px-3 py-3 sm:px-5 lg:px-7">
       <div className="journey-phone-toolbar">
-        <h1>Hành trình Khối {currentGrade}</h1>
+        <h1 className="min-w-0 truncate">Hành trình Khối {currentGrade}</h1>
+        {managedStudent&&<button type="button" data-task-launcher aria-haspopup="dialog" className="min-h-11 shrink-0 rounded-lg px-2 text-xs font-extrabold text-white hover:bg-white/15" onClick={()=>setTasksOpen(true)}>Nhiệm vụ</button>}
         <details>
           <summary>Tổng quan</summary>
           <div className="journey-phone-summary">
@@ -152,6 +157,7 @@ export const StudentJourneyView: React.FC = () => {
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
+            {managedStudent&&<button type="button" data-task-launcher aria-haspopup="dialog" className="inline-flex h-10 items-center justify-center rounded-xl border-2 border-sky-300 bg-white px-3 text-[12px] font-black text-sky-800" onClick={()=>setTasksOpen(true)}>Nhiệm vụ</button>}
             {nextStation && (
               <button
                 type="button"
@@ -176,6 +182,7 @@ export const StudentJourneyView: React.FC = () => {
         </div>
       </section>
 
+      {managedStudent&&tasksOpen&&<StudentLearningTasks key={studentId} student={managedStudent} stations={stations} onOpen={continueJourney} onClose={()=>setTasksOpen(false)}/>}
       <section className="journey-overview-stats grid grid-cols-2 gap-2 lg:grid-cols-4">
         {stats.map(item => {
           const Icon = item.icon;
@@ -349,3 +356,4 @@ export const StudentJourneyView: React.FC = () => {
     </div>
   );
 };
+

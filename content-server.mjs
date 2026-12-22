@@ -1,4 +1,5 @@
 import {createLearningFeedback} from './learning-feedback.mjs';
+import {createClassLearningTasks} from './class-learning-tasks.mjs';
 import {createEducationAssistant} from './education-assistant.mjs';
 import {getCuratedGddpLink,textbookReviewStatus} from './gddp-curriculum-links.mjs';
 
@@ -30,6 +31,7 @@ const auth = createAuth({
   secureCookie: process.env.AUTH_LOCAL_HTTP !== 'true' || !!process.env.K_SERVICE,
 });
 const studentAccess=createStudentAccess({store:cloudStore,auth});
+const classLearningTasks=createClassLearningTasks({store:cloudStore,auth});
 const learningFeedback = createLearningFeedback({store:cloudStore,auth,secureCookie:process.env.AUTH_LOCAL_HTTP !== 'true' || !!process.env.K_SERVICE});
 const educationAssistant = createEducationAssistant({auth,generate:async(input)=>{
   const {GoogleGenAI}=await import('@google/genai');
@@ -165,7 +167,7 @@ async function body(req) {
   const chunks = [];
   for await (const chunk of req) {
     size += chunk.length;
-    if (size > (req.url.startsWith('/api/learning/') ? 16384 : req.url === '/api/teacher/workspace' ? 300000 : req.url.startsWith('/api/auth/') || req.url === '/api/admin/users' || req.url === '/api/teacher/classes' ? 32768 : 32 * 1024 * 1024)) throw Object.assign(new Error('Too large'), { status: 413 });
+    if (size > ((req.url.startsWith('/api/learning/') || req.url.startsWith('/api/teacher/learning-tasks') || req.url.startsWith('/api/student/learning-tasks')) ? 16384 : req.url === '/api/teacher/workspace' ? 300000 : req.url.startsWith('/api/auth/') || req.url === '/api/admin/users' || req.url === '/api/teacher/classes' ? 32768 : 32 * 1024 * 1024)) throw Object.assign(new Error('Too large'), { status: 413 });
     chunks.push(chunk);
   }
   try { return JSON.parse(Buffer.concat(chunks).toString('utf8')); }
@@ -176,6 +178,7 @@ const server = createServer(async (req,res) => {
   try {
     if(await educationAssistant(req,res))return;
     const pathname = new URL(req.url, 'http://localhost').pathname;
+    if(await classLearningTasks(req,res,pathname,body,json))return;
     if(await learningFeedback(req,res,pathname,body,json))return;
     if (pathname === '/api/health' && req.method === 'GET') {
       // Regular health checks are read-only. Write probes require an authenticated admin.
@@ -545,3 +548,4 @@ export { server as apiServer };
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   server.listen(Number(process.env.PORT || 3000),'0.0.0.0',() => console.log('CHAM DA NANG content server started port='+server.address().port));
 }
+

@@ -90,6 +90,8 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
   const [query,setQuery]=useState('');
   const [selectedSuggestionId,setSelectedSuggestionId]=useState('');
   const [pendingImport,setPendingImport]=useState<{name:string;grade:number;year:string;records:GddpRecord[];warnings:string[]}|null>(null);
+  const [importReviewed,setImportReviewed]=useState(false);
+  const [importMode,setImportMode]=useState<'append'|'replace'>('append');
   const [importLinks,setImportLinks]=useState<Record<string,NonNullable<GddpRecord['resourceLinks']>[number]|undefined>>({});
   const [expandedId,setExpandedId]=useState('');
   const [teachId,setTeachId]=useState('');
@@ -178,7 +180,7 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
     finally{setBusy(false);}
   }
   async function importFile(file:File){
-    setBusy(true);setError('');setPendingImport(null);setImportLinks({});
+    setBusy(true);setError('');setPendingImport(null);setImportLinks({});setImportReviewed(false);setImportMode('append');
     try{const result=await previewPlanImport(file,plan.grade);setPendingImport({name:file.name,grade:plan.grade,year:plan.year,...result});setPage('plan');}
     catch(e){setError((e as Error).message);}
     finally{setBusy(false);}
@@ -409,18 +411,30 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
             <p className="break-words text-slate-600">{r.content}</p>
             {plan.book===DEFAULT_BOOK&&
               <ImportedLessonReview record={r} stations={allStationsInCurrentGrade} selected={importLinks[r.id]}
-                onSelect={link=>setImportLinks(previous=>({...previous,[r.id]:link}))} />}
+                onSelect={link=>{setImportLinks(previous=>({...previous,[r.id]:link}));setImportReviewed(false);}} />}
           </li>)}
         </ul>
+        <fieldset className="space-y-2 rounded-xl bg-white p-3 text-sm">
+          <legend className="font-semibold">Cách đưa bảng vào bản nháp</legend>
+          <label className="flex items-start gap-2"><input type="radio" name="plan-import-mode" value="append" checked={importMode==='append'} onChange={()=>{setImportMode('append');setImportReviewed(false);}}/>Thêm vào kế hoạch đang có (giữ nguyên {plan.records.length} bài cũ)</label>
+          <label className="flex items-start gap-2"><input type="radio" name="plan-import-mode" value="replace" checked={importMode==='replace'} onChange={()=>{setImportMode('replace');setImportReviewed(false);}}/>Thay toàn bộ bản nháp (chỉ khi thực sự cần)</label>
+        </fieldset>
+        {importMode==='append'&&plan.records.length+pendingImport.records.length>MAX_PLAN_RECORDS&&<p role="alert" className="text-sm text-rose-800">Tổng số bài vượt 100. Hãy thu gọn bảng xuất từ tệp hoặc chọn thay bản nháp sau khi tải bản sao.</p>}
+        <label className="flex items-start gap-2 rounded-xl border border-amber-200 bg-white p-3 text-sm font-semibold">
+          <input type="checkbox" className="mt-1 h-5 w-5 shrink-0" checked={importReviewed} onChange={event=>setImportReviewed(event.target.checked)}/>Tôi đã kiểm tra các dòng đọc được, đối chiếu tệp gốc và xử lý/ghi nhận mọi cảnh báo.
+        </label>
         <div className="flex flex-wrap gap-2">
-          <button type="button" className={mainButton} onClick={()=>{
-            if(plan.records.length&&!window.confirm('Thay '+plan.records.length+' bài đang chỉnh bằng '+pendingImport.records.length+' bài vừa nhập? Hãy tải bản sao trước khi tiếp tục.'))return;
-            const records=pendingImport.records.map(record=>{
+          <button type="button" className={mainButton} disabled={!importReviewed||(importMode==='append'&&plan.records.length+pendingImport.records.length>MAX_PLAN_RECORDS)} onClick={()=>{
+            if(!importReviewed)return;
+            if(importMode==='replace'&&plan.records.length&&!window.confirm('Thay '+plan.records.length+' bài đang chỉnh bằng '+pendingImport.records.length+' bài vừa nhập? Hãy tải bản sao trước khi tiếp tục.'))return;
+            const incoming=pendingImport.records.map(record=>{
               const link=plan.book===DEFAULT_BOOK?importLinks[record.id]:undefined;
-              return link ? {...record,resourceLinks:[link]} : record;
+              return {...record,id:newId(),resourceLinks:link?[link]:[]};
             });
+            const records=importMode==='append'?[...plan.records,...incoming]:incoming;
+            if(records.length>MAX_PLAN_RECORDS)return;
             edit({records});setPendingImport(null);setImportLinks({});setExpandedId('');
-            setNotice('Đã nhập bảng. Chọn “Duyệt học liệu” ở từng bài để xem và xác nhận điểm khám phá phù hợp.');
+            setNotice('Đã nhập bảng vào bản nháp. Chọn “Duyệt học liệu” ở từng bài để xác nhận điểm khám phá. Chưa đồng bộ máy chủ.');
           }}>Dùng bảng đã xem</button>
           <button type="button" className={outlineButton} onClick={()=>{setPendingImport(null);setImportLinks({});}}>Hủy nhập</button>
         </div>
@@ -550,3 +564,4 @@ export function TeacherWorkspace({onOpenClassroom,initialStationId=''}:{onOpenCl
     </div>}
   </section>;
 }
+

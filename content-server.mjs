@@ -9,7 +9,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'node:http';
 import { createAuth, firestoreStoreWithFallback,createStudentAccess,resolveStudentSync } from './auth-server.mjs';
-import { contentStorage } from './content-storage.mjs';
+import { contentStorage, createSharedContentReader } from './content-storage.mjs';
 import { firestoreConfiguration } from './deployment-config.mjs';
 import { GDDP_COLLECTION, GDDP_DOCUMENT, GDDP_YEAR, cleanGddpCatalog } from './gddp-catalog.mjs';
 import { gddpPrompt, cleanGddpAiSuggestion } from './gddp-ai.mjs';
@@ -50,8 +50,6 @@ let theme = { coverDesktop:'',coverMobile:'',roleDesktop:'',roleMobile:'',journe
 try { theme = JSON.parse(await readFile(themeFile,'utf8')); }
 catch (error) { if (error.code !== 'ENOENT') throw error; }
 let writes = Promise.resolve();
-let sharedContentCache = null;
-let sharedContentCacheAt = 0;
 let healthCache = null;
 let healthCacheAt = 0;
 const CONTENT_CACHE_MS = 5 * 60 * 1000;
@@ -60,18 +58,9 @@ const HEALTH_ERROR_CACHE_MS = 30 * 1000;
 const questionAiCache=new Map();
 const questionAiUsage=new Map(); // Per-instance guard; shared quota requires durable store for citywide scale.
 
-const invalidateSharedContentCache = () => {
-  sharedContentCache = null;
-  sharedContentCacheAt = 0;
-};
-const loadSharedContent = async () => {
-  if (!durableContent) return { stations, theme };
-  if (sharedContentCache && Date.now() - sharedContentCacheAt < CONTENT_CACHE_MS) return sharedContentCache;
-  const current = await durableContent.load();
-  sharedContentCache = current;
-  sharedContentCacheAt = Date.now();
-  return current;
-};
+const sharedContentReader = durableContent ? createSharedContentReader(() => durableContent.load(), {ttlMs:CONTENT_CACHE_MS}) : null;
+const invalidateSharedContentCache = () => sharedContentReader?.invalidate();
+const loadSharedContent = async () => sharedContentReader ? sharedContentReader.read() : { stations, theme };
 const validUrl = value => typeof value === 'string' && (
   value === '' || /^\/learning\/grade45\/photos\/[a-z0-9-]+\.webp$/.test(value) || /^https:\/\//i.test(value) || /^\/learning\/(?:grade[13]|grade45)\/[a-z0-9-]+\.svg$/.test(value) ||
   /^data:(image\/(png|jpeg|webp|gif)|application\/pdf|audio\/(mpeg|mp3|wav|ogg|mp4|x-wav)|video\/(mp4|webm|ogg));base64,/i.test(value)

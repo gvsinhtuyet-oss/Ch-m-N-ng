@@ -104,6 +104,24 @@ try {
     await page.click('button[aria-label="Nghe đọc câu trả lời"]');
     await page.waitForFunction(()=>!!document.querySelector('[role="dialog"][aria-label="Trợ lý khám phá Đà Nẵng"]'),{timeout:5000});
     await page.screenshot({path:'stage2-qa-screenshots/assistant-'+name+'.png'});
+    // New draft-only flow; do not require new behavior on the unchanged live website.
+    if(process.env.LIVE_READ_ONLY!=='true'){
+      await page.type('textarea[aria-label="Nhập câu hỏi"]','Suối Hoa là gì?');
+      await page.click('button[aria-label="Gửi câu hỏi"]');
+      await page.waitForFunction(()=>!!document.querySelector('[role="dialog"] a[href*="hoavang.danang.gov.vn/vi/w/khu-sinh-thai-suoi-hoa"]'),{timeout:12000});
+      await page.waitForFunction(()=>[...document.querySelectorAll('[aria-label="Luyện nói và viết"] button')].some(b=>b.textContent.includes('Luyện viết')),{timeout:10000});
+      await page.evaluate(()=>[...document.querySelectorAll('[aria-label="Luyện nói và viết"] button')].find(b=>b.textContent.includes('Luyện viết')).click());
+      await page.waitForSelector('[aria-label="Câu trả lời luyện tập"]',{visible:true,timeout:10000});
+      await page.type('[aria-label="Câu trả lời luyện tập"]','Em biết Suối Hoa có cây rừng.');
+      await page.evaluate(()=>[...document.querySelectorAll('[aria-label="Luyện một câu"] button')].find(b=>b.textContent.includes('Đối chiếu gợi ý')).click());
+      await page.waitForFunction(()=>document.querySelector('[aria-label="Luyện một câu"]')?.textContent.includes('không được chấm điểm tự động'),{timeout:10000});
+      assert.ok(await page.$eval('[role="dialog"]',d=>d.scrollWidth<=d.clientWidth+2),name+' guide overflows');
+      await page.screenshot({path:'stage2-qa-screenshots/assistant-writing-'+name+'.png'});
+      await page.evaluate(()=>[...document.querySelectorAll('[aria-label="Luyện nói và viết"] button')].find(b=>b.textContent.includes('Luyện nói')).click());
+      await page.waitForFunction(()=>document.querySelector('[role="dialog"]')?.textContent.includes('trợ lý không thu âm giọng nói'),{timeout:10000});
+      await page.screenshot({path:'stage2-qa-screenshots/assistant-speaking-'+name+'.png'});
+      console.log('DISCOVERY ASSISTANT',name,'PASS: source, writing self-check and speaking guidance');
+    }
     await page.click('button[aria-label="Đóng trợ lý"]');
     await page.waitForFunction(()=>!document.querySelector('[role="dialog"][aria-label="Trợ lý khám phá Đà Nẵng"]'),{timeout:10000});
     assert.deepEqual(errors,[],name+' uncaught browser errors');

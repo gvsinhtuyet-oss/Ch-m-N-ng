@@ -9,7 +9,7 @@ import ExcelJS from 'exceljs';
 test('all 25 real stations match the backend allowlist; plans total 35 minutes and mention actual points',()=>{
  assert.equal(ALL_25_STATIONS.length,25);assert.equal(lessonPhases.reduce((sum,p)=>sum+p.minutes,0),35);
  for(const station of ALL_25_STATIONS){
-  assert.ok(TASK_STATIONS_BY_GRADE[station.grade].includes(station.id),station.id);
+  assert.ok(TASK_STATIONS_BY_GRADE[station.grade as keyof typeof TASK_STATIONS_BY_GRADE].includes(station.id),station.id);
   const ids=station.hotspots.slice(0,2).map(p=>p.id);
   const draft=stationLessonDraft(station,ids);
   assert.equal(draft.phases.length,5);assert.ok(draft.goals.trim());assert.ok(draft.sources.length);

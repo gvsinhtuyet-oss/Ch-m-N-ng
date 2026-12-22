@@ -92,7 +92,6 @@ try{
   await page.type('input[autocomplete=username]','qa@example.invalid');await page.type('input[autocomplete=current-password]','fake-test-password');
   await page.click('#cham-access-account-form button[type=submit]');await page.waitForSelector('.teacher-workspace');
   await navigation(page,width,'Tiết dạy · Nhiệm vụ');
-  await page.select('[aria-label="Tiết dạy và nhiệm vụ"] select:nth-of-type(1)', '2').catch(()=>{}); // grade defaults to 2
   const selects=await page.$$('[aria-label="Tiết dạy và nhiệm vụ"] select');await selects[1].select('g2-station-4');
   await waitText(page,'Tiến trình 35 phút');
   await checkWidth(page);

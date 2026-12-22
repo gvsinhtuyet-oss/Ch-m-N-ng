@@ -5,6 +5,7 @@ import { ContentEditor } from './ContentEditor';
 import React, { useEffect, useRef, useState } from 'react';
 import { authService } from '../../services/AuthService';
 import { ImplementationRecord } from '../../types';
+import { SchoolReportDashboard } from './SchoolReportDashboard';
 import { EffectivenessReport } from './EffectivenessReport';
 import { ProposalInbox } from './ProposalInbox';
 import { RealClassResults } from '../teacher/RealClassResults';
@@ -22,7 +23,7 @@ const adminGroups = [
     { id: 'stations', label: 'Quản lý 25 trạm' }, { id: 'gddp', label: 'Địa chỉ GDĐP' },
   ] },
   { label: 'Báo cáo', icon: BarChart3, pages: [
-    { id: 'effectiveness', label: 'Hiệu quả sử dụng' }, { id: 'proposals', label: 'Đánh giá sao và góp ý' },
+    { id: 'effectiveness', label: 'Hiệu quả sử dụng' }, { id: 'school-report', label: 'Báo cáo nhà trường' }, { id: 'proposals', label: 'Đánh giá sao và góp ý' },
   ] },
   { label: 'Cài đặt', icon: Settings, pages: [
     { id: 'users', label: 'Tài khoản và quyền' }, { id: 'theme', label: 'Giao diện' },
@@ -190,6 +191,7 @@ export const AdminDashboard: React.FC = () => {
           </div>
         </>}
         {activeTab === 'assistant-qa' && <React.Suspense fallback={<p role="status" className="rounded-2xl bg-white p-5">Đang mở bảng kiểm định chatbot…</p>}><AssistantQualityDashboard /></React.Suspense>}
+        {activeTab === 'school-report' && <SchoolReportDashboard />}
         {activeTab === 'proposals' && <ProposalInbox initialStationId={feedbackStation} />}
         {activeTab === 'effectiveness' && <EffectivenessReport
           openProgress={() => navigate('reports')}
@@ -203,8 +205,8 @@ export const AdminDashboard: React.FC = () => {
           <div className="space-y-6">
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-xs font-extrabold uppercase tracking-widest text-indigo-600">NĂM HỌC 2026–2027</p>
-                <h2 className="mt-1 text-xl font-black text-slate-900 sm:text-2xl">Tổng quan hoạt động toàn trường</h2>
+                <p className="text-xs font-extrabold uppercase tracking-widest text-indigo-600">TẤT CẢ NĂM HỌC</p>
+                <h2 className="mt-1 text-xl font-black text-slate-900 sm:text-2xl">Tổng quan hoạt động hệ thống</h2>
                 <p className="mt-1 text-xs text-slate-500">Theo tài khoản, lớp học và hoạt động đã được hệ thống ghi nhận</p>
               </div>
               <span role="status" className={`px-2.5 py-1 rounded-full text-xs font-bold ${health?.connected ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-100 text-slate-700'}`}>
@@ -213,6 +215,7 @@ export const AdminDashboard: React.FC = () => {
             </div>
 
             <div aria-label="Lối tắt quản trị" className="grid gap-2 sm:grid-cols-2 xl:grid-cols-4">
+              <button type="button" onClick={() => navigate('school-report')} className="flex min-h-11 items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50 px-3 py-2 text-left text-sm font-bold text-indigo-900"><FileText className="h-4 w-4 shrink-0" aria-hidden="true" />Báo cáo nhà trường</button>
               <button type="button" onClick={() => navigate('reports')} className="flex min-h-11 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-left text-sm font-bold text-indigo-900 hover:bg-indigo-50">
                 <FileText className="h-4 w-4 shrink-0" aria-hidden="true" />Xem kết quả lớp
               </button>
@@ -315,9 +318,9 @@ export const AdminDashboard: React.FC = () => {
           <div className="bg-white rounded-3xl p-6 shadow-sm border border-slate-200 space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <h2 className="text-xl font-black text-slate-900">Sổ Theo Dõi Triển Khai GDĐP Toàn Trường</h2>
+                <h2 className="text-xl font-black text-slate-900">Sổ theo dõi triển khai GDĐP</h2>
                 <p className="text-xs text-slate-500">
-                  Minh chứng chuyên môn phục vụ công tác thanh kiểm tra của Phòng và Sở GDĐT
+                  Nhật ký giáo viên tự ghi nhận; cần đối chiếu minh chứng thực tế.
                 </p>
               </div>
 
@@ -369,7 +372,7 @@ export const AdminDashboard: React.FC = () => {
                       <td className="py-3 px-4">
                         <span className="inline-flex items-center gap-1 text-emerald-700 font-bold">
                           <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                          Đã xác nhận
+                          Đã ghi nhận
                         </span>
                       </td>
                     </tr>
@@ -392,4 +395,5 @@ export const AdminDashboard: React.FC = () => {
     </div>
   );
 };
+
 

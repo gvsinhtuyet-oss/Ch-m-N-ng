@@ -143,3 +143,116 @@ test('anonymous protected requests never touch storage even on cold start or dur
   assert.equal(io,1,'A real-format session must still verify storage; do not hide Firestore outages');
 });
 
+
+// All I/O in these tests is simulated; no credentials or live Firestore.
+const mockToken=()=>Response.json({access_token:'test-token',expires_in:3600});
+const mockDoc=value=>({fields:{payload:{stringValue:JSON.stringify(value)}}});
+const deferred=()=>{let resolve,reject;const promise=new Promise((r,j)=>{resolve=r;reject=j;});return {promise,resolve,reject};};
+
+test('ten parallel identical reads use one Firestore request; subsequent reads are fresh and objects independent',async()=>{
+  let calls=0;
+  const hold=deferred(), started=deferred();
+  const store=firestoreStore('test-project','test-db',async url=>{
+    if(url.startsWith('http://metadata.'))return mockToken();
+    const seq=++calls;
+    if(seq===1){started.resolve();await hold.promise;}
+    return Response.json(mockDoc({seq,nested:{flag:true}}));
+  });
+  const cohort=Array.from({length:10},()=>store.get('cham_users','one'));
+  await started.promise;hold.resolve();
+  const result=await Promise.all(cohort);
+  assert.equal(calls,1);
+  assert.ok(result.every(x=>x.seq===1));
+  result[0].nested.flag=false;
+  assert.equal(result[1].nested.flag,true);
+  assert.equal((await store.get('cham_users','one')).seq,2);
+  assert.equal(calls,2);
+});
+
+test('different documents, collection pages and databases do not share reads',async()=>{
+  const calls=[];
+  const fake=async url=>{
+    if(url.startsWith('http://metadata.'))return mockToken();
+    calls.push(url);
+    const u=new URL(url);
+    if(u.searchParams.has('pageSize')){
+      const size=Number(u.searchParams.get('pageSize'));
+      const next=!u.searchParams.has('pageToken')&&size===100;
+      return Response.json({documents:Array.from({length:next?100:1},(_,i)=>mockDoc({size,i,page:u.searchParams.get('pageToken')})),...(next?{nextPageToken:'next+page'}:{})});
+    }
+    return Response.json(mockDoc({path:u.pathname}));
+  };
+  const a=firestoreStore('test-project','db-a',fake),b=firestoreStore('test-project','db-b',fake);
+  const [one,two,other,small,large1,large2]=await Promise.all([
+    a.get('cham_users','one'),a.get('cham_users','two'),b.get('cham_users','one'),
+    a.listBounded('cham_classes',1),a.listBounded('cham_classes',101),a.listBounded('cham_classes',101)
+  ]);
+  assert.notEqual(one.path,two.path);assert.notEqual(one.path,other.path);
+  assert.equal(small.records.length,1);assert.equal(large1.records.length,101);
+  assert.deepEqual(large1,large2);
+  assert.equal(large1.records[100].page,'next+page');
+  assert.equal(calls.length,6);
+  assert.equal(calls.filter(u=>u.includes('pageSize=100')).length,1);
+  assert.equal(calls.filter(u=>u.includes('pageToken=next%2Bpage')).length,1);
+});
+
+test('mutation barriers prevent sharing reads from before or during a write',async()=>{
+  let value=1,reads=0,writes=0;
+  const firstStarted=deferred(),firstHold=deferred(),writeStarted=deferred(),writeHold=deferred(),afterStarted=deferred(),afterHold=deferred();
+  const store=firestoreStore('test-project','test-db',async(url,options)=>{
+    if(url.startsWith('http://metadata.'))return mockToken();
+    if(options.method==='PATCH'){
+      writes++;writeStarted.resolve();await writeHold.promise;value=2;
+      return Response.json(mockDoc({value}));
+    }
+    const seq=++reads, snapshot=value;
+    if(seq===1){firstStarted.resolve();await firstHold.promise;}
+    if(seq===4){afterStarted.resolve();await afterHold.promise;}
+    return Response.json(mockDoc({value:snapshot,seq}));
+  });
+  const before=store.get('cham_users','one');await firstStarted.promise;
+  const write=store.put('cham_users','one',{value:2});await writeStarted.promise;
+  const twoDuring=await Promise.all([store.get('cham_users','one'),store.get('cham_users','one')]);
+  assert.deepEqual(twoDuring.map(r=>r.seq),[2,3]);
+  writeHold.resolve();await write;
+  const after=store.get('cham_users','one');await afterStarted.promise;
+  firstHold.resolve();assert.equal((await before).value,1);
+  const joined=store.get('cham_users','one');
+  afterHold.resolve();
+  assert.deepEqual(await Promise.all([after,joined]),[{value:2,seq:4},{value:2,seq:4}]);
+  assert.equal(reads,4);assert.equal(writes,1);
+});
+
+test('shared failure is not cached and a subsequent request can recover',async()=>{
+  let calls=0;const started=deferred(),hold=deferred();
+  const store=firestoreStore('test-project','test-db',async url=>{
+    if(url.startsWith('http://metadata.'))return mockToken();
+    if(++calls===1){started.resolve();await hold.promise;return Response.json({error:{status:'PERMISSION_DENIED',message:'Unavailable'}},{status:403});}
+    return Response.json(mockDoc({role:'teacher'}));
+  });
+  const pending=Promise.allSettled([store.get('cham_users','one'),store.get('cham_users','one')]);
+  await started.promise;hold.resolve();
+  for(const result of await pending){assert.equal(result.status,'rejected');assert.equal(result.reason.storageCode,'PERMISSION_DENIED');}
+  assert.equal(calls,1);
+  assert.deepEqual(await store.get('cham_users','one'),{role:'teacher'});
+  assert.equal(calls,2);
+});
+
+test('concurrent quota exhaustion is shared, blocks new reads and writes and recovers after cooldown',async t=>{
+  let now=1000000;t.mock.method(Date,'now',()=>now);
+  let calls=0;const started=deferred(),hold=deferred();
+  const store=firestoreStore('test-project','test-db',async url=>{
+    if(url.startsWith('http://metadata.'))return mockToken();
+    if(++calls===1){started.resolve();await hold.promise;return Response.json({error:{status:'RESOURCE_EXHAUSTED',message:'Quota exceeded'}},{status:429});}
+    return Response.json(mockDoc({role:'teacher'}));
+  });
+  const pending=Promise.allSettled(Array.from({length:10},()=>store.get('cham_users','one')));
+  await started.promise;hold.resolve();
+  for(const result of await pending){assert.equal(result.status,'rejected');assert.equal(result.reason.retryAfterSeconds,60);}
+  await assert.rejects(store.get('cham_users','one'),{status:503,storageCode:'RESOURCE_EXHAUSTED'});
+  await assert.rejects(store.put('cham_users','one',{}),{status:503,storageCode:'RESOURCE_EXHAUSTED'});
+  assert.equal(calls,1);
+  now+=60001;
+  assert.deepEqual(await store.get('cham_users','one'),{role:'teacher'});
+  assert.equal(calls,2);
+});

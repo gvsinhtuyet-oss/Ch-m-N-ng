@@ -7,7 +7,7 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Station } from '../../types';
 import { useApp } from '../../contexts/AppContext';
 import { progressService } from '../../services/ProgressService';
-import { offlineService } from '../../services/OfflineService';
+import { StudyPackDialog } from '../../components/station/StudyPackDialog';
 import { audioService } from '../../services/AudioService';
 import {StationExplorationTools} from '../../components/station/StationExplorationTools';
 import {stationHasExplorationTools} from './explorationResources';
@@ -44,8 +44,7 @@ export const StationView: React.FC<Props> = ({ station, onBack }) => {
   const [feedbackOpen,setFeedbackOpen]=useState(false);
   const [toolsOpen, setToolsOpen] = useState(false);
   const lessonPanelRef = useRef<HTMLDivElement>(null);
-  const [downloading, setDownloading] = useState(false);
-  const [offlinePkg, setOfflinePkg] = useState(offlineService.getPackage(station.id));
+  const [studyPackOpen,setStudyPackOpen]=useState(false);
 
   // If completed once or stamp received, student can freely navigate stages
   const [sessionUnlockedStage,setSessionUnlockedStage]=useState(()=>unlockedStage(progress));
@@ -76,14 +75,7 @@ export const StationView: React.FC<Props> = ({ station, onBack }) => {
     setCurrentStage(next);
   };
 
-  const handleDownload = async () => {
-    audioService.playSfx('click');
-    setDownloading(true);
-    const pkg = await offlineService.downloadStation(station.id);
-    setOfflinePkg(pkg);
-    setDownloading(false);
-    audioService.playSfx('reward');
-  };
+  const handleDownload = () => { audioService.stopNarration();setStudyPackOpen(true); };
 
   const stages = [
     { num: 1, title: 'Chặng 1', name: 'Khám phá điểm đến', icon: Compass },
@@ -123,6 +115,7 @@ export const StationView: React.FC<Props> = ({ station, onBack }) => {
   return (
     <div data-stage={currentStage} className={`station-immersive-root ${currentStage === 1 ? "station-stage1-compact" : ""} ${isPolishedJourney ? "station-viewport mx-auto max-w-[1600px] px-2 py-2 sm:px-4 space-y-3" : "station-viewport max-w-7xl mx-auto px-3 sm:px-5 py-4 space-y-4"}`}>
       {feedbackOpen&&<LearningFeedbackForm stage={currentStage} station={station} onClose={()=>setFeedbackOpen(false)}/>}
+      {studyPackOpen&&<StudyPackDialog station={station} onClose={()=>setStudyPackOpen(false)}/>}
             {/* Top Station Header bar */}
       <div className="station-compact-header relative z-10">
         <button type="button" onClick={() => { audioService.playSfx('click'); onBack(); }} aria-label="Quay lại danh sách trạm" className="station-compact-back"><ArrowLeft aria-hidden="true" /></button>
@@ -134,11 +127,11 @@ export const StationView: React.FC<Props> = ({ station, onBack }) => {
         <details className="station-touch-tools"><summary aria-label="Công cụ"><span className="station-tools-label">Công cụ</span><span className="station-tools-dots" aria-hidden="true">⋯</span></summary><div>
           <button type="button" onClick={()=>setFeedbackOpen(true)}>Góp ý cho trạm</button>
           <AppFullscreenButton className="flex items-center gap-2" />
-          <button type="button" disabled={downloading||Boolean(offlinePkg)} onClick={handleDownload}>{offlinePkg?'Đã lưu ngoại tuyến':downloading?'Đang tải…':'Tải demo offline'}</button>
+          <button type="button" onClick={handleDownload}>Học liệu ngoại tuyến</button>
         </div></details>
         <div className="station-compact-actions">
           <AppFullscreenButton iconOnly className="station-compact-action" />
-          <button type="button" onClick={handleDownload} disabled={downloading || Boolean(offlinePkg)} title={offlinePkg ? 'Demo offline đã lưu' : 'Tải demo offline'} aria-label="Tải demo offline" className="station-compact-action"><Download aria-hidden="true" /></button>
+          <button type="button" onClick={handleDownload} title="Học liệu ngoại tuyến" aria-label="Học liệu ngoại tuyến" className="station-compact-action"><Download aria-hidden="true" /></button>
         </div>
       </div>
 

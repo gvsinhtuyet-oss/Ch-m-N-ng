@@ -1,6 +1,6 @@
 import {stage1Options} from '../../features/stations/stage1Options';
 import {RealPhotoGallery} from '../RealPhotoGallery';
-import {allHotspotsAnswered} from '../../features/stations/stageAccess';
+import {allHotspotsAnswered,missingEarnedReward,resumeHotspotIndex} from '../../features/stations/stageAccess';
 import { contentService } from '../../services/ContentService';
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Station, ExplorationHotspot } from '../../types';
@@ -47,8 +47,9 @@ export const Stage1Exploration: React.FC<Props> = ({ station, onCompleteStage })
   const { currentUser, role, isOnline, language, setAssistantHotspot } = useApp();
   const isReadOnly = role !== 'student';
   const [answeredIds,setAnsweredIds]=useState<string[]>(()=>progressService.getStationProgress(currentUser?.id||'guest',station.id).exploredHotspotIds);
-  const [currentHotspotIdx, setCurrentHotspotIdx] = useState(0);
+  const [currentHotspotIdx, setCurrentHotspotIdx] = useState(()=>resumeHotspotIndex(station.hotspots,progressService.getStationProgress(currentUser?.id||'guest',station.id),isReadOnly));
   const [narrationMessage, setNarrationMessage] = useState('');
+  const [recordingFailed,setRecordingFailed]=useState(false);
   const [narrationState, setNarrationState] = useState<NarrationState>('idle');
   const [selectedOptionId, setSelectedOptionId] = useState<string | null>(null);
   const [answerSubmitted, setAnswerSubmitted] = useState<boolean>(false);
@@ -59,7 +60,7 @@ export const Stage1Exploration: React.FC<Props> = ({ station, onCompleteStage })
   const [iframeLoaded, setIframeLoaded] = useState(false);
   const [iframeError, setIframeError] = useState(false);
   const [vrTimeoutReached, setVrTimeoutReached] = useState(false);
-  const [showRewardModal, setShowRewardModal] = useState(false);
+  const [showRewardModal, setShowRewardModal] = useState(()=>!isReadOnly && missingEarnedReward(station,progressService.getStationProgress(currentUser?.id||'guest',station.id),1));
   const [showGrade2NatureMap, setShowGrade2NatureMap] = useState(false);
   const [natureMapPoint, setNatureMapPoint] = useState<'cham' | 'sontra'>('cham');
 
@@ -96,6 +97,7 @@ export const Stage1Exploration: React.FC<Props> = ({ station, onCompleteStage })
     if (wrongTimerRef.current !== null) window.clearTimeout(wrongTimerRef.current);
     audioService.stopNarration();
     setNarrationMessage('');
+    setRecordingFailed(false);
   }, [station.id, hotspot.id, language]);
 
   useEffect(() => () => {
@@ -126,9 +128,9 @@ export const Stage1Exploration: React.FC<Props> = ({ station, onCompleteStage })
   // Audio Playback Controls
   const handlePlayAudio = () => {
     setNarrationMessage('');
-    const onError = () => setNarrationMessage('Chưa phát được thuyết minh. Em hãy thử lại hoặc đọc nội dung bên dưới.');
+    const onError = (reason:string) => setNarrationMessage(reason==='muted'?'Âm thanh đang tắt. Em có thể bật âm thanh hoặc đọc lời thuyết minh.':reason==='voice-unavailable'?'Thiết bị chưa có giọng đọc phù hợp. Em hãy đọc lời thuyết minh hoặc nhờ thầy cô hỗ trợ.':'Chưa phát được thuyết minh. Em hãy thử lại hoặc đọc nội dung bên dưới.');
     const recorded = stage1Narration(station, hotspot, language);
-    if (recorded) { audioService.playRecordedNarration(recorded, undefined, onError); return; }
+    if (recorded && !recordingFailed) { audioService.playRecordedNarration(recorded, undefined,reason=>{if(reason==='playback-failed'){setRecordingFailed(true);setNarrationMessage('Bản thu chưa phát được. Em bấm Nghe lần nữa để thử giọng đọc trên thiết bị, hoặc đọc nội dung bên dưới.');}else onError(reason);}); return; }
     const textToSpeak = language === 'en' && hotspot.narrationEn ? hotspot.narrationEn : hotspot.narrationVi;
     audioService.speakNarration(textToSpeak, language === 'en' && hotspot.narrationEn ? 'en-US' : 'vi-VN', undefined, onError);
   };

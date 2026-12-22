@@ -102,13 +102,19 @@ export function firestoreStore(project, database = '(default)', fetchRequest = f
   const root = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(project)}/databases/${encodeURIComponent(database)}/documents`;
   let cachedToken, expires = 0;
   let blockedUntil = 0;
-  async function request(route, method='GET', data, query='') {
-    if (Date.now() < blockedUntil) throw fail(503, 'Firestore đã chạm hạn mức. Vui lòng thử lại sau; tiến độ trên máy vẫn được giữ.', {
-      storageCode: 'RESOURCE_EXHAUSTED', retryAfterSeconds: Math.ceil((blockedUntil - Date.now()) / 1000),
+  let quotaDelayMs = 0;
+  function checkQuotaPause() {
+    const remaining = blockedUntil - Date.now();
+    if (remaining > 0) throw fail(503, 'Firestore đã chạm hạn mức. Vui lòng thử lại sau; tiến độ trên máy vẫn được giữ.', {
+      storageCode: 'RESOURCE_EXHAUSTED', retryAfterSeconds: Math.ceil(remaining / 1000),
     });
+  }
+  async function request(route, method='GET', data, query='') {
+    checkQuotaPause();
     let lastError;
     for (let attempt = 0; attempt < 3; attempt++) {
       try {
+        checkQuotaPause();
         if (!cachedToken || expires < Date.now()) {
           const tokenResponse = await fetchRequest(
             'http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token',
@@ -125,6 +131,8 @@ export function firestoreStore(project, database = '(default)', fetchRequest = f
           expires = Date.now() + Math.max(30, Number(token.expires_in || 300) - 60) * 1000;
         }
 
+        // Another request may have hit the limit while this one acquired a token or retried.
+        checkQuotaPause();
         const response = await fetchRequest(root + '/' + route + query, {
           method,
           headers:{ Authorization:'Bearer ' + cachedToken, 'Content-Type':'application/json' },
@@ -181,9 +189,13 @@ export function firestoreStore(project, database = '(default)', fetchRequest = f
           const code = detail.error?.status || 'HTTP_' + response.status;
           console.error('Auth storage HTTP', response.status, code, message);
           if (code === 'RESOURCE_EXHAUSTED') {
-            blockedUntil = Date.now() + 60000;
+            // Increase the pause only once per window, even if parallel requests fail.
+            if (Date.now() >= blockedUntil) {
+              quotaDelayMs = Math.min(300000, quotaDelayMs ? quotaDelayMs * 2 : 60000);
+              blockedUntil = Date.now() + quotaDelayMs;
+            }
             throw fail(503, 'Firestore đã chạm hạn mức. Vui lòng thử lại sau; tiến độ trên máy vẫn được giữ.', {
-              storageStatus: response.status, storageCode: code, retryAfterSeconds: 60,
+              storageStatus: response.status, storageCode: code, retryAfterSeconds: Math.ceil((blockedUntil - Date.now()) / 1000),
             });
           }
 
@@ -204,6 +216,8 @@ export function firestoreStore(project, database = '(default)', fetchRequest = f
           });
         }
 
+        // Do not clear an active pause because an earlier, already in-flight request succeeded.
+        if (Date.now() >= blockedUntil) { quotaDelayMs = 0; blockedUntil = 0; }
         if (method === 'DELETE') return null;
         return response.json();
       } catch (error) {
@@ -353,9 +367,9 @@ export function createAuth({ store, adminEmail, adminPassword, secureCookie=true
       cookie(res,nonce,300);json(res,200,{nonce});return true;
     }
     if(pathname === '/api/auth/google' && req.method==='POST') {
-      await ready();const data=await body(req);
       const challenge=/(?:^|;\s*)cham_session=([a-f0-9]{48})(?:;|$)/.exec(req.headers.cookie||'')?.[1];
       if(!challenge)throw fail(401,'Hãy mở lại đăng nhập Google.');
+      const data=await body(req);await ready();
       const saved=await store.get('cham_google_challenges',hash(challenge));
       if(!saved||saved.expiresAt<Date.now())throw fail(401,'Phiên đăng nhập Google đã hết hạn.');
       const identity=await verifyGoogle(data.credential,challenge);
@@ -390,9 +404,9 @@ export function createAuth({ store, adminEmail, adminPassword, secureCookie=true
     if(pathname === '/api/auth/login' && req.method === 'POST') {
       const data=await body(req), email=emailOf(data.email);
       try {
-        await ready();
         if(!validEmail(email) || typeof data.password !== 'string' || data.password.length > 128)
           throw fail(401,'Email hoặc mật khẩu chưa đúng.');
+        await ready();
 
         const id=hash(email); let rate=await store.get('cham_auth_limits',id);
         if(rate?.until > Date.now()) throw fail(429,'Bạn đã thử nhiều lần. Vui lòng chờ 1 phút.');
@@ -431,11 +445,11 @@ export function createAuth({ store, adminEmail, adminPassword, secureCookie=true
       const user=await userFor(req); json(res,200,{user:user ? safeUser(user) : null}); return true;
     }
     if(pathname === '/api/auth/logout' && req.method === 'POST') {
-      await ready();
-      const id=sessionId(req); if(id) await store.remove('cham_sessions',id);
+      const id=sessionId(req); if(id) { await ready(); await store.remove('cham_sessions',id); }
       cookie(res,'',0); json(res,200,{ok:true}); return true;
     }
-    await ready();
+    // Protected handlers below call userFor/requireAdmin before touching storage.
+    // Do not bootstrap Firestore for unauthenticated probes or unknown routes.
     if(pathname === '/api/auth/password' && req.method === 'POST') {
       const user=await userFor(req); if(!user) throw fail(401,'Vui lòng đăng nhập lại.');
       const data=await body(req);
@@ -594,3 +608,4 @@ export function createAuth({ store, adminEmail, adminPassword, secureCookie=true
   }
   return { handle, requireAdmin, requireTeacher, sameOrigin, userFor };
 }
+

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { firestoreStore, firestoreStoreWithFallback } from './auth-server.mjs';
+import { createAuth, firestoreStore, firestoreStoreWithFallback } from './auth-server.mjs';
 
 function storeWith(status, message) {
   return firestoreStore('test-project', 'test-db', async url =>
@@ -70,3 +70,76 @@ test('quota exhaustion is not retried and pauses subsequent requests without acc
   assert.deepEqual(await store.get('cham_users','owner'),{role:'admin'});
   assert.equal(calls,2);
 });
+
+test('a sustained quota failure increases cooldown, caps it, and recovers after a successful request', async t => {
+  let now=1000000; t.mock.method(Date,'now',()=>now);
+  let calls=0, available=false;
+  const store=firestoreStoreWithFallback('test-project',['test-db','different-db'],async url=>{
+    if(url.startsWith('http://metadata.'))return Response.json({access_token:'test-token',expires_in:3600});
+    assert.match(url,/databases\/test-db\//,'Quota must never switch databases');
+    calls++;
+    return available ? Response.json({fields:{payload:{stringValue:'{"role":"admin"}'}}}) :
+      Response.json({error:{status:'RESOURCE_EXHAUSTED',message:'Quota exceeded'}},{status:429});
+  });
+  for(const [index,seconds] of [60,120,240,300,300].entries()) {
+    await assert.rejects(store.get('cham_users','owner'),{status:503,storageCode:'RESOURCE_EXHAUSTED',retryAfterSeconds:seconds});
+    await assert.rejects(store.list('cham_classes'),{status:503,storageCode:'RESOURCE_EXHAUSTED',retryAfterSeconds:seconds});
+    await assert.rejects(store.put('cham_student_sync','student',{}),{status:503,storageCode:'RESOURCE_EXHAUSTED'});
+    assert.equal(calls,index+1);
+    now+=seconds*1000;
+  }
+  available=true;
+  assert.deepEqual(await store.get('cham_users','owner'),{role:'admin'});
+  available=false;
+  await assert.rejects(store.get('cham_users','owner'),{status:503,retryAfterSeconds:60});
+  assert.equal(calls,7);
+});
+
+test('parallel exhaustion responses share one cooldown and an earlier success cannot cancel it', async t => {
+  let now=1000000;t.mock.method(Date,'now',()=>now);
+  const pending=[];
+  const store=firestoreStore('test-project','test-db',async url=>{
+    if(url.startsWith('http://metadata.'))return Response.json({access_token:'test-token',expires_in:3600});
+    return new Promise(resolve=>pending.push(resolve));
+  });
+  const first=store.get('cham_users','one');
+  const second=store.get('cham_users','two');
+  const third=store.get('cham_users','three');
+  while(pending.length<3)await new Promise(resolve=>setImmediate(resolve));
+  const exhausted=()=>Response.json({error:{status:'RESOURCE_EXHAUSTED',message:'Quota exceeded'}},{status:429});
+  pending[0](exhausted());
+  await assert.rejects(first,{status:503,retryAfterSeconds:60});
+  now+=1000;
+  pending[1](exhausted());
+  await assert.rejects(second,{status:503,retryAfterSeconds:59});
+  pending[2](Response.json({fields:{payload:{stringValue:'{}'}}}));
+  await third;
+  await assert.rejects(store.get('cham_users','four'),{status:503,retryAfterSeconds:59});
+  assert.equal(pending.length,3);
+});
+
+test('anonymous protected requests never touch storage even on cold start or during exhaustion', async ()=>{
+  let io=0;
+  const unavailable=async()=>{io++;throw Object.assign(Error('Quota exceeded'),{status:503,storageCode:'RESOURCE_EXHAUSTED'});};
+  const auth=createAuth({store:{get:unavailable,put:unavailable,list:unavailable,remove:unavailable},adminEmail:'owner@example.com',adminPassword:'test-owner-password',secureCookie:false});
+  const invoke=(pathname,method='GET',cookie='',data={})=>auth.handle(
+    {method,url:pathname,headers:{host:'localhost',origin:'http://localhost','content-type':'application/json',cookie}},
+    {setHeader(){}},pathname,async()=>data,(_res,status,body)=>{assert.ok([200,404].includes(status));return body;});
+  for(const [path,method] of [
+    ['/api/teacher/proposals','GET'],['/api/teacher/proposals','POST'],['/api/teacher/proposals','PUT'],
+    ['/api/teacher/implementations','GET'],['/api/teacher/implementations','POST'],
+    ['/api/teacher/classes','GET'],['/api/teacher/classes','PUT'],['/api/teacher/progress','GET'],['/api/teacher/progress','POST'],
+    ['/api/teacher/workspace','GET'],['/api/teacher/workspace','PUT'],['/api/admin/users','GET'],['/api/admin/users','PUT'],
+    ['/api/auth/password','POST'],['/api/auth/google','POST'],['/api/auth/login','POST'],
+  ]) {
+    await assert.rejects(invoke(path,method),{status:401});
+    await assert.rejects(invoke(path,method,'cham_session=invalid'),{status:401});
+  }
+  await invoke('/api/auth/session');
+  await invoke('/api/auth/logout','POST');
+  await invoke('/api/auth/nonexistent');
+  assert.equal(io,0,'No bootstrap, account lookup or collection scan without a valid cookie');
+  await assert.rejects(invoke('/api/teacher/proposals','GET','cham_session='+'a'.repeat(64)),{status:503,storageCode:'RESOURCE_EXHAUSTED'});
+  assert.equal(io,1,'A real-format session must still verify storage; do not hide Firestore outages');
+});
+

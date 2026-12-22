@@ -3,6 +3,7 @@ import { getGradeOneStationGuide } from '../data/grade1AssistantNavigation';
 import { GRADE_ONE_EXTENSION } from '../data/grade1AssistantExtension';
 import { GRADE_ONE_ASSISTANT, getGradeOneQuestions } from '../data/grade1Assistant';
 import {splitAssistantSentences} from './AssistantSentenceSplitter';
+import {answerDiscoveryKnowledge,buildDiscoveryCommunicationGuide} from './DiscoveryAssistant';
 import {handleLearningRequest,adaptLearningResult,detectLearningTask,type LearningTask,type PracticeQuestion} from './AssistantLearningEngine';
 import knowledge from '../data/assistantKnowledge.json';
 import guides from '../data/assistantStationGuides.json';
@@ -573,6 +574,9 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
     }
     return retrieveSingleAnswer(query,context);
   }
+  // Explicit communication coaching is always below safety and challenge gates.
+  const communication=buildDiscoveryCommunicationGuide(query,context);
+  if(communication)return makeResult(communication.layer,normalizeDanangDialect(query),communication.answer,communication.confidence,communication);
   if (gradeOne) {
     const cards = GRADE_ONE_ASSISTANT.filter(card => !context.station || card.stationId === context.station.id);
     for (const card of cards) {
@@ -654,6 +658,10 @@ export function retrieveDanangAssistantAnswer(rawQuery:string, context:Assistant
   if (reviewed) return makeResult('common', normalizeDanangDialect(query), reviewed.answer, 'high', {
     sources: reviewed.sources, topic: reviewed.topic,
   });
+  // Preserve reviewed local facts and grade-one authored answers above this bridge.
+  // The discovery bank is used by its exact question/name, not by fuzzy guesswork.
+  const discovery=answerDiscoveryKnowledge(query,context);
+  if(discovery)return makeResult(discovery.layer,normalizeDanangDialect(query),discovery.answer,discovery.confidence,discovery);
   const learning=handleLearningRequest(query,context);
   const result = learning ?? adaptLearningResult(retrieveLegacyAnswer(query,context),query,context);
   if (!gradeOne || result.found || result.pendingTask) return result;

@@ -35,7 +35,8 @@ test('recovery snapshot contains the current assistant module contract and isola
    'src/features/teacher/TeacherAssistantLessonPanel.tsx': '1dcc9624dcff8ecd5496531ae90007e689bacfb2bf999a1d51352b4cc3b54df3',
    'src/services/AssistantLearningEngine.ts': '7824f16074a42f9584901ab001f7cacc67890a707a75de154c0b56031f635e6a',
    'src/App.tsx': '46adbf68cdf94a96c8efb4f14c634461c2bcec89872556650cc8864829f2f1b8',
-   'src/components/common/DanangAssistantChat.tsx': 'f5269e93205d5ac09cca19c7b2d1d215ce1c85e7b53d43d6cc5ad69340358ddb',
+   // Đợt 3 candidate: exact hash of the reviewed chat patch (stage guard and guided practice).
+   'src/components/common/DanangAssistantChat.tsx': '68cbb63d67f940ce67e243567163c40f96832ab515a5c2ca0e7a1512a7ac6e73',
    'src/data/assistantLearningProfiles.json': 'cb1c9229ae2fb7eb1881d249dc10df203fabfe5ac6ab77fd22c81b646201f920',
    'src/utils/assistantPosition.ts': '3ca568981112ae255ae68e3303ee8f3b13cd07d1860a31a7579cae8c36e8e11b',
    'src/features/teacher/GddpTeacherLookup.tsx': '1dbd6aaec7d57123218c231ad74f0f007e331e94adf089077458b7d2091db945',

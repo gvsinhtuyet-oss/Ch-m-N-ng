@@ -1,4 +1,5 @@
-import {shelves,pictures,photoNotes} from './quickNames';
+import {shelves,pictures,photoNotes,streamRefs,streamSources} from './quickNames';
+import {galleryReferences,galleryPhotoCredits} from './galleryKnowledge';
 import {questionsFor,sourceLabel,sources} from './knowledge';
 import React, {useEffect, useRef, useState} from 'react';
 import {ALL_25_STATIONS} from '../../data/allStations';
@@ -123,7 +124,7 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
         </>}
         {page===4 && <QuickGallery id={id} group={group} photo={photo}
           switchGroup={i=>{stop();setGroup(i);setPhoto('');}}
-          pick={name=>{setPhoto(name);read(name);}}/>}
+          pick={name=>{setPhoto(name);read(name);}} speak={read}/>}
         {page===3 && card && <QuestionCard card={card} index={index} total={deck.length} choose={next=>{
           audioService.stopNarration(); setReading(false); notify(''); choose(next);
         }}/>}
@@ -165,9 +166,16 @@ export function QuestionCard({card,index,total,choose}:{
             <summary style={{cursor:'pointer'}}>Nguồn tham khảo</summary>
             <p>{sourceLabel(card.ref)}</p>
             {card.ref.split(',').filter(code=>sources[code]).map(code=>
-              <small key={code} style={{display:'block',overflowWrap:'anywhere'}}>{code} · {sources[code]}</small>)}
+              <SourceLink key={code} href={sources[code]}>Đọc nguồn {code} · {new URL(sources[code]).hostname}</SourceLink>)}
           </details>
         </article>;
+}
+
+function SourceLink({href,children}:{href:string;children:React.ReactNode}) {
+  return <a href={href} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer"
+    style={{display:'flex',alignItems:'center',minHeight:44,padding:'4px 0',fontWeight:700,textDecoration:'underline',overflowWrap:'anywhere'}}>
+    <span>{children} ↗</span>
+  </a>;
 }
 
 export const online:Record<string,{url:string;source:string;author:string;license:string}>={
@@ -317,18 +325,20 @@ export const sourcePages:Record<string,string>={
   "Trà Nam": "https://baodanang.vn/phat-trien-vung-sam-va-duoc-lieu-quang-nam-huong-den-san-pham-hang-hoa-3025727.html",
   "Trà Tập": "https://baodanang.vn/khao-sat-doi-song-dong-bao-dan-toc-thieu-so-tai-xa-tra-tap-3300492.html"
 };
-export function QuickGallery({id,group,photo,switchGroup,pick}:{
-  id:string;group:number;photo:string;switchGroup:(i:number)=>void;pick:(name:string)=>void
+export function QuickGallery({id,group,photo,switchGroup,pick,speak}:{
+  id:string;group:number;photo:string;switchGroup:(i:number)=>void;pick:(name:string)=>void;speak?:(text:string)=>void
 }) {
   const groups=shelves[id];
   const external=online[photo];
   const pageUrl=sourcePages[photo];
+  const reference=galleryReferences[photo];
+  const credit=galleryPhotoCredits[pictures[photo]];
+  const itemIndex=groups[group][1].indexOf(photo);
+  const streamRef=id==='g1-station-3' && itemIndex>=0 ? streamRefs[group]?.[itemIndex] : undefined;
   const focusPhoto=useRef<HTMLDivElement>(null);
   useEffect(()=>{
-    if(photo && (pictures[photo]||external||pageUrl)){
-      focusPhoto.current?.scrollIntoView({block:'nearest'});
-    }
-  },[photo,external,pageUrl]);
+    if(photo) focusPhoto.current?.scrollIntoView({block:'nearest'});
+  },[photo]);
   return <>
     {groups.length>1 && <div style={{display:'flex',gap:6,flexWrap:'wrap',paddingBottom:8}}>
       {groups.map(([title],i)=><button type="button" key={title} aria-pressed={i===group}
@@ -337,12 +347,21 @@ export function QuickGallery({id,group,photo,switchGroup,pick}:{
     </div>}
     <p style={{fontSize:14}}>Chạm vào tên để nghe đọc. {group+1}/{groups.length}</p>
     <div ref={focusPhoto} style={{scrollMarginTop:60}}>
+    {reference && <article aria-label={'Kiến thức về '+photo} style={{background:'#e0f6fa',padding:12,borderRadius:16,marginBottom:8}}>
+      <strong>{photo}</strong>
+      <p>{reference[0]}</p>
+      {speak && <button type="button" onClick={()=>speak(reference[0])}
+        style={{minHeight:44,color:'#075e75',fontWeight:700}}>🔊 Nghe kiến thức</button>}
+      <p style={{fontSize:14}}>Chưa có ảnh riêng được đối chiếu. Em có thể đọc tư liệu cùng thầy cô hoặc ba mẹ.</p>
+      <details style={{fontSize:14}}>
+        <summary style={{cursor:'pointer',padding:'10px 0'}}>Nguồn kiến thức</summary>
+        <SourceLink href={reference[2]}>{reference[1]}</SourceLink>
+      </details>
+    </article>}
     {pageUrl && <aside style={{background:'#e0f6fa',padding:12,borderRadius:16}}>
       <strong>{photo}</strong>
-      <p>Em cùng thầy cô hoặc ba mẹ xem ảnh tại trang nguồn nhé!</p>
-      <a href={pageUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" style={{display:'inline-block',padding:'10px 0',fontWeight:700,textDecoration:'underline'}}>
-        Xem bài có ảnh tại {new URL(pageUrl).hostname} ↗
-      </a>
+      <p>Em cùng thầy cô hoặc ba mẹ đọc tư liệu tại trang nguồn nhé! Ảnh trong bài có thể là ảnh bối cảnh.</p>
+      <SourceLink href={pageUrl}>Xem tư liệu tại {new URL(pageUrl).hostname}</SourceLink>
     </aside>}
     {external && <figure>
       <LearningImage key={photo} src={external.url} referrerPolicy="no-referrer" honestFallback alt={photo} style={{width:'100%',height:'27vh',objectFit:'contain'}}/>
@@ -351,16 +370,32 @@ export function QuickGallery({id,group,photo,switchGroup,pick}:{
     {photo && pictures[photo] && <figure>
       <LearningImage key={photo} src={pictures[photo]} honestFallback alt={photo}
         style={{width:'100%',height:'28vh',objectFit:'contain'}}/>
-      <figcaption style={{textAlign:'center',fontWeight:700}}>{photoNotes[photo]||photo}
-        {photo==='Thọ Quang' && <small style={{display:'block'}}>commons.wikimedia.org/wiki/File:2024-11-30_Da_Nang%2C_Tho_Quang_Beach.jpg · creativecommons.org/licenses/by/4.0/</small>}
-      </figcaption>
+      <figcaption style={{textAlign:'center',fontWeight:700,overflowWrap:'anywhere'}}>{credit?.caption||photoNotes[photo]||photo}</figcaption>
+      <details style={{fontSize:14,overflowWrap:'anywhere'}}>
+        <summary style={{cursor:'pointer',padding:'10px 0'}}>Nguồn ảnh</summary>
+        {credit ? <>
+          {credit.author && <p>Ghi công theo hồ sơ: {credit.author}</p>}
+          {credit.credit && <p>{credit.credit}</p>}
+          {credit.sourceUrl && <SourceLink href={credit.sourceUrl}>Trang nguồn ảnh</SourceLink>}
+          {credit.license && <p>Quyền sử dụng: {credit.license}</p>}
+          {credit.licenseUrl && <SourceLink href={credit.licenseUrl}>Điều khoản giấy phép</SourceLink>}
+          {credit.changes && <p style={{fontSize:12}}>Xử lý ảnh: {credit.changes}</p>}
+          {credit.reviewNeeded && <p>Chưa xác nhận được nguồn ảnh gốc; không dùng ảnh này làm minh chứng nguồn độc lập.</p>}
+        </> : <p>{photoNotes[photo]||'Chưa có hồ sơ nguồn ảnh chi tiết.'}</p>}
+      </details>
     </figure>}
+    {!reference && streamRef!==undefined && <details style={{fontSize:14}}>
+      <summary style={{cursor:'pointer',padding:'10px 0'}}>Nguồn tên địa danh</summary>
+      {typeof streamRef==='number' && streamSources[streamRef] ?
+        <SourceLink href={streamSources[streamRef]}>Tư liệu địa danh · {new URL(streamSources[streamRef]).hostname}</SourceLink> :
+        <p>{sourceLabel(String(streamRef))}</p>}
+    </details>}
     </div>
     {([1,2,3,4] as const).map(withImage=>{
       const items=groups[group][1].filter(name=>(pictures[name]?1:online[name]?2:sourcePages[name]?3:4)===withImage);
       if(!items.length)return null;
       return <React.Fragment key={String(withImage)}>
-      <h3 style={{marginTop:12,fontWeight:800}}>{withImage===1?'Góc ảnh':withImage===2?'Chạm để xem ảnh trực tuyến':withImage===3?'Xem ảnh cùng người lớn':'Nghe và gọi tên'}</h3>
+      <h3 style={{marginTop:12,fontWeight:800}}>{withImage===1?'Góc ảnh':withImage===2?'Chạm để xem ảnh trực tuyến':withImage===3?'Đọc tư liệu cùng người lớn':'Tìm hiểu và nghe tên'}</h3>
     <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(126px,100%),1fr))',gap:8,marginTop:8}}>
       {items.map(name=><button type="button" key={name} aria-pressed={photo===name}
         onClick={()=>pick(name)} style={{background:photo===name?'#d4f3fa':'white',border:'1px solid #9ecdd7',minHeight:48,

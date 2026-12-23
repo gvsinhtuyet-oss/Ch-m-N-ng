@@ -1,0 +1,2163 @@
+{
+  "g1-station-1": {
+    "title": "Quê hương em",
+    "grade": 1,
+    "cards": [
+      {
+        "id": "g1-station-1-1",
+        "title": "Cầu Sông Hàn",
+        "lead": "Các em hãy nhìn cây cầu nối hai bờ sông Hàn! Mỗi ngày, những dòng người qua lại trên cầu, cùng làm nên nhịp sống của thành phố. Nơi em sống có cây cầu nào không?",
+        "prompt": "Kể tên một cây cầu em biết.",
+        "photo": {
+          "src": "/learning/grade1/media/han-river-bridge.webp",
+          "caption": "Cầu Sông Hàn, Đà Nẵng, ảnh năm 2018; cảnh tham khảo để em liên hệ nơi mình sống.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Han_River_Bridge.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "367985161b1ee852680e2968ae0f5850bf8d5f0cb1ca7e56fdc5c28759e00912"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-1-2",
+        "title": "Cầu Rồng",
+        "lead": "Nhìn đầu rồng ở phía cuối cây cầu, em thấy có điều gì đặc biệt? Hình dáng cây cầu khiến thành phố bên sông Hàn có thêm một dấu ấn dễ nhớ.",
+        "prompt": "Em hãy miêu tả đầu rồng trong ảnh.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/cau-rong.webp",
+          "caption": "Đầu rồng trên cầu Rồng ở Đà Nẵng, ảnh 29/07/2018.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge_Da_Nang_2.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "1b4f430706249bc2e18c24814c3a2907b539bc14ca6cf6e1edf36b71d8924322"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-1-3",
+        "title": "Cầu Trần Thị Lý",
+        "lead": "Hãy quan sát những sợi dây trên cầu và mặt sông phía dưới. Cầu nối các khu phố, giúp mọi người đi lại và đến trường thuận tiện hơn.",
+        "prompt": "Em đi qua cầu bằng phương tiện gì cùng người lớn?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/cau-tran-thi-ly.webp",
+          "caption": "Cầu Trần Thị Lý nhìn từ cầu Rồng qua mặt sông Hàn, 29/07/2018.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tran_Thi_Ly_Bridge.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "3bf26f7672d2be0f6e5463c7ab1e877da5c161c86b107ef3878c100f9688cbe8"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-1-4",
+        "title": "Công viên quê em",
+        "lead": "Một công viên nhỏ cũng là nơi lưu giữ nhiều kỉ niệm. Buổi sáng, mọi người có thể tập thể dục, trò chuyện và ngắm cây xanh.",
+        "prompt": "Em làm gì để giữ công viên sạch?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-1-5",
+        "title": "Chợ quê và chợ phố",
+        "lead": "Hãy tưởng tượng em cùng người thân đi chợ. Những quầy rau, cá, bánh và tiếng chào hỏi tạo nên nét gần gũi của nơi mình sống.",
+        "prompt": "Em từng đi chợ cùng ai?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g1-station-4": {
+    "title": "Thành Điện Hải",
+    "grade": 1,
+    "cards": [
+      {
+        "id": "g1-station-4-1",
+        "title": "Thành Điện Hải",
+        "lead": "Mời các em dừng chân trước cửa thành cổ. Những bức tường gạch còn lưu lại giúp chúng ta hình dung một di tích lịch sử của quê hương.",
+        "prompt": "Em nhận ra vật liệu nào trên cửa thành?",
+        "photo": {
+          "src": "/learning/grade1/media/dien-hai-gate.webp",
+          "caption": "Cửa Đông Thành Điện Hải theo chú thích nguồn ảnh, năm 2024.",
+          "author": "Botminh24",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
+        },
+        "sourceUrl": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/thanh-dien-hai-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g1-station-4-2",
+        "title": "Tường thành và hào nước",
+        "lead": "Nhìn mặt nước và bức tường gạch bên cạnh, em thử hình dung ngôi thành xưa. Hào bao quanh thành góp phần bảo vệ thành.",
+        "prompt": "Em chỉ đâu là tường, đâu là hào.",
+        "photo": {
+          "src": "/learning/grade1/media/dien-hai-moat.webp",
+          "caption": "Tường và hào Thành Điện Hải. Ảnh tư liệu năm 2024.",
+          "author": "Botminh24",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_Moat_1.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "0d4840efcf7c52936b1ec3177ec792811a337266055acab95ffc2354c975a474"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-4-3",
+        "title": "Dấu ấn kiến trúc",
+        "lead": "Nếu nhìn từ trên cao, em sẽ hiểu rõ hơn hình dáng gần vuông của Thành Điện Hải. Những góc thành và tường gạch là dấu tích kiến trúc đáng tìm hiểu.",
+        "prompt": "Em thử vẽ hình dáng ngôi thành.",
+        "photo": null,
+        "sourceUrl": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/thanh-dien-hai-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g1-station-4-4",
+        "title": "Nguyễn Tri Phương",
+        "lead": "Bức tượng nhắc ta nhớ về một danh tướng gắn với câu chuyện giữ gìn quê hương. Mỗi lần đến thăm di tích, ta có thể dành một phút tưởng nhớ người đi trước.",
+        "prompt": "Em sẽ nói lời cảm ơn gì với cha ông?",
+        "photo": {
+          "src": "/learning/grade1/media/nguyen-tri-phuong.webp",
+          "caption": "Tượng Nguyễn Tri Phương tại Thành Điện Hải, ảnh tư liệu năm 2015; không phải ảnh chân dung sống.",
+          "author": "Vuong Tri Binh",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Nguyen_Tri_Phuong_in_Da_Nang_in_2015.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "03fa2ac41c16ed74f64d20c5e7601dd360bbb5f5cb41a963c056299b9eb549a3"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-4-5",
+        "title": "Gìn giữ di tích",
+        "lead": "Hôm nay, người lớn chăm sóc và bảo tồn những dấu tích xưa để các thế hệ sau còn được tìm hiểu. Khi tham quan, chúng mình cũng góp một phần nhỏ bằng việc không trèo lên tường và không viết vẽ.",
+        "prompt": "Em nhắc bạn giữ gìn di tích thế nào?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g1-station-2": {
+    "title": "Trò chơi dân gian",
+    "grade": 1,
+    "cards": [
+      {
+        "id": "g1-station-2-1",
+        "title": "Ô ăn quan",
+        "lead": "Những viên sỏi nhỏ và các ô trên mặt đất có thể trở thành một trò chơi rất vui. Người chơi cần kiên nhẫn, đếm và suy nghĩ trước lượt đi.",
+        "prompt": "Em thử đếm số ô cùng cô.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-2-2",
+        "title": "Kéo co",
+        "lead": "Hai đội cùng nắm dây, phối hợp theo hiệu lệnh. Trò chơi vui nhất khi cả đội đoàn kết và chơi đúng luật.",
+        "prompt": "Làm gì để mọi bạn cùng vui?",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/240-van-dong-vien-du-giai-keo-co-dai-hoi-the-duc-the-thao-thanh-pho-da-nang-3335813.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g1-station-2-3",
+        "title": "Nhảy bao bố",
+        "lead": "Hai chân ở trong bao, người chơi nhảy từng bước về đích trong khu vực an toàn. Tiếng cổ vũ khiến sân chơi thêm rộn rã.",
+        "prompt": "Em sẽ cổ vũ bạn thế nào?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-2-4",
+        "title": "Rồng rắn lên mây",
+        "lead": "Một hàng bạn nối đuôi nhau, cùng đọc lời đồng dao và di chuyển theo người dẫn đầu. Trò chơi giúp các bạn phối hợp với nhau.",
+        "prompt": "Em có thể đọc một câu đồng dao không?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-2-5",
+        "title": "Bài chòi",
+        "lead": "Ở Hội An, hình ảnh một buổi chơi bài chòi gợi lên không khí sinh hoạt cộng đồng. Người chơi nghe lời hô hát và cùng theo dõi cuộc chơi.",
+        "prompt": "Em thấy người chơi và người xem đang làm gì?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/bai-choi.webp",
+          "caption": "Một buổi chơi bài chòi tại Hội An, 08/05/2012.",
+          "author": "LÊ TẤN LỘC",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "5a13db7e02dfb8b08895ce0ed864ac8d519bb30bcf032ff7f61c2d29eafbcb49"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g1-station-3": {
+    "title": "Những dòng suối ở thành phố Đà Nẵng",
+    "grade": 1,
+    "cards": [
+      {
+        "id": "g1-station-3-1",
+        "title": "Suối Tiên",
+        "lead": "Hãy tưởng tượng tiếng nước róc rách giữa cây rừng. Suối Tiên là điểm bắt đầu để chúng ta quan sát dòng nước nhỏ, đá và cây cối ven bờ.",
+        "prompt": "Em nghe thấy âm thanh gì khi nghĩ đến suối?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-3-2",
+        "title": "Suối Hoa",
+        "lead": "Ở vùng Hòa Vang, Suối Hoa gợi ra cảnh ghềnh nước và những mảng cây xanh. Quan sát dòng nước, em hãy nhớ rằng cần giữ sạch và chỉ đến nơi an toàn cùng người lớn.",
+        "prompt": "Em sẽ làm gì với rác khi đi dã ngoại?",
+        "photo": null,
+        "sourceUrl": "https://hoavang.danang.gov.vn/vi/w/khu-sinh-thai-suoi-hoa-53050",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g1-station-3-3",
+        "title": "Suối Lương",
+        "lead": "Mời em tìm tên Suối Lương trong bài học, rồi hình dung dòng nước giữa cảnh núi cây. Mỗi dòng suối có cảnh vật riêng.",
+        "prompt": "Em kể hai thứ thường thấy bên suối.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-3-4",
+        "title": "Suối Mơ – Hà Nha",
+        "lead": "Tên Suối Mơ cũng xuất hiện ở Hà Nha. Khi nghe tên giống nhau, mình cần tìm hiểu thêm địa phương để không nhầm nơi này với nơi khác.",
+        "prompt": "Em thử nhắc lại tên địa phương.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-3-5",
+        "title": "Suối Mơ – Bà Nà",
+        "lead": "Một địa danh khác cùng tên Suối Mơ gắn với Bà Nà. Qua bài học, em có thể phân biệt hai nơi bằng tên địa phương đi kèm.",
+        "prompt": "Hai suối cùng tên có phải cùng một nơi không?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-3-6",
+        "title": "Suối Nà Nghệ",
+        "lead": "Một dòng suối vùng núi được giới thiệu trong tư liệu địa phương. Hãy tưởng tượng nước chảy qua đá và nhớ không tự ý xuống dòng suối.",
+        "prompt": "Vì sao mình cần đi cùng người lớn?",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/la-lam-ho-giang-thom-suoi-na-nghe-3305710.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g1-station-3-7",
+        "title": "Suối khoáng nóng Núi Thần Tài",
+        "lead": "Em đã nghe đến suối nước nóng chưa? Hình ảnh này là một góc công viên suối khoáng nóng, không phải ảnh mọi dòng suối tự nhiên.",
+        "prompt": "Suối nóng khác suối thường ở điểm nào?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/nui-than-tai.webp",
+          "caption": "Một góc công viên suối khoáng nóng Núi Thần Tài, 16/03/2017.",
+          "author": "Linhvvn",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "5253c0ea1f39dcc73ac010876c14c6e43894eff4e973182370a7918bc336b0f8"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-3-8",
+        "title": "Thác Grăng",
+        "lead": "Nước đổ từ nơi cao xuống thấp tạo nên cảnh thác. Hãy thử dùng tay chỉ hướng nước chảy trong hình dung của em.",
+        "prompt": "Nước chảy lên hay xuống?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-3-9",
+        "title": "Thác Ồ Ồ",
+        "lead": "Thác Ồ Ồ gắn với cảnh suối và đá vùng trung du. Tên thác khiến em liên tưởng đến tiếng nước đổ như thế nào?",
+        "prompt": "Em thử bắt chước tiếng thác.",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/thac-o-o-thanh-am-giua-trung-du-xu-tien",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g1-station-3-10",
+        "title": "Hố Giang Thơm",
+        "lead": "Trong tư liệu về thiên nhiên địa phương, Hố Giang Thơm có dòng nước và ghềnh thác. Ta tìm hiểu qua ảnh và không tự đến khu vực nguy hiểm.",
+        "prompt": "Nêu một cách giữ an toàn bên thác.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-3-11",
+        "title": "Thác Tiên",
+        "lead": "Hãy nhìn dòng thác bên cây cầu tại Cổng Trời Đông Giang. Nước và núi rừng tạo nên cảnh quan khác với biển mà em từng học.",
+        "prompt": "Em mô tả dòng nước trong ảnh.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/thac-tien.webp",
+          "caption": "Thác Tiên và cầu tại khu du lịch Cổng Trời Đông Giang, ảnh 23/04/2022.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "5e03f16ce85ed4bd89c4171b8d9ff00a708a69fe5a779dea2155a7bcc7aa8614"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-3-12",
+        "title": "Thác Trứng Rồng",
+        "lead": "Dừng chân trên trang ảnh, em có thể quan sát nước đổ qua đá ở Cổng Trời Đông Giang. Cảnh đẹp này cần được giữ sạch.",
+        "prompt": "Em nhận ra những màu nào trong ảnh?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/thac-trung-rong.webp",
+          "caption": "Thác Trứng Rồng tại Cổng Trời Đông Giang, ảnh 03/06/2022; không dùng ảnh để đánh giá an toàn dưới nước.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "ce516df798ae4f47c275dff1f68a64abd82e2f7849f2d74b2e46fae444695673"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g1-station-5": {
+    "title": "Món ăn truyền thống",
+    "grade": 1,
+    "cards": [
+      {
+        "id": "g1-station-5-1",
+        "title": "Mì Quảng",
+        "lead": "Một tô mì Quảng có sợi mì, rau và những món ăn kèm tùy cách chế biến. Nhìn tô mì, em có nhớ bữa ăn nào cùng gia đình không?",
+        "prompt": "Em kể tên nguyên liệu em nhận ra.",
+        "photo": {
+          "src": "/learning/grade1/media/mi-quang.webp",
+          "caption": "Mì Quảng chụp tại Đà Nẵng năm 2015; một cách trình bày tham khảo, không xác nhận đủ mọi nguyên liệu trong bài.",
+          "author": "Christopher Crouzet",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%AC_Qu%E1%BA%A3ng%2C_Da_Nang%2C_Vietnam.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "531d834c2d6233d64329a1b64e180f6d12bc2c2f274b798637abaf19bc47614f"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-5-2",
+        "title": "Cao lầu Hội An",
+        "lead": "Khi nhắc tới món ăn phố cổ, cao lầu là cái tên đáng nhớ. Em có thể tìm hiểu sợi mì, rau và cách bày món ăn này cùng cô.",
+        "prompt": "Món cao lầu có điểm gì khác mì Quảng?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-5-3",
+        "title": "Cơm gà Hội An",
+        "lead": "Một đĩa cơm gà gợi nhắc hương vị của phố cổ. Mỗi gia đình, mỗi hàng quán có thể có cách nấu và bày món riêng.",
+        "prompt": "Em kể món cơm em yêu thích.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-5-4",
+        "title": "Bánh đập",
+        "lead": "Món bánh đập kết hợp các lớp bánh, tạo nên trải nghiệm thú vị khi ăn. Hãy lắng nghe cô giới thiệu cách người dân thưởng thức món bánh này.",
+        "prompt": "Em đoán vì sao món bánh có tên như vậy?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-5-5",
+        "title": "Bánh tráng Túy Loan",
+        "lead": "Từ nguyên liệu gạo, người làm bánh tráng tạo nên những tấm bánh mỏng. Để có món bánh ngon, cần bàn tay khéo léo và sự chăm chỉ.",
+        "prompt": "Em từng ăn bánh tráng với món gì?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g1-station-5-6",
+        "title": "Bánh tét",
+        "lead": "Những khoanh bánh tét trong ảnh cho em thấy lớp nếp bao quanh phần nhân. Mỗi vùng có thể có cách làm nhân và gói bánh khác nhau.",
+        "prompt": "Bánh tét gợi em nhớ dịp nào?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/banh-tet.webp",
+          "caption": "Bánh tét đã cắt khoanh, 01/04/2009; ảnh minh họa món ăn, không xác nhận nơi sản xuất tại Đà Nẵng.",
+          "author": "Ron Diggity",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_Tet.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "786d815b17fc52ecb0206793e2b95489c1e5e9ecad192ee7f4cfa90ee871cf9e"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g2-station-4": {
+    "title": "Di sản văn hóa thế giới Hội An",
+    "grade": 2,
+    "cards": [
+      {
+        "id": "g2-station-4-1",
+        "title": "Chùa Cầu",
+        "lead": "Chúng ta đang đứng trước một công trình cổ kính của Hội An. Hãy nhìn mái, cây cầu và phần công trình bao quanh: nơi đây vừa là dấu ấn kiến trúc vừa gắn với câu chuyện phố cổ.",
+        "prompt": "Em thấy cây cầu này khác cầu hiện đại thế nào?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/chua-cau.jpg",
+          "caption": "Chùa Cầu, Hội An sau đợt trùng tu (ảnh 01/08/2024).",
+          "author": "Chainwit.",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_(Ch%C3%B9a_C%E1%BA%A7u)_after_renovation_-_img_03.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "28f6c2c40dd1c9d1fd379862628ba3d85817ffc45168baf4b7f06083b4efbddd"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-4-2",
+        "title": "Nhà cổ Tấn Ký",
+        "lead": "Bước vào câu chuyện nhà cổ, ta có thể tìm hiểu nếp sống và việc buôn bán của các gia đình Hội An xưa. Những chi tiết gỗ và cách sắp xếp không gian rất đáng quan sát.",
+        "prompt": "Em muốn tìm hiểu đồ vật nào trong nhà cổ?",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/kien-truc/nha-co-tan-ky",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g2-station-4-3",
+        "title": "Hội quán Phúc Kiến",
+        "lead": "Một hội quán là nơi gắn với đời sống cộng đồng và tín ngưỡng. Tìm hiểu tên gọi, kiến trúc và trang trí giúp em thấy Hội An có nhiều dấu ấn văn hóa.",
+        "prompt": "Em quan sát hoa văn nào khi xem tư liệu?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-4-4",
+        "title": "Đèn lồng Hội An",
+        "lead": "Khi phố lên đèn, nhiều chiếc đèn lồng đủ màu làm con phố thêm lung linh. Sản phẩm này gợi nhớ sự khéo léo của những người thợ.",
+        "prompt": "Em thiết kế một chiếc đèn bằng giấy thế nào?",
+        "photo": {
+          "src": "/learning/discovery/guided/den-long-hoi-an.webp",
+          "caption": "Đèn lồng đỏ tại Hội An, 17/02/2018.",
+          "author": "Lishuilynn",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoi_An_lanterns.jpg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "b8f1d30914224c4116fcc24e4b60d31ce3cf27db332cc30b4df5e18ef3e399ce"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-4-5",
+        "title": "Làng mộc Kim Bồng",
+        "lead": "Những người thợ mộc biến gỗ thành các đồ dùng và chi tiết trang trí. Khi nhìn một sản phẩm, hãy nhớ đến công sức đục, chạm và hoàn thiện của họ.",
+        "prompt": "Em kể tên hai đồ vật bằng gỗ.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-4-6",
+        "title": "Bài chòi",
+        "lead": "Buổi chơi bài chòi ở Hội An cho em thấy di sản không chỉ nằm trong những ngôi nhà cổ. Nó còn sống trong câu hát, cuộc chơi và sinh hoạt cộng đồng.",
+        "prompt": "Em mô tả không khí trong ảnh.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/bai-choi.webp",
+          "caption": "Một buổi chơi bài chòi tại Hội An, 08/05/2012.",
+          "author": "LÊ TẤN LỘC",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "5a13db7e02dfb8b08895ce0ed864ac8d519bb30bcf032ff7f61c2d29eafbcb49"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g2-station-3": {
+    "title": "Nhà thờ Nguyễn Văn Thoại – Nhà lưu niệm Huỳnh Thúc Kháng",
+    "grade": 2,
+    "cards": [
+      {
+        "id": "g2-station-3-1",
+        "title": "Huỳnh Thúc Kháng",
+        "lead": "Hãy nhìn chân dung cụ Huỳnh Thúc Kháng, một người con xứ Quảng. Tìm hiểu cuộc đời và tấm gương hiếu học giúp chúng ta biết trân trọng người đi trước.",
+        "prompt": "Em học được điều gì từ tấm gương ấy?",
+        "photo": {
+          "src": "/learning/grade3/photos/huynh-thuc-khang.webp",
+          "caption": "Chân dung Huỳnh Thúc Kháng năm 1937; không phải ảnh Nhà lưu niệm.",
+          "author": "Không rõ người chụp",
+          "license": "Phạm vi công cộng (theo hồ sơ)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Vietnam",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mr_Hu%E1%BB%B3nh_Th%C3%BAc_Kh%C3%A1ng.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "f3494c48e23343c4411688d48fa04eed7424f05e7ea77898d3d891633a2a90de"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-3-2",
+        "title": "Nguyễn Văn Thoại",
+        "lead": "Nguyễn Văn Thoại, còn gọi là Thoại Ngọc Hầu, là danh nhân được tìm hiểu qua bài học. Câu chuyện về đóng góp của ông ở vùng Nam Bộ cho ta thấy người quê hương có thể góp sức ở nhiều miền đất nước.",
+        "prompt": "Em kể một cách mình có thể giúp cộng đồng.",
+        "photo": null,
+        "sourceUrl": "https://anhai.danang.gov.vn/chi-tiet-tin/group/119/nid/2214/ky-niem-197-nam-ngay-mat-danh-than-thoai-ngoc-hau--nguyen-van-thoai-1829-2-26--phuong-an-hai-tu-bo-sua-chua-nha-tho-tien-hien-lang-an-hai-va-thoai-ngoc-hau",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g2-station-3-3",
+        "title": "Kênh Thoại Hà",
+        "lead": "Một trong những dấu ấn gắn với Thoại Ngọc Hầu là kênh Thoại Hà. Hãy cùng cô tìm hiểu vì sao đường nước lại có ý nghĩa đối với việc đi lại và sinh hoạt của người dân.",
+        "prompt": "Kênh đào có thể giúp người dân làm những việc gì?",
+        "photo": null,
+        "sourceUrl": "https://anhai.danang.gov.vn/chi-tiet-tin/group/119/nid/2214/ky-niem-197-nam-ngay-mat-danh-than-thoai-ngoc-hau--nguyen-van-thoai-1829-2-26--phuong-an-hai-tu-bo-sua-chua-nha-tho-tien-hien-lang-an-hai-va-thoai-ngoc-hau",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g2-station-3-4",
+        "title": "Nhà lưu niệm",
+        "lead": "Khi thăm một nhà lưu niệm, chúng ta gặp ảnh, tài liệu và câu chuyện về một người đáng kính. Hãy đọc chú thích để biết đâu là chân dung, đâu là hiện vật.",
+        "prompt": "Em sẽ hỏi hướng dẫn viên điều gì?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g2-station-5": {
+    "title": "Lễ hội truyền thống ở thành phố Đà Nẵng",
+    "grade": 2,
+    "cards": [
+      {
+        "id": "g2-station-5-1",
+        "title": "Cầu ngư",
+        "lead": "Người dân ven biển tổ chức lễ Cầu ngư để bày tỏ lòng biết ơn và mong cuộc sống bình an. Tìm hiểu lễ hội cũng giúp em hiểu đời sống của những gia đình làm nghề biển.",
+        "prompt": "Em chúc gì cho các bác ngư dân?",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/en/le-hoi-cau-ngu-da-nang-2",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g2-station-5-2",
+        "title": "Lăng Ngư Ông Nam Ô",
+        "lead": "Người dân làng biển Nam Ô có nơi tưởng nhớ Cá Ông. Nhìn lăng trong ảnh, em có thể tìm hiểu thêm không gian văn hóa gắn với đời sống ngư dân; đây không phải ảnh ngày diễn ra lễ hội.",
+        "prompt": "Em cần ứng xử thế nào ở nơi trang nghiêm?",
+        "photo": {
+          "src": "/learning/discovery/guided/lang-ngu-ong.webp",
+          "caption": "Lăng Ngư Ông làng chài Nam Ô, ảnh 21/05/2025.",
+          "author": "Bánhmỳchảo",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Ng%C6%B0_%C3%94ng_Nam_%C3%94.jpg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "d12b2b60e5da21b5ab9cfaf9dcc6ccf02cab217b5c2fdbc1e9954d65b29f3c6a"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-5-3",
+        "title": "Mục Đồng",
+        "lead": "Lễ hội Mục Đồng là một nét văn hóa dân gian gắn với làng quê. Hãy cùng cô nghe câu chuyện về ngày hội và quan sát hoạt động của người dân.",
+        "prompt": "Em thích hoạt động ngày hội nào?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-5-4",
+        "title": "Cầu Bông",
+        "lead": "Ngày hội Cầu Bông gắn với mong ước tốt đẹp của người làm nông. Những hoạt động chung giúp mọi người thêm gắn bó với làng xóm.",
+        "prompt": "Em mong điều gì cho người trồng rau?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-5-5",
+        "title": "Mừng lúa mới",
+        "lead": "Khi mùa lúa đem lại niềm vui, nhiều cộng đồng có cách bày tỏ sự trân trọng công sức lao động. Hãy tìm hiểu lễ hội qua lời kể, hình ảnh và phong tục phù hợp.",
+        "prompt": "Em cảm ơn người làm ra hạt gạo thế nào?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-5-6",
+        "title": "Lễ hội đình làng Túy Loan",
+        "lead": "Đình làng là nơi gắn với sinh hoạt cộng đồng. Trong ngày hội, mọi người có thể tưởng nhớ người đi trước và cùng tham gia những hoạt động vui tươi.",
+        "prompt": "Em cần ứng xử thế nào ở nơi trang nghiêm?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-5-7",
+        "title": "Lễ hội Bà Thu Bồn",
+        "lead": "Lễ hội Bà Thu Bồn gắn với đời sống văn hóa của cư dân ven sông. Qua đó, ta thấy dòng sông không chỉ cung cấp nước mà còn góp phần tạo nên những nét văn hóa của cộng đồng.",
+        "prompt": "Em nói một điều em quý ở dòng sông.",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/en/le-hoi-truyen-thong/le-hoi-ba-thu-bon",
+        "sourceNote": "Nguồn đọc tham khảo"
+      }
+    ]
+  },
+  "g2-station-2": {
+    "title": "Cù Lao Chàm – Khu bảo tồn thiên nhiên Sơn Trà",
+    "grade": 2,
+    "cards": [
+      {
+        "id": "g2-station-2-1",
+        "title": "Cù Lao Chàm",
+        "lead": "Nhìn từ trên cao, một góc Cù Lao Chàm hiện ra giữa cây xanh, bờ biển và những mái nhà nhỏ. Bức ảnh tư liệu năm 2010 giúp ta hình dung đời sống trên quần đảo.",
+        "prompt": "Em chỉ ra một đặc điểm của đảo trong ảnh.",
+        "photo": {
+          "src": "/learning/discovery/guided/cu-lao-cham.webp",
+          "caption": "Một góc Cù Lao Chàm, ảnh năm 2010 (không xác nhận riêng bãi hoặc đảo).",
+          "author": "Lê Thy",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cu_Lao_Cham.JPG",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cu_Lao_Cham.JPG",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "93610d58d4f04bb65769d475d8f77c0253adc9a631b399eed621a913a7669f69"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-2-2",
+        "title": "Hòn Lao",
+        "lead": "Cù Lao Chàm là một quần đảo; Hòn Lao là đảo chính. Hãy hình dung những ngôi làng ven biển và vùng nước xung quanh các đảo.",
+        "prompt": "Đảo khác bán đảo như thế nào?",
+        "photo": null,
+        "sourceUrl": "https://dt.gov.vn/data/chua-hai-tang",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g2-station-2-3",
+        "title": "San hô Cù Lao Chàm",
+        "lead": "Dưới mặt biển có những sinh vật và môi trường sống rất đáng quý, trong đó có san hô. Mình ngắm nhìn, không bẻ hoặc mang san hô về.",
+        "prompt": "Vì sao cần bảo vệ sinh vật biển?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-2-4",
+        "title": "Làng chài Bãi Làng",
+        "lead": "Nơi có người dân sinh sống trên đảo, các hoạt động nghề biển gắn liền với cuộc sống hằng ngày. Hãy tìm hiểu những công việc phù hợp qua tư liệu địa phương.",
+        "prompt": "Em muốn hỏi người dân đảo điều gì?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-2-5",
+        "title": "Sơn Trà và voọc chà vá chân nâu",
+        "lead": "Rừng Sơn Trà là môi trường sống của voọc chà vá chân nâu. Khi quan sát động vật, chúng ta giữ khoảng cách, không cho ăn và không làm chúng hoảng sợ.",
+        "prompt": "Em làm gì để bảo vệ ngôi nhà của voọc?",
+        "photo": {
+          "src": "/learning/discovery/guided/vooc-son-tra.webp",
+          "caption": "Voọc chà vá chân nâu mẹ và con tại Khu bảo tồn Sơn Trà, 28/02/2025.",
+          "author": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-shanked_douc_langur_%28Pygathrix_nemaeus%29_female_and_juvenile_Son_Tra.jpg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "97f881b11151379832fe286978d55aa0ca748ae6736864fe67700f033f7e28a2"
+        },
+        "sourceUrl": "https://danangfantasticity.com/tin-tuc/tin-vui-tu-vooc-cha-va-chan-nau-tai-ban-dao-son-tra",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g2-station-2-6",
+        "title": "Rừng và biển",
+        "lead": "Cây rừng, nước biển, sinh vật và con người có mối liên hệ với nhau. Bảo vệ một môi trường sống cũng là góp phần bảo vệ các loài sinh vật.",
+        "prompt": "Em kể một việc làm bảo vệ rừng và biển.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g2-station-1": {
+    "title": "Chiếu Cẩm Nê – Chiếu Bàn Thạch",
+    "grade": 2,
+    "cards": [
+      {
+        "id": "g2-station-1-1",
+        "title": "Cẩm Nê",
+        "lead": "Mời em ghé câu chuyện của làng chiếu Cẩm Nê. Để có một tấm chiếu, người thợ cần chuẩn bị sợi, dụng cụ và dệt từng hàng ngay ngắn.",
+        "prompt": "Em thấy chiếu được dùng vào việc gì?",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/en/natural/lang-chieu-cam-ne",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g2-station-1-2",
+        "title": "Bàn Thạch",
+        "lead": "Ở làng Bàn Thạch, nghề chiếu gắn với công sức của nhiều gia đình. Tìm hiểu làng nghề giúp ta biết quý những đồ dùng vẫn gặp trong đời sống.",
+        "prompt": "Em muốn hỏi người thợ chiếu điều gì?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-1-3",
+        "title": "Sợi cói và màu sắc",
+        "lead": "Hãy quan sát trong tưởng tượng những bó cói được chuẩn bị cho việc dệt. Người thợ có thể phối các màu để tạo hoa văn trên tấm chiếu.",
+        "prompt": "Em sẽ chọn hai màu nào cho hoa văn của mình?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-1-4",
+        "title": "Khung dệt chiếu",
+        "lead": "Sợi nguyên liệu được đưa vào khung, kết hợp nhờ bàn tay khéo léo. Cô có thể cho các em mô phỏng bằng những dải giấy.",
+        "prompt": "Em thử đan giấy để làm một mẫu nhỏ.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g2-station-1-5",
+        "title": "Cẩm Kim",
+        "lead": "Cẩm Kim bên dòng Thu Bồn còn gợi nhắc những sinh hoạt làng nghề, trong đó có nghề dệt chiếu. Hãy tìm hiểu cách một nghề truyền thống gắn với đời sống ven sông.",
+        "prompt": "Em kể một điều giống nhau giữa các làng chiếu.",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/nghe-thu-cong-truyen-thong-da-nang/lang-nghe-det-chieu-tai-da-nang",
+        "sourceNote": "Nguồn đọc tham khảo"
+      }
+    ]
+  },
+  "g3-station-2": {
+    "title": "Hoàng Diệu – Phan Châu Trinh",
+    "grade": 3,
+    "cards": [
+      {
+        "id": "g3-station-2-1",
+        "title": "Hoàng Diệu",
+        "lead": "Bức chân dung tư liệu xuất bản năm 1935 đưa chúng ta về câu chuyện Hoàng Diệu. Câu chuyện về ông giúp chúng ta nhớ đến lòng yêu nước và trách nhiệm với quê hương. Hãy tìm hiểu chân dung, quê quán và nơi tưởng niệm từ nguồn tư liệu chính thức.",
+        "prompt": "Theo em, sống có trách nhiệm bắt đầu từ việc gì?",
+        "photo": {
+          "src": "/learning/discovery/guided/hoang-dieu.webp",
+          "caption": "Chân dung Hoàng Diệu trong ấn phẩm của Ngô Tất Tố, 1935; tranh tư liệu, không phải ảnh chân dung chụp trực tiếp.",
+          "author": "Tư liệu xuất bản năm 1935 (khuyết danh)",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mr_Ho%C3%A0ng_Di%E1%BB%87u,_T%E1%BB%95ng_%C4%91%E1%BB%91c_of_Ha-Noi_and_Ninh-Binh.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Mr_Ho%C3%A0ng_Di%E1%BB%87u%2C_T%E1%BB%95ng_%C4%91%E1%BB%91c_of_Ha-Noi_and_Ninh-Binh.jpg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "0a845043c13e15fc6887fed655561d7fb8704ae2d466609cdb622ea4e75b30fc"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-2-2",
+        "title": "Phan Châu Trinh",
+        "lead": "Nhìn bức chân dung tư liệu, em hãy tưởng tượng một thời mà nhiều người mong đất nước thay đổi, tiến bộ. Phan Châu Trinh đề cao việc học và tinh thần đổi mới.",
+        "prompt": "Vì sao việc học giúp quê hương phát triển?",
+        "photo": {
+          "src": "/learning/grade3/photos/phan-chau-trinh.webp",
+          "caption": "Chân dung tư liệu Phan Châu Trinh, khoảng năm 1910. Giữ nguyên ảnh gốc; không tô màu hoặc phục dựng khuôn mặt bằng AI.",
+          "author": "Không rõ người chụp",
+          "license": "Phạm vi công cộng (theo hồ sơ)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Phan_Ch%C3%A2u_Trinh_at_the_age_of_37.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phan_Ch%C3%A2u_Trinh_at_the_age_of_37.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "1be525ade8ee557774c066c604599bd1a7e25a1b7ea4e4625b9138bb9b906808"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-2-3",
+        "title": "Trần Quý Cáp",
+        "lead": "Trần Quý Cáp cùng những người đồng chí hướng gắn với phong trào Duy Tân. Đây là chân dung tư liệu có độ phân giải thấp; chúng ta giữ nguyên ảnh lịch sử.",
+        "prompt": "Em sẽ giới thiệu ông bằng một câu như thế nào?",
+        "photo": {
+          "src": "/learning/grade3/photos/tran-quy-cap.webp",
+          "caption": "Bản chân dung tư liệu Trần Quý Cáp, nguồn Cổng thông tin thành phố Đà Nẵng qua Wikimedia Commons; không phải ảnh chụp sự kiện Duy Tân. Bản gốc 263 × 350 px.",
+          "author": "Không rõ tác giả",
+          "license": "Phạm vi công cộng (theo hồ sơ)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tr%E1%BA%A7n_Qu%C3%BD_C%C3%A1p_%28%E9%99%B3%E5%AD%A3%E6%81%B0%29.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tr%E1%BA%A7n_Qu%C3%BD_C%C3%A1p_%28%E9%99%B3%E5%AD%A3%E6%81%B0%29.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "11e37361a52f8d1e0db2373c8b6f7c72c631778687d3287ad4c5dcfde4724fc2"
+        },
+        "sourceUrl": "https://baodanang.vn/khanh-thanh-nha-luu-niem-chi-si-tran-quy-cap-3342478.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-2-4",
+        "title": "Huỳnh Thúc Kháng",
+        "lead": "Chân dung cụ Huỳnh Thúc Kháng giúp ta tìm hiểu thêm một người con xứ Quảng gắn với tinh thần yêu nước và hiếu học. Hãy tìm những điểm chung của các danh nhân.",
+        "prompt": "Các danh nhân có điều gì khiến em khâm phục?",
+        "photo": {
+          "src": "/learning/grade3/photos/huynh-thuc-khang.webp",
+          "caption": "Chân dung Huỳnh Thúc Kháng năm 1937; không phải ảnh Nhà lưu niệm.",
+          "author": "Không rõ người chụp",
+          "license": "Phạm vi công cộng (theo hồ sơ)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Vietnam",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mr_Hu%E1%BB%B3nh_Th%C3%BAc_Kh%C3%A1ng.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "f3494c48e23343c4411688d48fa04eed7424f05e7ea77898d3d891633a2a90de"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g3-station-3": {
+    "title": "Cộng đồng các dân tộc ở thành phố Đà Nẵng",
+    "grade": 3,
+    "cards": [
+      {
+        "id": "g3-station-3-1",
+        "title": "Cơ Tu",
+        "lead": "Quan sát bộ trang phục phía bên phải bức ảnh bảo tàng. Màu sắc và hoa văn giúp ta tìm hiểu nét văn hóa Cơ Tu; bộ bên trái thuộc cộng đồng Ê Đê.",
+        "prompt": "Em mô tả hai chi tiết trang phục bên phải.",
+        "photo": {
+          "src": "/learning/grade3/photos/co-tu-costumes.webp",
+          "caption": "Bên phải: trang phục Cơ Tu, Quảng Nam (1980); bên trái: Ê Đê, Đắk Lắk (1970). Ảnh chụp tại Bảo tàng Phụ nữ Việt Nam, Hà Nội; không phải ảnh sinh hoạt hiện nay ở Đà Nẵng.",
+          "author": "Daderot",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costumes%2C_%28left%29_E_De%2C_Dac_Lac%2C_1970%2C_handmade_cotton_%26_natural_dyes%2C_%28right%29_Co-tu%2C_Quang_Nam%2C_1980%2C_handmade_cotton%2C_indigo%2C_beads_strung_on_weft_-_Vietnamese_Women%27s_Museum_-_Hanoi%2C_Vietnam_-_DSC04067.JPG",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "aac01d5b91cddeef63da05540fbf05e82292757abd920e0d7c4e60a0de06a8b1"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-3-2",
+        "title": "Nhà Gươl",
+        "lead": "Nhà Gươl gắn với sinh hoạt cộng đồng của người Cơ Tu. Mô hình bảo tàng giúp em quan sát hình dáng kiến trúc, không phải ảnh ngôi nhà tại một làng cụ thể.",
+        "prompt": "Em nghĩ nhà cộng đồng dùng để làm gì?",
+        "photo": {
+          "src": "/learning/grade3/photos/guol-model.webp",
+          "caption": "Ảnh mô hình nhà Gươl Cơ Tu trưng bày tại Bảo tàng Dân tộc học Việt Nam, Hà Nội. Không phải nhà Gươl chụp tại Tà Lang – Giàn Bí.",
+          "author": "Binh Giang",
+          "license": "PUBLIC_DOMAIN",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Guol_Co_Tu.png",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guol_Co_Tu.png",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "90d707f41cf26a2b6ab21aa20225b54611e22a8f3091ac9d0cdd6f2645db23ec"
+        },
+        "sourceUrl": "https://hoavang.danang.gov.vn/vi/web/hoavang/w/nha-guol-cua-dong-bao-cotu-25047",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-3-3",
+        "title": "Cây nêu người Co",
+        "lead": "Cây nêu là một đối tượng văn hóa được nhắc trong bài về người Co. Hãy tìm hiểu hình thức, ý nghĩa qua lời kể và tư liệu của chính cộng đồng.",
+        "prompt": "Vì sao cần tôn trọng phong tục của mỗi dân tộc?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-3-4",
+        "title": "Hoa văn và đồ trang sức",
+        "lead": "Vòng đồng Cơ Tu trong tư liệu bảo tàng cho ta biết thêm một hiện vật văn hóa. Đọc nhãn trưng bày giúp tránh nhầm hiện vật xưa với đồ dùng ngày nay.",
+        "prompt": "Em chú ý chi tiết nào của chiếc vòng?",
+        "photo": {
+          "src": "/learning/grade3/photos/co-tu-bracelets.webp",
+          "caption": "Vòng đồng Cơ Tu, Quảng Nam, niên đại ghi trên nhãn: 1940. Ảnh chụp hiện vật tại Bảo tàng Phụ nữ Việt Nam, Hà Nội.",
+          "author": "Daderot",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bracelets%2C_Co-tu%2C_Quang_Nam%2C_1940%2C_copper_-_Vietnamese_Women%27s_Museum_-_Hanoi%2C_Vietnam_-_DSC04044.JPG",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bracelets%2C_Co-tu%2C_Quang_Nam%2C_1940%2C_copper_-_Vietnamese_Women%27s_Museum_-_Hanoi%2C_Vietnam_-_DSC04044.JPG",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "8f6d912106c33feddf8d29b50fa700cfa9dbb40cdefaa61ab84b81d62fc8effb"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-3-5",
+        "title": "Điệu múa Tung tung – da dá",
+        "lead": "Điệu múa gắn với sinh hoạt văn hóa Cơ Tu. Khi quan sát qua tư liệu, hãy chú ý cách người tham gia phối hợp và thể hiện niềm vui cộng đồng.",
+        "prompt": "Em thể hiện sự tôn trọng khi tìm hiểu văn hóa bạn thế nào?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g3-station-1": {
+    "title": "Bãi biển Mỹ Khê – Bãi biển Bàn Than",
+    "grade": 3,
+    "cards": [
+      {
+        "id": "g3-station-1-1",
+        "title": "Mỹ Khê",
+        "lead": "Hãy nhìn dải cát dài bên hàng cây xanh và con đường ven biển trong ảnh nhìn từ trên cao năm 2022. Bờ biển trở thành không gian gắn bó với đời sống thành phố, nhưng điều kiện tắm biển luôn cần theo hướng dẫn tại chỗ.",
+        "prompt": "Bờ cát này khác ghềnh đá Bàn Than thế nào?",
+        "photo": {
+          "src": "/learning/discovery/guided/my-khe-panorama.webp",
+          "caption": "Bãi biển Mỹ Khê nhìn từ trên cao, ảnh 25/06/2022.",
+          "author": "Jpatokal",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Coastline.jpg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "e1678546ca54617d49a47000f31658b90b7cf8ea97e636b4edec50fecf6fa86a"
+        },
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-2",
+        "title": "Bàn Than",
+        "lead": "Những tầng đá sẫm màu bên biển Tam Hải tạo nên cảnh quan rất riêng. Gió, nước và đá giúp ta nhận ra bờ biển không phải nơi nào cũng có cát trắng.",
+        "prompt": "Em hãy so sánh màu sắc và hình dạng bờ biển.",
+        "photo": {
+          "src": "/learning/grade3/photos/ban-than.webp",
+          "caption": "Ghềnh đá Bàn Than, Tam Hải; tên Quảng Nam trong hồ sơ ảnh là địa danh tại thời điểm chụp.",
+          "author": "Giám Định",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ban_Than_cliff%2C_Nui_Thanh%2C_Quang_Nam%2C_Viet_Nam.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "997415613e59bd8659b91b37ffccad7214b0f12990590be2928bf98b5f84060b"
+        },
+        "sourceUrl": "https://danangfantasticity.com/en/di-san-canh-quan/danh-thang-ban-than-hon-mang-hon-dua",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-3",
+        "title": "Nam Ô",
+        "lead": "Làng biển Nam Ô nằm ở khu vực cửa sông Cu Đê. Ảnh bối cảnh cho em hình dung đời sống ven biển, không phải ảnh cơ sở làm nước mắm.",
+        "prompt": "Em thấy con người và biển gắn bó ra sao?",
+        "photo": {
+          "src": "/learning/grade3/photos/nam-o.webp",
+          "caption": "Làng chài Nam Ô, Đà Nẵng – ảnh bối cảnh địa phương, không phải ảnh cơ sở sản xuất nước mắm.",
+          "author": "Bánhmỳchảo",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nam_%C3%94%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "ce349930717c4502ad9ccb42e1bcef9ce436fdc3753746263da1302a92d6fe34"
+        },
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-4",
+        "title": "Xuân Thiều",
+        "lead": "Bãi biển Xuân Thiều là một cái tên ở vùng ven vịnh Đà Nẵng. Hãy định vị vùng biển trên bản đồ cùng cô và tìm hiểu cảnh quan từ tư liệu.",
+        "prompt": "Em chỉ vị trí vùng biển phía bắc trên sơ đồ.",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-5",
+        "title": "Thanh Bình",
+        "lead": "Tên Thanh Bình gợi nhắc bờ biển phía vịnh thành phố. Mỗi vùng biển có nét cảnh quan riêng và cần được giữ gìn.",
+        "prompt": "Em sẽ giữ bãi biển sạch bằng cách nào?",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-6",
+        "title": "Tiên Sa",
+        "lead": "Tiên Sa là một địa danh ven biển thuộc khu vực Sơn Trà. Ta tìm hiểu nơi này qua tư liệu, không tự ý đến khu vực hạn chế.",
+        "prompt": "Em nhận biết bán đảo trên bản đồ thế nào?",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-7",
+        "title": "Bãi Bụt",
+        "lead": "Bãi Bụt thuộc khu vực bán đảo Sơn Trà. Hãy tưởng tượng mối liên hệ giữa rừng và biển trong cùng một cảnh quan.",
+        "prompt": "Em kể một lý do cần bảo vệ rừng ven biển.",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-8",
+        "title": "Bãi Rạng (Sơn Trà)",
+        "lead": "Bãi Rạng ở Sơn Trà gợi nhớ cảnh biển và những ghềnh đá. Tên gọi cần ghi kèm khu vực để không nhầm với biển Rạng phía nam.",
+        "prompt": "Bãi cát khác ghềnh đá ở điểm nào?",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/hoang-so-bai-rang-3196077.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-9",
+        "title": "Bãi Nam",
+        "lead": "Bãi Nam là một địa danh ven bán đảo Sơn Trà; em hãy tìm vị trí tương đối trên bản đồ cùng cô.",
+        "prompt": "Vì sao nên ghi đủ tên khu vực khi giới thiệu biển?",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-10",
+        "title": "Bãi Bắc",
+        "lead": "Bãi Bắc là một trong các bãi ven Sơn Trà. Học qua tư liệu giúp chúng ta nhận biết sự đa dạng của bờ biển.",
+        "prompt": "Em tìm phương bắc trên bản đồ.",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-11",
+        "title": "Bãi Con",
+        "lead": "Bãi Con cũng được nhắc trong danh mục các bãi ở Sơn Trà. Cùng cô đối chiếu tư liệu và tên gọi trước khi giới thiệu.",
+        "prompt": "Em đặt một câu hỏi về bờ biển.",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-12",
+        "title": "Bãi Cát Vàng",
+        "lead": "Tên gọi Bãi Cát Vàng gợi em nghĩ tới màu cát. Khi xem ảnh đúng địa danh, hãy quan sát cả bờ biển và cây xanh.",
+        "prompt": "Em miêu tả màu sắc trong hình dung của mình.",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/en/son-tra-peninsula",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-13",
+        "title": "Bãi Đá Đen",
+        "lead": "Tên Bãi Đá Đen gợi nét khác biệt của vùng bờ đá. Hãy tìm hiểu qua ảnh đúng địa danh và không tự ý trèo lên đá ven biển.",
+        "prompt": "Em nêu một việc giữ an toàn.",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/en/son-tra-peninsula",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-14",
+        "title": "Mân Thái",
+        "lead": "Mân Thái gắn với đời sống làng biển và những hoạt động nghề cá. Hãy hình dung nhịp sống trên bờ khi ngày mới bắt đầu.",
+        "prompt": "Em muốn hỏi người làm nghề cá điều gì?",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/duoi-anh-binh-minh-3344908.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-15",
+        "title": "Phạm Văn Đồng",
+        "lead": "Bãi biển Phạm Văn Đồng là một cái tên quen thuộc thuộc dải biển thành phố. Khi hẹn cùng người thân đi biển, hãy gọi đúng tên địa điểm.",
+        "prompt": "Em sẽ nói tên bãi biển thế nào?",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-16",
+        "title": "Bắc Mỹ An",
+        "lead": "Bắc Mỹ An là một phần của dải biển ven đô thị. Em có thể tìm hiểu qua ảnh nguồn phù hợp và so sánh cảnh quan với Mỹ Khê.",
+        "prompt": "Hai bãi biển có thể giống nhau ở đặc điểm nào?",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-17",
+        "title": "Mỹ An",
+        "lead": "Khu biển Mỹ An gắn với không gian ven đô thị phía nam Mỹ Khê. Hãy tìm trên bản đồ cùng cô, rồi nghĩ cách giữ môi trường sạch.",
+        "prompt": "Em nhắc bạn không bỏ rác trên cát thế nào?",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/kham-pha/top-bai-bien-dep-tai-da-nang",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-18",
+        "title": "Non Nước",
+        "lead": "Bức ảnh tư liệu năm 2008 cho em thấy thuyền thúng trên bãi biển Non Nước. Mỗi chiếc thuyền nhắc ta về mối liên hệ giữa bờ biển và nghề biển.",
+        "prompt": "Em nhận ra phương tiện nào?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/non-nuoc.webp",
+          "caption": "Thuyền thúng trên bãi biển Non Nước, Đà Nẵng, 03/03/2008.",
+          "author": "Vyacheslav Argenberg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANon_nuoc_Basket_boats.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "10d253b80d1b86c91a75a6c9ebab3ff4977fd5379258b53dbf227eb0e906a458"
+        },
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-19",
+        "title": "Hà My",
+        "lead": "Hà My nằm về phía bắc khu vực phố cổ Hội An. Đây là dịp tìm hiểu thêm biển ở vùng phía nam thành phố ngày nay.",
+        "prompt": "Em nhận xét vì sao cần ghi rõ địa danh.",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/kham-pha/nhung-diem-den-khong-nen-bo-lo-quanh-pho-co-hoi-an",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-20",
+        "title": "An Bàng",
+        "lead": "Ảnh biển An Bàng đưa chúng ta đến một không gian gần Hội An. Hãy quan sát dải cát, nước và những hoạt động trên bờ.",
+        "prompt": "Em thấy điểm gì giống biển Mỹ Khê?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/an-bang.webp",
+          "caption": "Bãi biển An Bàng, Hội An, 23/11/2024.",
+          "author": "Alexkom000",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "f2b884d213682038476f7f138953d1087fefdecafc44e9a54a40db64323c27cd"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-1-21",
+        "title": "Cửa Đại",
+        "lead": "Bãi biển Cửa Đại gần nơi dòng Thu Bồn tìm về biển. Ảnh tư liệu xưa giúp em hình dung cảnh quan tại thời điểm chụp, không phải hiện trạng ngày nay.",
+        "prompt": "Cửa sông kết nối sông và biển thế nào?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/cua-dai.webp",
+          "caption": "Bãi biển Cửa Đại, Hội An, ảnh 09/05/2009; ảnh tư liệu, không phản ánh hiện trạng bờ biển.",
+          "author": "Dragfyre",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACua_Dai_Beach_01.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "33101038c11f04f1ee0585201ffff7a712bc150a23e023427bcf84cba0bda5a5"
+        },
+        "sourceUrl": "https://danangfantasticity.com/en/bien-vi/bien-cua-dai",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-22",
+        "title": "Bình Minh",
+        "lead": "Biển Bình Minh gắn với câu chuyện nghề cá và đời sống người dân ven bờ. Tìm hiểu phiên chợ cá cũng là cách khám phá nhịp sống của quê hương.",
+        "prompt": "Em muốn hỏi một người bán cá điều gì?",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/nhon-nhip-cho-ca-binh-minh-3297323.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-23",
+        "title": "Tam Thanh",
+        "lead": "Hãy nhìn bãi biển Tam Thanh trong tấm ảnh năm 2026. Bờ biển phía nam thành phố gắn với đời sống cộng đồng và việc chăm sóc môi trường.",
+        "prompt": "Em có thể tham gia giữ biển sạch bằng việc gì?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/tam-thanh.webp",
+          "caption": "Bãi biển Tam Thanh, ảnh chụp ngày 28/09/2026.",
+          "author": "Darklight786",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "e1f6da6b816bd3fc2ab4c319964a9625742c59fbe5735587357b5da71cbd3cfd"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-1-24",
+        "title": "Tam Tiến",
+        "lead": "Biển Tam Tiến còn được biết qua nhịp sống làng chài và chợ cá. Hãy so sánh hoạt động bờ biển với một biển gần trung tâm thành phố.",
+        "prompt": "Ngư dân làm công việc gì?",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/cn/bien-tam-tien-cham-nhip-cho-ca-giua-mien-bien-nguyen-so",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-1-25",
+        "title": "Biển Rạng (vùng Núi Thành)",
+        "lead": "Vùng biển Rạng phía nam thành phố không phải Bãi Rạng Sơn Trà. Ghi đúng địa danh giúp chúng ta kể chuyện quê hương chính xác.",
+        "prompt": "Em thử nói tên đầy đủ hai nơi để phân biệt.",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/bai-bien-rang-nui-thanh-thien-duong-bien-hoang-so-phia-nam-quang-nam-3157087.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      }
+    ]
+  },
+  "g3-station-4": {
+    "title": "Nước mắm Nam Ô",
+    "grade": 3,
+    "cards": [
+      {
+        "id": "g3-station-4-1",
+        "title": "Nam Ô",
+        "lead": "Ghé qua làng chài Nam Ô trong ảnh, em thấy cuộc sống cộng đồng bên cửa sông. Biển là nguồn nguyên liệu gắn với nghề làm nước mắm truyền thống.",
+        "prompt": "Em kể một món dùng nước mắm.",
+        "photo": {
+          "src": "/learning/grade3/photos/nam-o.webp",
+          "caption": "Làng chài Nam Ô, Đà Nẵng – ảnh bối cảnh địa phương, không phải ảnh cơ sở sản xuất nước mắm.",
+          "author": "Bánhmỳchảo",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nam_%C3%94%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "ce349930717c4502ad9ccb42e1bcef9ce436fdc3753746263da1302a92d6fe34"
+        },
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-4-2",
+        "title": "Cá cơm và muối",
+        "lead": "Từ cá và muối, người thợ làm nên sản phẩm quen thuộc trong bữa cơm. Chúng ta tìm hiểu vai trò của nguyên liệu, không tự làm thử quy trình ở nhà.",
+        "prompt": "Em đã thấy cá cơm ở đâu?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-4-3",
+        "title": "Chum mắm và người thợ",
+        "lead": "Nghề làm mắm cần sự kiên trì và kinh nghiệm. Người thợ chăm sóc, theo dõi sản phẩm và giữ gìn chất lượng qua từng công đoạn.",
+        "prompt": "Vì sao cần quý công sức người làm nghề?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-4-4",
+        "title": "Cửa Khe",
+        "lead": "Làng nghề nước mắm Cửa Khe ở vùng Thăng An là một địa chỉ khác để tìm hiểu nghề chế biến cá truyền thống. Mỗi làng có dấu ấn riêng.",
+        "prompt": "Nam Ô và Cửa Khe cùng làm sản phẩm gì?",
+        "photo": null,
+        "sourceUrl": "https://thangan.danang.gov.vn/chi-tiet-tin/group/153/nid/22000/cua-khe--danh-thuc-tiem-nang-du-lich-cong-dong-tu-lang-nghe-nuoc-mam-truyen-thong",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g3-station-4-5",
+        "title": "Tam Thanh và An Hòa",
+        "lead": "Tư liệu về xứ Quảng nhắc tới nghề làm nước mắm ở Tam Thanh và An Hòa. Cùng cô tìm hiểu những địa chỉ cùng nghề, không nhầm chúng với cơ sở Nam Ô.",
+        "prompt": "Em thử giới thiệu một nghề biển bằng lời của mình.",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/san-xuat-nuoc-mam-truyen-thong-thua-tren-san-nha-3014134.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      }
+    ]
+  },
+  "g3-station-5": {
+    "title": "Nghề đan thuyền thúng ở Sơn Trà",
+    "grade": 3,
+    "cards": [
+      {
+        "id": "g3-station-5-1",
+        "title": "Thúng chai Thọ Quang",
+        "lead": "Quan sát bờ biển Thọ Quang trong ảnh, ta thấy thuyền thúng gắn với sinh hoạt ven biển. Đây là ảnh bối cảnh, không phải ảnh người thợ đang đan.",
+        "prompt": "Em nhận ra hình dáng thúng như thế nào?",
+        "photo": {
+          "src": "/learning/grade3/photos/tho-quang-2024.webp",
+          "caption": "Bờ biển Thọ Quang, Đà Nẵng, năm 2024 – ảnh bối cảnh thuyền thúng ven biển, không phải ảnh công đoạn đan tại hộ nghề.",
+          "author": "Alexey Komarov (Alexkom000)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-30_Da_Nang%2C_Tho_Quang_Beach.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "8c785f4df8d002137ce46f90553875e723e022dad46795bf3e6aad683425b3d8"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-5-2",
+        "title": "Thuyền thúng trên biển Non Nước",
+        "lead": "Những chiếc thúng trong ảnh tư liệu cho thấy một phương tiện gắn với nghề biển. Tìm hiểu hình dáng giúp em liên hệ với bài học về vật nổi.",
+        "prompt": "Em mô tả hình dáng chiếc thúng.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/non-nuoc.webp",
+          "caption": "Thuyền thúng trên bãi biển Non Nước, Đà Nẵng, 03/03/2008.",
+          "author": "Vyacheslav Argenberg",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANon_nuoc_Basket_boats.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "10d253b80d1b86c91a75a6c9ebab3ff4977fd5379258b53dbf227eb0e906a458"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-5-3",
+        "title": "Tre và bàn tay người thợ",
+        "lead": "Treo một chiếc thúng hoàn chỉnh trước mắt, ta thường quên công sức người thợ chuẩn bị tre và tạo thân thúng. Nghề truyền thống đòi hỏi sự bền bỉ.",
+        "prompt": "Em hãy vẽ một mẫu thúng trên giấy.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g3-station-5-4",
+        "title": "Trà Nhiêu",
+        "lead": "Tình yêu nghề truyền thống còn được thể hiện qua những hoạt động đan lát và sử dụng thuyền thúng ở Trà Nhiêu. Tìm hiểu bằng tư liệu giúp phân biệt nghề làm thúng với hoạt động tham quan.",
+        "prompt": "Em kể một công dụng của thuyền thúng.",
+        "photo": null,
+        "sourceUrl": "https://namphuoc.danang.gov.vn/chi-tiet-tin/group/119/nid/4788/nam-phuoc-dua-du-lich-cong-dong-tra-nhieu-tiep-can-thi-truong-lu-hanh",
+        "sourceNote": "Nguồn đọc tham khảo"
+      }
+    ]
+  },
+  "g4-station-1": {
+    "title": "Thiên nhiên và con người Đà Nẵng",
+    "grade": 4,
+    "cards": [
+      {
+        "id": "g4-station-1-1",
+        "title": "Ngũ Hành Sơn",
+        "lead": "Nhìn khối núi giữa đồng bằng và khu dân cư trong ảnh xưa, em thấy địa hình Đà Nẵng thật đa dạng. Ảnh năm 1992 giúp ta quan sát cảnh quan thời điểm đó.",
+        "prompt": "Em mô tả mối quan hệ núi và đồng bằng.",
+        "photo": {
+          "src": "/learning/grade45/photos/ngu-hanh.webp",
+          "caption": "Cảnh Ngũ Hành Sơn trong ảnh năm 1992; không phải ảnh cận cảnh ma nhai hay bản đồ hiện hành.",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_Mountains%2C_Vietnam.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "67e5dcc92c557dcbdfe7fee661920a4d549d24cd72eab42f324a97f1f0c0318c"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-1-2",
+        "title": "Đèo Hải Vân",
+        "lead": "Đường đèo uốn theo địa hình núi, mở ra góc nhìn về biển và vùng đất ven đèo. Ảnh tư liệu năm 2007 không cho biết tình trạng giao thông hiện tại.",
+        "prompt": "Địa hình ảnh hưởng đường đi như thế nào?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/deo-hai-van.webp",
+          "caption": "Đoạn đường đèo Hải Vân, 20/02/2007; ảnh tư liệu không phản ánh tình trạng giao thông hiện nay.",
+          "author": "terence",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hai_Van_pass.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "e92ae145398d349b8b052f8c02b634ec145c31e08cc514a3322db7f78dbdf90c"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-1-3",
+        "title": "Sông Hàn",
+        "lead": "Nhịp sống đô thị bên sông Hàn gợi ta suy nghĩ về mối quan hệ giữa sông và khu dân cư. Hãy tìm hiểu sông trên bản đồ quê hương.",
+        "prompt": "Con người sử dụng không gian ven sông thế nào?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/song-han.webp",
+          "caption": "Cảnh đô thị Đà Nẵng nhìn từ bên sông Hàn, ảnh tư liệu; không xác nhận hiện trạng.",
+          "author": "Pthhieubilly",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Han_River.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "53b8232494d6dbbfbfc20acaec5c6943e6dec1e11fe7e5d67848dfed8d121db4"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-1-4",
+        "title": "Sông Cổ Cò",
+        "lead": "Quan sát ảnh cầu bắc qua sông Cổ Cò, em có thể nhận ra vai trò kết nối của các công trình qua sông.",
+        "prompt": "Em giải thích vì sao cầu cần thiết.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/song-co-co.webp",
+          "caption": "Cầu Cổ Cò bắc qua sông Cổ Cò ở Hòa Hải, 06/05/2025; ảnh cầu và khu vực ven sông.",
+          "author": "Lê Huỳnh Bộ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "700706bcdb44ece49e26aea8059fb651e09417060bbce9edd0d6c729aff929ab"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-1-5",
+        "title": "Sông Thu Bồn",
+        "lead": "Giàn lưới trong ảnh bên dòng Thu Bồn cho em thấy dòng sông gắn với sinh kế. Dòng sông cũng nối liền nhiều vùng cảnh quan khác nhau.",
+        "prompt": "Em kể những hoạt động ven sông.",
+        "photo": {
+          "src": "/learning/grade5/photos/thu-bon-2018.webp",
+          "caption": "Sông Thu Bồn và các giàn lưới nhìn từ một cây cầu ở vùng Duy Xuyên, ảnh năm 2018. Tên huyện/tỉnh trong hồ sơ gốc thuộc thời điểm chụp; không dùng ảnh xác định độ sâu, chất lượng nước hay an toàn bơi.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thu_Bon_River_in_the_Duy_Xuy%C3%AAn_District.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "b2fd20e013182a08fbf666eea58ec30c9620fd1dbbdbd0fcfdb3001102bbb80c"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-1-6",
+        "title": "Vùng núi Ngọc Linh",
+        "lead": "Địa hình miền núi và thảm thực vật góp phần tạo nên môi trường sống đa dạng. Vùng Ngọc Linh là chủ đề để cùng tìm hiểu hệ sinh thái núi cao.",
+        "prompt": "Em nêu một lý do cần giữ rừng.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g4-station-3": {
+    "title": "Tìm hiểu một số hoạt động kinh tế Đà Nẵng",
+    "grade": 4,
+    "cards": [
+      {
+        "id": "g4-station-3-1",
+        "title": "Chợ Hàn",
+        "lead": "Bước vào không gian chợ trong bức ảnh tư liệu, em sẽ gặp những quầy hàng và hoạt động trao đổi. Chợ là một mắt xích đưa sản phẩm tới người tiêu dùng.",
+        "prompt": "Một người bán và một người mua có vai trò gì?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/cho-han.webp",
+          "caption": "Không gian bên trong chợ Hàn, Đà Nẵng, ảnh 03/05/2009.",
+          "author": "Dragfyre",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHan_Market_Da_Nang.JPG",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "db55a26847f6fb37531b3e4a2976c6a38fe4eff514e39f5ecf017a009596de07"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-3-2",
+        "title": "Chợ Cồn",
+        "lead": "Những quầy hàng trong ảnh chợ Cồn cho em thấy sự đa dạng của hoạt động buôn bán. Mỗi sản phẩm có câu chuyện từ người làm ra đến người sử dụng.",
+        "prompt": "Em thử mô tả hành trình một sản phẩm.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/cho-con.webp",
+          "caption": "Các quầy hàng trong chợ Cồn, Đà Nẵng, ảnh 29/07/2018.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACon_Market_1.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "40176490e7ed1287236a993bd58e1c1196fe4c70e57dfaee8ac033801c26d0f4"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-3-3",
+        "title": "Cảng Tiên Sa",
+        "lead": "Cảng biển là nơi tàu thuyền và hàng hóa kết nối với các tuyến vận chuyển. Cùng cô tìm hiểu qua tư liệu cảng Tiên Sa để phân biệt dịch vụ vận tải với sản xuất.",
+        "prompt": "Cảng giúp trao đổi hàng hóa ra sao?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-3-4",
+        "title": "Cảng Chu Lai",
+        "lead": "Cảng Chu Lai là một điểm tìm hiểu hoạt động kinh tế phía nam thành phố. Vận chuyển, kho bãi và dịch vụ cần nhiều người làm các công việc khác nhau.",
+        "prompt": "Em kể một nghề liên quan vận tải.",
+        "photo": null,
+        "sourceUrl": "https://thangdien.danang.gov.vn/chi-tiet-tin/group/113/nid/4347/don-bay-tu-kinh-te-bien",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g4-station-3-5",
+        "title": "Nông nghiệp quê hương",
+        "lead": "Từ ruộng lúa, vườn rau đến sản phẩm đặc trưng, nông nghiệp gắn với tài nguyên và công sức con người. Ở mỗi vùng, cách sản xuất có thể khác nhau.",
+        "prompt": "Em giải thích tác dụng của sản xuất sạch.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-3-6",
+        "title": "Làng biển Nam Ô",
+        "lead": "Ảnh làng chài giúp ta liên hệ nghề biển với hoạt động kinh tế. Hải sản và sản phẩm chế biến có thể tạo sinh kế cho người dân.",
+        "prompt": "Em nêu một cách phát triển kinh tế biển bền vững.",
+        "photo": {
+          "src": "/learning/grade3/photos/nam-o.webp",
+          "caption": "Làng chài Nam Ô, Đà Nẵng – ảnh bối cảnh địa phương, không phải ảnh cơ sở sản xuất nước mắm.",
+          "author": "Bánhmỳchảo",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nam_%C3%94%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "ce349930717c4502ad9ccb42e1bcef9ce436fdc3753746263da1302a92d6fe34"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g4-station-2": {
+    "title": "Khu đền tháp Mỹ Sơn – Bảo tàng Điêu khắc Chăm Đà Nẵng",
+    "grade": 4,
+    "cards": [
+      {
+        "id": "g4-station-2-1",
+        "title": "Mỹ Sơn",
+        "lead": "Giữa thung lũng Mỹ Sơn, những đền tháp gạch là minh chứng về kiến trúc Chăm thời xưa. Hãy quan sát hình dáng, chất liệu và những chi tiết trang trí còn lưu lại.",
+        "prompt": "Em nhận ra công trình được xây bằng vật liệu gì?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/my-son.jpg",
+          "caption": "Tháp gạch tại Khu đền tháp Mỹ Sơn (ảnh 03/04/2024).",
+          "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-04-03-My_Son-3824.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "89496f0f78a794d226211413a9b9a669c0cd13770b91df0776c14944e1d8307a"
+        },
+        "sourceUrl": "https://danangfantasticity.com/en/khu-den-thap-my-son",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g4-station-2-2",
+        "title": "Bảo tàng Điêu khắc Chăm",
+        "lead": "Ảnh tư liệu năm 2011 cho em hình dung công trình bảo tàng, nơi giúp kết nối câu chuyện di sản với việc học ngày nay. Để xem hiện vật riêng, cần tra đúng hồ sơ của bảo tàng.",
+        "prompt": "Vì sao hiện vật cần có chú thích?",
+        "photo": {
+          "src": "/learning/grade45/photos/cham.webp",
+          "caption": "Bảo tàng Điêu khắc Chăm, Đà Nẵng, ảnh tư liệu năm 2011; không phải ảnh một hiện vật cụ thể.",
+          "author": "Phó Nháy",
+          "license": "Phạm vi công cộng (theo hồ sơ)",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Cham_Sculpture.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "488959d04bcaa4abeafdf6a2dea29a8c623dfdcfdd993a8f72c22e63a2b6fd21"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-2-3",
+        "title": "Tháp Chiên Đàn",
+        "lead": "Tháp Chiên Đàn là một điểm tìm hiểu thêm kiến trúc Chăm ở vùng đất Quảng. Khi có ảnh đúng nguồn, ta có thể so sánh hình dáng với Mỹ Sơn.",
+        "prompt": "Em chuẩn bị hai tiêu chí so sánh tháp.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-2-4",
+        "title": "Tháp Khương Mỹ",
+        "lead": "Hãy tìm hiểu tháp Khương Mỹ qua tư liệu di sản. Mỗi công trình có đặc trưng kiến trúc và dấu ấn lịch sử riêng.",
+        "prompt": "Em đặt câu hỏi về hoa văn trên tháp.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-2-5",
+        "title": "Tháp Bằng An",
+        "lead": "Tháp Bằng An là một địa chỉ giúp mở rộng hiểu biết về di sản Chăm. Ta cần dựa vào hồ sơ chính thức để nhận biết đặc điểm từng công trình.",
+        "prompt": "Em đề xuất cách giới thiệu một di tích trong lớp.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-2-6",
+        "title": "Gìn giữ di sản",
+        "lead": "Những công trình xưa cần được bảo tồn cẩn thận để các thế hệ sau còn được tìm hiểu. Em có thể góp phần bằng cách tôn trọng nội quy và không tác động vào hiện vật.",
+        "prompt": "Em viết một lời nhắc khách tham quan.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g4-thu-bon-hon-kem": {
+    "title": "Sông Thu Bồn – Hòn Kẽm Đá Dừng",
+    "grade": 4,
+    "cards": [
+      {
+        "id": "g4-thu-bon-hon-kem-1",
+        "title": "Sông Thu Bồn",
+        "lead": "Từ bức ảnh giàn lưới bên dòng Thu Bồn, chúng ta có thể tìm hiểu mối quan hệ giữa dòng sông và sinh hoạt người dân. Mỗi đoạn sông lại có một cảnh quan riêng.",
+        "prompt": "Em kể một sinh kế gắn với sông.",
+        "photo": {
+          "src": "/learning/grade5/photos/thu-bon-2018.webp",
+          "caption": "Sông Thu Bồn và các giàn lưới nhìn từ một cây cầu ở vùng Duy Xuyên, ảnh năm 2018. Tên huyện/tỉnh trong hồ sơ gốc thuộc thời điểm chụp; không dùng ảnh xác định độ sâu, chất lượng nước hay an toàn bơi.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thu_Bon_River_in_the_Duy_Xuy%C3%AAn_District.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "b2fd20e013182a08fbf666eea58ec30c9620fd1dbbdbd0fcfdb3001102bbb80c"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-thu-bon-hon-kem-2",
+        "title": "Hòn Kẽm Đá Dừng",
+        "lead": "Hãy quan sát cảnh sông và núi đá bên Hòn Kẽm Đá Dừng. Cảnh quan gợi ta nghĩ về cách dòng nước đi qua những vùng địa hình khác nhau.",
+        "prompt": "Em miêu tả sự kết hợp giữa núi và sông.",
+        "photo": {
+          "src": "/learning/grade45/photos/hon-kem.webp",
+          "caption": "Hòn Kẽm Đá Dừng bên sông Thu Bồn; ảnh tư liệu, không dùng để xác định độ sâu hoặc an toàn mặt nước.",
+          "author": "Lê Thy",
+          "license": "PUBLIC_DOMAIN",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Honkemdadung.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honkemdadung.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "f088f66c46ccf4a3aca09fb721a97a588595a139719b5a6525c710f4b68013c9"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-thu-bon-hon-kem-3",
+        "title": "Bãi bồi và làng ven sông",
+        "lead": "Dòng sông mang nước và vật liệu bồi đắp ở nhiều nơi. Các bãi bồi, ruộng vườn và làng ven sông phản ánh sự gắn bó của người dân với thiên nhiên.",
+        "prompt": "Em nêu một lợi ích và một điều cần lưu ý khi sống ven sông.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-thu-bon-hon-kem-4",
+        "title": "Cửa Đại",
+        "lead": "Cửa Đại là nơi kết nối dòng Thu Bồn với biển. Ảnh tư liệu giúp ta hình dung cảnh biển, không xác nhận hiện trạng cửa sông.",
+        "prompt": "Em vẽ sơ đồ sông chảy ra biển.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/cua-dai.webp",
+          "caption": "Bãi biển Cửa Đại, Hội An, ảnh 09/05/2009; ảnh tư liệu, không phản ánh hiện trạng bờ biển.",
+          "author": "Dragfyre",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACua_Dai_Beach_01.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "33101038c11f04f1ee0585201ffff7a712bc150a23e023427bcf84cba0bda5a5"
+        },
+        "sourceUrl": "https://danangfantasticity.com/en/bien-vi/bien-cua-dai",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g4-thu-bon-hon-kem-5",
+        "title": "Di sản bên dòng sông",
+        "lead": "Dọc dòng Thu Bồn, các làng nghề và hoạt động văn hóa liên hệ với đời sống sông nước. Khám phá dòng sông cũng là khám phá người dân và lịch sử vùng đất.",
+        "prompt": "Em chọn một câu chuyện về dòng sông để kể.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g4-station-4": {
+    "title": "Nghề đúc đồng ở Phước Kiều",
+    "grade": 4,
+    "cards": [
+      {
+        "id": "g4-station-4-1",
+        "title": "Phước Kiều",
+        "lead": "Mời em quan sát cổng làng Phước Kiều trong ảnh năm 2017, rồi bước vào câu chuyện nghề đúc đồng. Mỗi sản phẩm mang dấu ấn người thợ, từ ý tưởng tạo hình đến khâu hoàn thiện.",
+        "prompt": "Em muốn hỏi nghệ nhân điều gì?",
+        "photo": {
+          "src": "/learning/discovery/guided/phuoc-kieu.webp",
+          "caption": "Cổng làng đúc đồng Phước Kiều, ảnh tư liệu 31/01/2017; không phải ảnh công đoạn đúc.",
+          "author": "Linhcandng",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A0ng_%C4%90%C3%BAc_%C4%91%E1%BB%93ng_Ph%C6%B0%E1%BB%9Bc_Ki%E1%BB%81u%2C_%C4%90i%E1%BB%87n_B%C3%A0n%2C_Qu%E1%BA%A3ng_Nam.jpeg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "66eaef6018caea4364f64d29a13cd2439bdae1c26f3ba71cfe669c05fd7df220"
+        },
+        "sourceUrl": "https://dienban.danang.gov.vn/Portals/0/XUANDIENBAN2026sua.pdf#page=66",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g4-station-4-2",
+        "title": "Chuông đồng",
+        "lead": "Chiếc chuông là một sản phẩm gắn với nghề đúc đồng. Khi được gõ, vật rung động và tạo âm thanh; người thợ cần chú ý chất lượng sản phẩm.",
+        "prompt": "Vì sao chuông phát ra âm thanh?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-4-3",
+        "title": "Cồng chiêng",
+        "lead": "Nghệ nhân Phước Kiều có kinh nghiệm tạo và kiểm tra âm của cồng chiêng. Đây là ví dụ cho thấy nghề thủ công gắn với tri thức tích lũy qua nhiều thế hệ.",
+        "prompt": "Em phân biệt hình dáng chuông và chiêng như thế nào?",
+        "photo": null,
+        "sourceUrl": "https://dienban.danang.gov.vn/Portals/0/XUANDIENBAN2026sua.pdf#page=66",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g4-station-4-4",
+        "title": "Hoa văn trên sản phẩm",
+        "lead": "Người thợ có thể tạo hoa văn để sản phẩm thêm đẹp và mang ý nghĩa sử dụng. Hãy thiết kế họa tiết trên giấy thay vì tự thực hiện công đoạn đúc.",
+        "prompt": "Em chọn hoa văn nào từ quê hương?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g4-station-4-5",
+        "title": "Giữ nghề đúc đồng",
+        "lead": "Một làng nghề được duy trì nhờ người thợ, người học nghề và người trân trọng sản phẩm. Tìm hiểu nghề cũng là hiểu giá trị lao động.",
+        "prompt": "Em đề xuất cách giới thiệu sản phẩm quê hương.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g5-ky-anh-me-nhu": {
+    "title": "Địa đạo Kỳ Anh – Khu lưu niệm Mẹ Nhu và 07 Dũng sĩ Thanh Khê",
+    "grade": 5,
+    "cards": [
+      {
+        "id": "g5-ky-anh-me-nhu-1",
+        "title": "Địa đạo Kỳ Anh",
+        "lead": "Đây là một di tích gắn với ký ức lịch sử của cộng đồng. Khi học, ta chú trọng câu chuyện về sự đoàn kết, bền bỉ và lòng biết ơn, dựa trên tư liệu được kiểm chứng.",
+        "prompt": "Em giải thích vì sao di tích có giá trị giáo dục.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-ky-anh-me-nhu-2",
+        "title": "Đình Thạch Tân",
+        "lead": "Đình Thạch Tân gắn với không gian lịch sử của bài học. Mỗi công trình và hiện vật cần được giới thiệu đúng chú thích, đúng bối cảnh.",
+        "prompt": "Em muốn tìm hiểu điều gì trên bảng giới thiệu?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-ky-anh-me-nhu-3",
+        "title": "Mẹ Nhu",
+        "lead": "Tấm gương Mẹ Nhu nhắc thế hệ hôm nay biết trân trọng những đóng góp của người đi trước. Khi tìm hiểu nhà lưu niệm, ta thể hiện sự kính trọng và lòng biết ơn.",
+        "prompt": "Em viết một câu tri ân.",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/di-tich-dia-diem-nha-me-nhu-3196770.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g5-ky-anh-me-nhu-4",
+        "title": "Khu lưu niệm Mẹ Nhu",
+        "lead": "Nhà lưu niệm là nơi để tìm hiểu tư liệu và ghi nhớ những con người gắn với lịch sử quê hương. Mỗi bức ảnh, tấm bia cần được đọc trong đúng bối cảnh.",
+        "prompt": "Em nêu hai cách ứng xử khi tham quan.",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/di-tich-dia-diem-nha-me-nhu-3196770.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      }
+    ]
+  },
+  "g5-station-3": {
+    "title": "Bà Nà – Hải Vân Quan",
+    "grade": 5,
+    "cards": [
+      {
+        "id": "g5-station-3-1",
+        "title": "Bà Nà",
+        "lead": "Ảnh tư liệu Bà Nà năm 2019 cho thấy một phần kiến trúc khu du lịch. Khi khám phá vùng núi, ta phân biệt công trình do con người xây dựng với cây rừng và địa hình tự nhiên.",
+        "prompt": "Em nêu lợi ích và trách nhiệm của du lịch với thiên nhiên.",
+        "photo": {
+          "src": "/learning/grade45/photos/bana.webp",
+          "caption": "Bà Nà Hills trong ảnh năm 2019; phân biệt công trình du lịch với cảnh tự nhiên, không dùng xác định thời tiết hiện tại.",
+          "author": "Suicasmo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_20190920.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "fc3328183dd93ccc3e0b8f135cd67f7812095cb25a166c56d7531521b83dd3d6"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-3-2",
+        "title": "Rừng Núi Chúa",
+        "lead": "Rừng núi có nhiều sinh vật và giữ vai trò quan trọng với môi trường. Khi tìm hiểu Bà Nà, em cũng cần quan tâm đến việc bảo tồn cảnh quan thiên nhiên.",
+        "prompt": "Vì sao phát triển du lịch cần đi cùng bảo vệ rừng?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-3-3",
+        "title": "Đèo Hải Vân",
+        "lead": "Tấm ảnh năm 2007 cho thấy một đoạn đường đèo uốn theo địa hình. Từ những cảnh quan như vậy, chúng ta hiểu thêm giao thông chịu ảnh hưởng của núi và biển.",
+        "prompt": "Em so sánh đường đèo với đường đồng bằng.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/deo-hai-van.webp",
+          "caption": "Đoạn đường đèo Hải Vân, 20/02/2007; ảnh tư liệu không phản ánh tình trạng giao thông hiện nay.",
+          "author": "terence",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hai_Van_pass.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "e92ae145398d349b8b052f8c02b634ec145c31e08cc514a3322db7f78dbdf90c"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-3-4",
+        "title": "Hải Vân Quan",
+        "lead": "Đây là một góc công trình di tích sau đợt tu bổ, chụp năm 2024. Kiến trúc cổ trên vùng đèo giúp ta tìm hiểu sự thay đổi và bảo tồn di sản.",
+        "prompt": "Vì sao tu bổ cần tôn trọng dấu tích xưa?",
+        "photo": {
+          "src": "/learning/grade5/photos/hai-van-2024.webp",
+          "caption": "Một góc công trình trong khu di tích Hải Vân Quan, chụp ngày 01/08/2024 sau đợt tu bổ; không phải ảnh cận cảnh chữ trên cổng. Ảnh tư liệu theo thời điểm, không thay thông báo tham quan hiện hành.",
+          "author": "Chainwit.",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fortress_on_top_of_the_Hai_Van_Pass_-_H%E1%BA%A3i_V%C3%A2n_Quan_%282024%29_-_img_22.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "b3db8447e2f024a744cfc6d8f94782299f93ba2079aba70299be4b9592795482"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g5-station-4": {
+    "title": "Danh thắng Ngũ Hành Sơn",
+    "grade": 5,
+    "cards": [
+      {
+        "id": "g5-station-4-1",
+        "title": "Ngũ Hành Sơn",
+        "lead": "Cảnh Ngũ Hành Sơn năm 1992 gợi mở chuyến khám phá quần thể núi giữa đồng bằng ven biển. Các tên gọi gắn với ngũ hành, trong đó Hỏa Sơn gồm hai ngọn.",
+        "prompt": "Em giải thích vì sao có năm tên núi nhưng không chỉ năm ngọn.",
+        "photo": {
+          "src": "/learning/grade45/photos/ngu-hanh.webp",
+          "caption": "Cảnh Ngũ Hành Sơn trong ảnh năm 1992; không phải ảnh cận cảnh ma nhai hay bản đồ hiện hành.",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_Mountains%2C_Vietnam.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "67e5dcc92c557dcbdfe7fee661920a4d549d24cd72eab42f324a97f1f0c0318c"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-4-2",
+        "title": "Huyền Không",
+        "lead": "Bước vào ảnh động Huyền Không, em thấy không gian đá và ánh sáng tự nhiên. Cảnh quan cùng công trình văn hóa khiến nơi đây có nhiều giá trị cần được bảo tồn.",
+        "prompt": "Em mô tả ánh sáng và hình dáng vách đá.",
+        "photo": {
+          "src": "/learning/discovery/reviewed/huyen-khong.jpg",
+          "caption": "Không gian trong động Huyền Không, Thủy Sơn, Ngũ Hành Sơn (ảnh 01/08/2024).",
+          "author": "Chainwit.",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Nang_-_%C3%90%E1%BB%99ng_Huy%E1%BB%81n_Kh%C3%B4ng_(2024)_-_img_07.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "bb0fbee77b3ba0715dcaba0cdf48cdd9a1851b7623ef6a2282599a7dd148efc2"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-4-3",
+        "title": "Âm Phủ",
+        "lead": "Tư liệu là ảnh một pho tượng trong động Âm Phủ, không phải toàn cảnh động. Ta tìm hiểu di tích trong không khí tôn trọng văn hóa và tránh chạm vào hiện vật.",
+        "prompt": "Em đọc chú thích ảnh để nhận biết điều gì?",
+        "photo": {
+          "src": "/learning/discovery/reviewed/am-phu.jpg",
+          "caption": "Một pho tượng trong động Âm Phủ, ngọn Thủy Sơn (ảnh 29/07/2018); không phải toàn cảnh hang động.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuy_Son_Am_Phu_Cave_2.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "605b1e57e0a33b085f4414aa3dd761f354c8cceb457d5cdb42d3c117fedc558d"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-4-4",
+        "title": "Hoa Nghiêm",
+        "lead": "Động Hoa Nghiêm là một trong những địa điểm gắn với hệ thống ma nhai. Khi tìm hiểu văn bản trên đá, cần đọc tư liệu đúng nguồn.",
+        "prompt": "Vì sao chữ khắc cổ quý giá?",
+        "photo": null,
+        "sourceUrl": "https://baodanang.vn/kham-pha-son-ky-thuy-tu-o-ngu-hanh-son-3195770.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g5-station-4-5",
+        "title": "Vân Thông",
+        "lead": "Vân Thông là một tên hang động ở danh thắng Ngũ Hành Sơn. Ta có thể tìm hiểu cảnh quan bằng ảnh đã kiểm chứng, không tự đi vào hang.",
+        "prompt": "Em đề xuất quy tắc an toàn khi quan sát hang động.",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/bia-ma-nhai-tai-danh-thang-ngu-hanh-son",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g5-station-4-6",
+        "title": "Linh Nham",
+        "lead": "Linh Nham cũng được nhắc trong tư liệu ma nhai ở Ngũ Hành Sơn. Hãy tìm hiểu sự đa dạng của hang động, kiến trúc và văn hóa vùng núi.",
+        "prompt": "Em nói một điều cần bảo vệ tại danh thắng.",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/bia-ma-nhai-tai-danh-thang-ngu-hanh-son",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g5-station-4-7",
+        "title": "Tàng Chơn",
+        "lead": "Động Tàng Chơn gắn với tư liệu văn hóa và ma nhai của danh thắng. Cần ghi đúng tên hang để không nhầm với những động khác.",
+        "prompt": "Em phân biệt tên các hang từng học.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-4-8",
+        "title": "Ma nhai",
+        "lead": "Chữ khắc trên vách đá là tư liệu quý giúp ta đọc dấu ấn của người xưa. Hãy tưởng tượng mỗi văn bản như một trang sách cần gìn giữ.",
+        "prompt": "Vì sao không được tự khắc chữ lên đá?",
+        "photo": null,
+        "sourceUrl": "https://danangfantasticity.com/cn/di-san-unesco-vi/bia-ma-nhai-tai-danh-thang-ngu-hanh-son",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g5-station-4-9",
+        "title": "Đá mỹ nghệ Non Nước",
+        "lead": "Từ bàn tay khéo léo, người thợ tạo ra các sản phẩm đá mỹ nghệ. Khi tìm hiểu, em cần phân biệt nguyên liệu sản xuất với núi đá thuộc danh thắng cần bảo vệ.",
+        "prompt": "Em nêu một cách giữ nghề và bảo vệ cảnh quan.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  },
+  "g5-lua-ma-chau": {
+    "title": "Lụa Mã Châu",
+    "grade": 5,
+    "cards": [
+      {
+        "id": "g5-lua-ma-chau-1",
+        "title": "Lụa Mã Châu",
+        "lead": "Hãy quan sát bề mặt tấm lụa trong ảnh. Đây là sản phẩm theo chú thích của tác giả, không phải ảnh công đoạn dệt. Từng sợi vải gợi nhắc công sức của người trồng dâu, nuôi tằm và dệt lụa.",
+        "prompt": "Em mô tả màu sắc và chất liệu nhìn thấy.",
+        "photo": {
+          "src": "/learning/grade45/photos/ma-chau.webp",
+          "caption": "Sản phẩm lụa Mã Châu theo chú thích của tác giả; không phải ảnh xưởng hay công đoạn dệt.",
+          "author": "Ptdtch",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_m%C3%A3_ch%C3%A2u_2.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "39641ef0f7398bf148c3fca157641ea8230ca2e8a754490436be4c94af2999f8"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-lua-ma-chau-2",
+        "title": "Cây dâu và con tằm",
+        "lead": "Chuyến đi của một tấm lụa bắt đầu từ lá dâu và con tằm. Qua vòng đời của tằm, em hiểu thêm nơi sợi tơ bắt nguồn.",
+        "prompt": "Em kết nối cây dâu, tằm và kén.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-lua-ma-chau-3",
+        "title": "Tơ và hoa văn",
+        "lead": "Từ tơ, người thợ chuẩn bị nguyên liệu rồi dệt thành vải với hoa văn đa dạng. Hãy quan sát mẫu vải thật hoặc thiết kế mẫu trên giấy.",
+        "prompt": "Em tạo hoa văn gợi nhớ cảnh đẹp quê mình.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-lua-ma-chau-4",
+        "title": "Đông Yên và Thi Lai",
+        "lead": "Tư liệu lịch sử nghề tơ lụa xứ Quảng còn nhắc đến Đông Yên và Thi Lai. Hãy xem sự gắn bó giữa nghề tằm tang, đồng bằng ven sông và giao thương.",
+        "prompt": "Vì sao dòng sông có thể gắn với làng nghề?",
+        "photo": null,
+        "sourceUrl": "https://hoianheritage.danang.gov.vn/vi/trao-doi-chuyen-nganh/chuyen-de-nghien-cuu-trao-doi/to-tam-quang-nam-trong-con-duong-to-lua-tren-bien-648.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g5-lua-ma-chau-5",
+        "title": "Lụa và thương cảng Hội An",
+        "lead": "Tơ lụa từng gắn với các hoạt động trao đổi hàng hóa của vùng đất Quảng. Từ một tấm vải, em có thể tìm hiểu câu chuyện lao động và giao thương.",
+        "prompt": "Em kể hành trình tưởng tượng của một tấm lụa tới người dùng.",
+        "photo": null,
+        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/lang-nghe-det-vai-to-lua-ma-chau-cham-vao-soi-to-ngan-nam-xu-quang",
+        "sourceNote": "Nguồn đọc tham khảo"
+      }
+    ]
+  },
+  "g5-station-5": {
+    "title": "Sâm Ngọc Linh",
+    "grade": 5,
+    "cards": [
+      {
+        "id": "g5-station-5-1",
+        "title": "Sâm Ngọc Linh",
+        "lead": "Ảnh tư liệu cây sâm tại Măng Ri giúp em quan sát đặc điểm hình thái. Đây là tư liệu ngoài Đà Nẵng, không phải bằng chứng nhận biết sâm thật hoặc xác nhận công dụng chữa bệnh.",
+        "prompt": "Em mô tả những phần cây quan sát được.",
+        "photo": {
+          "src": "/learning/grade45/photos/sam.webp",
+          "caption": "Cây sâm Ngọc Linh tại Măng Ri theo nguồn ảnh; ảnh tham khảo ngoài Đà Nẵng, không dùng xác thực cây/sản phẩm thật giả.",
+          "author": "Sâm Ngọc Linh K5",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "5560c8904b3b369f2969d40ba62891cfefe44f7d649d849c2d99df7cdd51867a"
+        },
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-5-2",
+        "title": "Vùng núi và tán rừng",
+        "lead": "Cây sâm gắn với điều kiện sinh thái đặc thù của rừng miền núi. Tán cây và độ ẩm là những yếu tố giúp ta hiểu vì sao bảo vệ rừng có ý nghĩa với nguồn gen.",
+        "prompt": "Em giải thích mối liên hệ giữa rừng và cây sâm.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-5-3",
+        "title": "Vườn bảo tồn Trà Linh",
+        "lead": "Tại Trà Linh, công tác bảo tồn và phát triển giống sâm gắn với việc giữ môi trường rừng. Đây là dịp tìm hiểu vai trò của nghiên cứu và chăm sóc lâu dài.",
+        "prompt": "Vì sao cần bảo tồn nguồn gen cây?",
+        "photo": null,
+        "sourceUrl": "https://samngoclinh.danang.gov.vn/cong-tac-tuan-tra-bao-ve-vuon-bao-ton-sam-ngoc-linh-174.html",
+        "sourceNote": "Nguồn đọc tham khảo"
+      },
+      {
+        "id": "g5-station-5-4",
+        "title": "Người trồng sâm",
+        "lead": "Công việc chăm sóc cây đòi hỏi kiến thức và kiên trì. Tìm hiểu người trồng sâm là tìm hiểu sinh kế miền núi, không phải quảng cáo sản phẩm.",
+        "prompt": "Em muốn hỏi người chăm sóc cây điều gì?",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      },
+      {
+        "id": "g5-station-5-5",
+        "title": "Gìn giữ dược liệu",
+        "lead": "Kiến thức bản địa và nghiên cứu khoa học đều có vai trò trong việc tìm hiểu dược liệu. Khi đọc thông tin về sâm, em cần phân biệt chứng cứ khoa học với lời quảng cáo.",
+        "prompt": "Em nêu một cách kiểm tra thông tin đáng tin cậy.",
+        "photo": null,
+        "sourceUrl": null,
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+      }
+    ]
+  }
+}

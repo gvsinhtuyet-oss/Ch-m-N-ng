@@ -89,8 +89,8 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
       @media(prefers-reduced-motion:reduce){.cdn-extra .cdn-tile{transition:none;transform:none!important}}
     `}</style>
     <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',position:'sticky',top:0,zIndex:1,padding:'4px 12px',background:'linear-gradient(105deg,#07576c,#00837e)',color:'white'}}>
-      {active<0?<strong>🧭 Khám phá thêm</strong>:<button type="button" style={{minHeight:44,fontWeight:800}} onClick={()=>go(-1)}>‹ Quay lại</button>}
-      <button type="button" style={{minHeight:44,minWidth:48}} onClick={close}>Đóng ✕</button>
+      {active<0?<strong>🧭 Khám phá thêm</strong>:<button type="button" style={{minHeight:44,fontWeight:800,background:'transparent',border:0,color:'#fff',padding:'0 8px'}} onClick={()=>go(-1)}>‹ Quay lại</button>}
+      <button type="button" style={{minHeight:44,minWidth:48,background:'transparent',border:0,color:'#fff',padding:'0 8px'}} onClick={close}>Đóng ✕</button>
     </div>
     <div style={{padding:12,lineHeight:1.45,overflowWrap:'anywhere'}}>
       {active<0 ? <>
@@ -107,13 +107,16 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
           })}
         </div>
       </> : <>
-      <strong style={{display:'block',fontSize:'1.15em'}}>{page===4||beach?tiles[0]:page===1?tiles[1]:page===2?tiles[3]:tiles[2]}</strong>
+      <div className={page===4?'discovery-gallery-heading':undefined}>
+        <strong style={{display:'block',fontSize:'1.15em'}}>{page===4||beach?tiles[0]:page===1?tiles[1]:page===2?tiles[3]:tiles[2]}</strong>
+        {page===4&&<button className="discovery-listen" type="button" onClick={()=>read()}>{reading?'■ Dừng đọc':<><Volume2 size={18}/> Nghe tên địa danh</>}</button>}
+      </div>
       {(page===4||beach) && beaches.length>0 && <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
         {['Tên và ảnh',...beaches.map(p=>p[0])].map((label,i)=><button type="button" key={label} style={{padding:8,minHeight:44,background:(i===0?page===4:active===i-1)?'#ffdd84':'white',borderRadius:12}} onClick={()=>go(i?i-1:beaches.length+4)}>{label}</button>)}
       </div>}
-      <button type="button" onClick={()=>read()} style={{minHeight:44,color:'#075e75',fontWeight:700}}>
+      {page!==4&&<button type="button" onClick={()=>read()} style={{minHeight:44,color:'#075e75',fontWeight:700,background:'transparent',border:0}}>
         {reading?'■ Dừng đọc':'🔊 Nghe nội dung'}
-      </button>
+      </button>}
       {message && <p role="status">{message}</p>}
       <section key={active}>
         {beach && <>

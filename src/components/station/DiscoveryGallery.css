@@ -1,6 +1,7 @@
 /* The gallery gets its own predictable viewport rather than growing the
    small side panel as images, credits and audio state change. */
 dialog.cdn-extra.cdn-gallery-mode{width:min(1100px,calc(100vw - 24px))!important;max-width:none!important;height:min(810px,calc(100dvh - 24px))!important;max-height:calc(100dvh - 24px)!important;margin:auto!important;overflow-y:auto!important;overflow-x:hidden!important;scrollbar-gutter:stable;scroll-behavior:auto!important;overscroll-behavior:contain;overflow-anchor:none}
+.discovery-gallery-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 9px}
 .discovery-gallery{display:grid;gap:11px;min-width:0;color:#123e54}
 .discovery-groups{display:flex;flex-wrap:wrap;gap:6px}
 .discovery-groups button,.discovery-gallery-controls button,.discovery-listen,.discovery-next-group{border:1px solid #bad5da;background:#fff;color:#155968;border-radius:10px;min-height:42px;padding:7px 12px;font-size:14px;font-weight:750;line-height:1.2;cursor:pointer;touch-action:manipulation}

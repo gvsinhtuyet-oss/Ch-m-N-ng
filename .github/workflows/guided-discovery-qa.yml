@@ -1,0 +1,40 @@
+name: Guided discovery QA (no deployment)
+on:
+  push:
+    branches: [feature/guided-discovery-20261223]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AUTH_FIRESTORE_PROJECT: ''
+      AUTH_FIRESTORE_DATABASE: ''
+      FIRESTORE_PROJECT_ID: ''
+      GOOGLE_CLOUD_PROJECT: ''
+      GEMINI_API_KEY: ''
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npm run lint
+      - run: node --test guided-discovery-test.mjs
+      - run: npm run build
+      - name: Browser checks without production requests
+        run: |
+          npm install --no-save --no-package-lock --no-audit --no-fund puppeteer-core
+          export CHROME_BIN="$(command -v chromium || command -v google-chrome || command -v google-chrome-stable)"
+          test -n "$CHROME_BIN"
+          node guided-discovery-browser-qa.mjs
+          GUIDED_REVIEW_IMAGES=1 node guided-discovery-browser-qa.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: guided-discovery-evidence
+          path: guided-evidence/
+          if-no-files-found: ignore

@@ -1,0 +1,187 @@
+{
+  "photos": [
+    {
+      "title": "Cầu Rồng",
+      "src": "/learning/discovery/guided/dragon-bridge-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge_Da_Nang_2.jpg",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "originalPixels": [
+        5184,
+        3888
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 163790,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Cầu Trần Thị Lý",
+      "src": "/learning/discovery/guided/tran-thi-ly-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tran_Thi_Ly_Bridge.jpg",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "originalPixels": [
+        4032,
+        3024
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 239526,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Suối khoáng nóng Núi Thần Tài",
+      "src": "/learning/discovery/guided/nui-than-tai-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
+      "author": "Linhvvn",
+      "license": "CC BY-SA 4.0",
+      "originalPixels": [
+        5760,
+        3840
+      ],
+      "webpPixels": [
+        1920,
+        1280
+      ],
+      "bytes": 805334,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Thác Tiên",
+      "src": "/learning/discovery/guided/thac-tien-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+      "author": "Congtroidonggiang",
+      "license": "CC BY-SA 4.0",
+      "originalPixels": [
+        5464,
+        3070
+      ],
+      "webpPixels": [
+        1920,
+        1079
+      ],
+      "bytes": 557504,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Thác Trứng Rồng",
+      "src": "/learning/discovery/guided/thac-trung-rong-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+      "author": "Congtroidonggiang",
+      "license": "CC BY-SA 4.0",
+      "originalPixels": [
+        5184,
+        3456
+      ],
+      "webpPixels": [
+        1920,
+        1280
+      ],
+      "bytes": 376216,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Chợ Hàn",
+      "src": "/learning/discovery/guided/cho-han-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHan_Market_Da_Nang.JPG",
+      "author": "Dragfyre",
+      "license": "CC BY-SA 3.0",
+      "originalPixels": [
+        3072,
+        2304
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 448052,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Bảo tàng Điêu khắc Chăm",
+      "src": "/learning/discovery/guided/bao-tang-cham-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Cham_Sculpture.jpg",
+      "author": "Phó Nháy",
+      "license": "Phạm vi công cộng (theo hồ sơ)",
+      "originalPixels": [
+        2592,
+        1944
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 836966,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Lụa Mã Châu",
+      "src": "/learning/discovery/guided/lua-ma-chau-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_m%C3%A3_ch%C3%A2u_2.jpg",
+      "author": "Ptdtch",
+      "license": "CC BY-SA 4.0",
+      "originalPixels": [
+        5312,
+        2988
+      ],
+      "webpPixels": [
+        1080,
+        1920
+      ],
+      "bytes": 130774,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Sâm Ngọc Linh",
+      "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg",
+      "author": "Sâm Ngọc Linh K5",
+      "license": "CC0",
+      "originalPixels": [
+        5304,
+        7952
+      ],
+      "webpPixels": [
+        1281,
+        1920
+      ],
+      "bytes": 592310,
+      "changedCards": 1,
+      "action": "replacement-from-original"
+    },
+    {
+      "title": "Hội quán Phúc Kiến",
+      "src": "/learning/discovery/guided/phuc-kien-hd.webp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fujian_Assembly_Hall%2C_Hoi_An_20190920.jpg",
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "originalPixels": [
+        5184,
+        3456
+      ],
+      "webpPixels": [
+        1920,
+        1280
+      ],
+      "bytes": 491300,
+      "changedCards": 1,
+      "action": "added"
+    }
+  ],
+  "files": 10,
+  "bytes": 4641772,
+  "excluded": "Bánh tét: ảnh gốc có độ nét thực chưa tốt dù kích thước cao; các ảnh còn lại bị giới hạn tải 429 hoặc chưa xác minh trực quan."
+}

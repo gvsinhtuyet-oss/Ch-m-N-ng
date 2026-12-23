@@ -20,3 +20,9 @@ Phạm vi: 25 trạm, 140 tên trong Kho Khám phá thêm (không đồng nhất
 ## Xác minh
 
 15/15 kiểm tra mô-đun dạy học chạy cục bộ với mã TypeScript. Tệp mới đã xác nhận ảnh mở được, kiểm tra SHA Git. Bộ kiểm thử trình duyệt thử nghiệm được bổ sung vào workflow không phát hành; kết quả riêng xem GitHub Actions.
+
+## Đợt bổ sung tiếp theo cùng ngày
+
+Đã kiểm tra 17 URL trực tuyến còn lại: tải được 11, 6 không tải được trong môi trường thử nghiệm (không kết luận lỗi vĩnh viễn). Đối chiếu nội dung ảnh thực tế và tác giả, giấy phép, chú thích Wikimedia cho 11 ảnh. Chuyển sang WebP tối đa 1440 px, không cắt ghép hoặc thêm chi tiết: Tam Thanh, cầu Trần Thị Lý, bánh tét (minh họa món ăn), An Bàng, bài chòi, thác Tiên, thác Trứng Rồng, Non Nước, đèo Hải Vân, sông Hàn, sông Cổ Cò (ảnh cầu). Ảnh cũ dưới 1280 px được giữ đúng độ phân giải, không phóng giả.
+
+**Tổng mới: 89 tên có ảnh cục bộ (34 tên có hồ sơ giấy phép mở), 6 URL trực tuyến chưa tải thành công, 45 tên chưa có ảnh trong app.** 55 tên có ảnh cục bộ vẫn cần kiểm tra nguồn/quyền sử dụng. Danh sách 6 URL cần bổ sung nguồn: Cầu Rồng, Chợ Hàn, Suối khoáng nóng Núi Thần Tài, Cửa Đại, Chợ Cồn, Bảo tàng Đà Nẵng.

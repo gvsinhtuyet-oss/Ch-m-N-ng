@@ -444,3 +444,106 @@ const reviewedPhotos:Record<string, GalleryPhotoCredit> = {
     manifest:'content-review/discovery-gallery-2026-12-23.md'}
 };
 for(const [src,credit] of Object.entries(reviewedPhotos))galleryPhotoCredits[src]={...credit,changes:'Bản JPEG cạnh dài 1280 px do Wikimedia cung cấp; giữ nguyên tệp tải, không cắt ghép.'};
+
+// Previously online photographs: visual match and file-page license rechecked.
+Object.assign(galleryPhotoCredits,{
+  "/learning/discovery/reviewed/tam-thanh.webp": {
+    "caption": "Bãi biển Tam Thanh, ảnh chụp ngày 28/09/2026.",
+    "author": "Darklight786",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 1440 × 928 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/cau-tran-thi-ly.webp": {
+    "caption": "Cầu Trần Thị Lý nhìn từ cầu Rồng qua mặt sông Hàn, 29/07/2018.",
+    "author": "Christophe95",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tran_Thi_Ly_Bridge.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 720 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/banh-tet.webp": {
+    "caption": "Bánh tét đã cắt khoanh, 01/04/2009; ảnh minh họa món ăn, không xác nhận nơi sản xuất tại Đà Nẵng.",
+    "author": "Ron Diggity",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_Tet.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 720 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/an-bang.webp": {
+    "caption": "Bãi biển An Bàng, Hội An, 23/11/2024.",
+    "author": "Alexkom000",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 1440 × 960 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/bai-choi.webp": {
+    "caption": "Một buổi chơi bài chòi tại Hội An, 08/05/2012.",
+    "author": "LÊ TẤN LỘC",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 720 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/thac-tien.webp": {
+    "caption": "Thác Tiên và cầu tại khu du lịch Cổng Trời Đông Giang, ảnh 23/04/2022.",
+    "author": "Congtroidonggiang",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 539 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/thac-trung-rong.webp": {
+    "caption": "Thác Trứng Rồng tại Cổng Trời Đông Giang, ảnh 03/06/2022; không dùng ảnh để đánh giá an toàn dưới nước.",
+    "author": "Congtroidonggiang",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 640 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/non-nuoc.webp": {
+    "caption": "Thuyền thúng trên bãi biển Non Nước, Đà Nẵng, 03/03/2008.",
+    "author": "Vyacheslav Argenberg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANon_nuoc_Basket_boats.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 640 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/deo-hai-van.webp": {
+    "caption": "Đoạn đường đèo Hải Vân, 20/02/2007; ảnh tư liệu không phản ánh tình trạng giao thông hiện nay.",
+    "author": "terence",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hai_Van_pass.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 681 × 1024 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/song-han.webp": {
+    "caption": "Cảnh đô thị Đà Nẵng nhìn từ bên sông Hàn, ảnh tư liệu; không xác nhận hiện trạng.",
+    "author": "Pthhieubilly",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Han_River.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 720 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/song-co-co.webp": {
+    "caption": "Cầu Cổ Cò bắc qua sông Cổ Cò ở Hòa Hải, 06/05/2025; ảnh cầu và khu vực ven sông.",
+    "author": "Lê Huỳnh Bộ",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 720 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  }
+});

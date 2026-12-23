@@ -45,7 +45,7 @@ assert.notEqual(pictures['Suối Mơ – Hà Nha'],pictures['Suối Mơ – Bà 
 const readingOnly=[...names].filter(name=>!pictures[name]&&!online[name]&&!sourcePages[name]);
 assert.deepEqual(Object.keys(galleryReferences).sort(),readingOnly.sort());
 assert.equal(readingOnly.length,20);
-assert.equal(Object.keys(galleryPhotoCredits).length,45);
+assert.equal(Object.keys(galleryPhotoCredits).length,56);
 for(const [file,credit] of Object.entries(galleryPhotoCredits)){
  assert.ok(existsSync('public'+file)&&credit.caption&&credit.manifest,file);
  if(credit.sourceUrl)assert.equal(new URL(credit.sourceUrl).protocol,'https:');
@@ -80,4 +80,4 @@ for(const [name,file] of Object.entries(pictures)){
  if(credit?.sourceUrl) assert.ok(markup.includes(credit.sourceUrl),name);
  if(credit?.reviewNeeded) assert.ok(markup.includes('Chưa xác nhận được nguồn ảnh gốc'),name);
 }
-console.log('140/140 names with image/reading provenance; 20 new reading cards; 78 local photo entries with notes or manifest');
+console.log('140/140 names with image/reading provenance; 20 new reading cards; 89 local photo entries with notes or manifest');

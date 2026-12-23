@@ -210,88 +210,16 @@ export const online:Record<string,{url:string;source:string;author:string;licens
     "author": "Christophe95",
     "license": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "Tam Thanh": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/B%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
-    "author": "Darklight786",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "Cầu Trần Thị Lý": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Tran_Thi_Ly_Bridge.jpg/960px-Tran_Thi_Ly_Bridge.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Tran_Thi_Ly_Bridge.jpg",
-    "author": "Christophe95",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "Bánh tét": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Banh_Tet.jpg/960px-Banh_Tet.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Banh_Tet.jpg",
-    "author": "Ron Diggity",
-    "license": "https://creativecommons.org/licenses/by/2.0"
-  },
-  "An Bàng": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg",
-    "author": "Alexkom000",
-    "license": "https://creativecommons.org/licenses/by/4.0"
-  },
-  "Bài chòi": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG/960px-B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG",
-    "author": "LÊ TẤN LỘC",
-    "license": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "Thác Tiên": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Thac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg/960px-Thac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
-    "author": "Congtroidonggiang",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "Thác Trứng Rồng": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Thac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg/960px-Thac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
-    "author": "Congtroidonggiang",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "Bảo tàng Đà Nẵng": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/B%E1%BA%A3o_t%C3%A0ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
     "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
     "author": "Linhcandng",
     "license": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "Non Nước": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Non_nuoc_Basket_boats.jpg/960px-Non_nuoc_Basket_boats.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File%3ANon_nuoc_Basket_boats.jpg",
-    "author": "Vyacheslav Argenberg",
-    "license": "https://creativecommons.org/licenses/by/2.0"
-  },
-  "Đèo Hải Vân": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Hai_Van_pass.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Hai_Van_pass.jpg",
-    "author": "terence",
-    "license": "https://creativecommons.org/licenses/by/2.0"
-  },
-  "Sông Hàn": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Han_River.jpg/960px-Han_River.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Han_River.jpg",
-    "author": "Pthhieubilly",
-    "license": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "Sông Cổ Cò": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg/960px-C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
-    "author": "Lê Huỳnh Bộ",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  }
 };
 const onlineNotes:Record<string,string>={
-  "Sông Cổ Cò": "Cầu Cổ Cò bắc qua sông Cổ Cò",
   "Bảo tàng Đà Nẵng": "Ảnh tư liệu Bảo tàng Đà Nẵng năm 2018, trước khi chuyển địa điểm",
-  "Thác Tiên": "Thác Tiên tại Cổng Trời Đông Giang",
-  "Thác Trứng Rồng": "Thác Trứng Rồng tại Cổng Trời Đông Giang",
-  "Non Nước": "Thuyền thúng trên bãi biển Non Nước",
-  "Bài chòi": "Bài chòi ở Hội An",
   "Suối khoáng nóng Núi Thần Tài": "Công viên suối khoáng nóng Núi Thần Tài",
-  "An Bàng": "Bãi biển An Bàng tháng 11/2024"
 };
 export const sourcePages:Record<string,string>={
   "Kéo co": "https://baodanang.vn/240-van-dong-vien-du-giai-keo-co-dai-hoi-the-duc-the-thao-thanh-pho-da-nang-3335813.html",

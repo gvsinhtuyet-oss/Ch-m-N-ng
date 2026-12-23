@@ -51,8 +51,9 @@ try{
   await clickText(page,'DẠY NGAY',classroom);await page.waitForSelector(presentation);await text(page,presentation,'Một dòng sông – hai di sản thế giới');
   await width(page,presentation);await page.screenshot({path:join(out,name+'-opening.png')});
   await clickText(page,'Tiếp theo',presentation);await text(page,presentation,'Mỹ Sơn trong thung lũng');
-  assert.ok((await page.$eval(presentation,x=>x.textContent)).includes('chưa có ảnh cục bộ')); // honest fallback
+  await page.waitForFunction(r=>[...document.querySelectorAll(r+' img')].some(i=>i.src.endsWith('/learning/discovery/reviewed/my-son.jpg')&&i.complete&&i.naturalWidth>=1280),{timeout:15000},presentation); // new reviewed photo
   await clickText(page,'Tiếp theo',presentation);await text(page,presentation,'Dấu ấn nhiều thế kỉ');
+  assert.ok((await page.$eval(presentation,x=>x.textContent)).includes('chưa có ảnh cục bộ')); // next point still has honest fallback
   await clickText(page,'Trước',presentation);await text(page,presentation,'Mỹ Sơn trong thung lũng');
   await clickText(page,'Kết thúc',presentation);await page.waitForFunction(r=>!document.querySelector(r),{},presentation);
   assert.equal(calls.filter(c=>/^(POST|PUT|PATCH|DELETE) /.test(c)).length,writesBefore,'Presentation must not write API');

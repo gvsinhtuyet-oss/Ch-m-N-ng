@@ -46,6 +46,8 @@ try{
    assert.ok(await page.$eval(frame,f=>f.textContent.includes('Chưa có ảnh riêng được đối chiếu')));
    assert.ok(await page.$('.discovery-photo-information .discovery-listen'));
    await clickText(page,'.discovery-groups button','Sông quê');
+   await page.waitForFunction(()=>Array.from(document.querySelectorAll('.discovery-gallery-choices>button')).some(b=>b.textContent.includes('Sông Thu Bồn')));
+   await page.evaluate(()=>Array.from(document.querySelectorAll('.discovery-gallery-choices>button')).find(b=>b.textContent.includes('Sông Thu Bồn')).click());
    const river=await loaded(page,'Sông Thu Bồn');assert.ok(river.src.endsWith('/thu-bon-2018.webp'));
    await page.$eval('.discovery-source summary',s=>s.click());
    assert.ok(await page.$('.discovery-source a[href*="commons.wikimedia.org"]'));

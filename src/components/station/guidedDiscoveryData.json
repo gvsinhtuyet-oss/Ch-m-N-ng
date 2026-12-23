@@ -65,7 +65,17 @@
         "title": "Công viên quê em",
         "lead": "Một công viên nhỏ cũng là nơi lưu giữ nhiều kỉ niệm. Buổi sáng, mọi người có thể tập thể dục, trò chuyện và ngắm cây xanh.",
         "prompt": "Em làm gì để giữ công viên sạch?",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/cong-vien-29-3-p4.webp",
+          "caption": "Công viên 29 tháng 3, Đà Nẵng; ảnh tư liệu.",
+          "author": "Martin Lewison from Forest Hills, NY, U.S.A.",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarch_29_Park%2C_Da_Nang_%2849358095917%29.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "aa6887c902525c2b8a27a558d3eb39e855697da567f9e595454be998cc285529"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       },
@@ -74,7 +84,17 @@
         "title": "Chợ quê và chợ phố",
         "lead": "Hãy tưởng tượng em cùng người thân đi chợ. Những quầy rau, cá, bánh và tiếng chào hỏi tạo nên nét gần gũi của nơi mình sống.",
         "prompt": "Em từng đi chợ cùng ai?",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/cho-hoi-an-p4.webp",
+          "caption": "Một buổi chợ ở Hội An.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarket_in_Hoi_An.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "690e749a3e733b08c98e31443cb1436be542ee128bdc423c06272de552028ba3"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
@@ -126,9 +146,19 @@
       {
         "id": "g1-station-4-3",
         "title": "Dấu ấn kiến trúc",
-        "lead": "Nếu nhìn từ trên cao, em sẽ hiểu rõ hơn hình dáng gần vuông của Thành Điện Hải. Những góc thành và tường gạch là dấu tích kiến trúc đáng tìm hiểu.",
-        "prompt": "Em thử vẽ hình dáng ngôi thành.",
-        "photo": null,
+        "lead": "Nhìn tường thành và hào nước, em thấy người xưa đã tạo nên công trình vững chắc như thế nào? Thành có mặt bằng gần vuông; hãy cùng cô hình dung toàn bộ công trình.",
+        "prompt": "Em thử vẽ hình dáng mặt bằng ngôi thành theo lời cô.",
+        "photo": {
+          "src": "/learning/grade1/media/dien-hai-moat.webp",
+          "caption": "Tường thành và hào nước Thành Điện Hải; quan sát một phần kiến trúc, không phải toàn cảnh từ trên cao.",
+          "author": "Botminh24",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_Moat_1.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "0d4840efcf7c52936b1ec3177ec792811a337266055acab95ffc2354c975a474"
+        },
         "sourceUrl": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/thanh-dien-hai-i",
         "sourceNote": "Nguồn đọc tham khảo"
       },
@@ -156,7 +186,17 @@
         "title": "Gìn giữ di tích",
         "lead": "Hôm nay, người lớn chăm sóc và bảo tồn những dấu tích xưa để các thế hệ sau còn được tìm hiểu. Khi tham quan, chúng mình cũng góp một phần nhỏ bằng việc không trèo lên tường và không viết vẽ.",
         "prompt": "Em nhắc bạn giữ gìn di tích thế nào?",
-        "photo": null,
+        "photo": {
+          "src": "/learning/grade1/media/dien-hai-gate.webp",
+          "caption": "Cửa Đông Thành Điện Hải theo chú thích nguồn ảnh, năm 2024.",
+          "author": "Botminh24",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
@@ -172,7 +212,17 @@
         "title": "Ô ăn quan",
         "lead": "Những viên sỏi nhỏ và các ô trên mặt đất có thể trở thành một trò chơi rất vui. Người chơi cần kiên nhẫn, đếm và suy nghĩ trước lượt đi.",
         "prompt": "Em thử đếm số ô cùng cô.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/o-an-quan-p4.webp",
+          "caption": "Trò ô ăn quan trong ngày hội Tết Kỷ Hợi tại Times City; ảnh minh họa cách chơi.",
+          "author": "Newone",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANewone_-_%C3%B4_%C4%83n_quan.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "61be3afb9108a3569ba3a63a1d0926a4211174d9e7a3525f5175d3c563ce893c"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       },
@@ -213,6 +263,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "ee5bdeb67538b81688c6dc6df93693e496af185326031c205676df5bb0458ead"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/nhay-bao-bo-p4.webp",
+          "caption": "Ảnh liên hệ: Trẻ em chuẩn bị chơi nhảy bao bố tại Indonesia; cùng trò chơi, không phải ảnh Đà Nẵng.",
+          "author": "Dhita Gustiani",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWe%27re_ready_to_race%21.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "14d9854b7e6169d5125151fa3d8a2e6720d1559a9ccf29ffe31d746a31f64449"
         }
       },
       {
@@ -222,7 +283,18 @@
         "prompt": "Em có thể đọc một câu đồng dao không?",
         "photo": null,
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/keo-co-hd.webp",
+          "caption": "Ảnh liên hệ: Kéo co — một trò chơi tập thể khác, không phải Rồng rắn lên mây.",
+          "author": "Nguyenxuanvan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AK%C3%A9o_co_Nam.jpg",
+          "changes": "Chuyển WebP, thu nhỏ tối đa 1920 px; giữ tỷ lệ, không cắt ghép, không dùng AI.",
+          "review": "Đối chiếu mô tả, tác giả và giấy phép trên Wikimedia Commons; kiểm tra trực quan ảnh tải từ bản gốc ngày 23/12/2026.",
+          "sha256": "085cf7a24bda9f957e234d15248b6e817461f4e320f1c400ba35ae7095e05549"
+        }
       },
       {
         "id": "g1-station-2-5",
@@ -268,6 +340,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "6384008438e0118d1c61e51e35f0b2b84d62cedb02ee6e78fbef1825faae81e6"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thac-tien-hd.webp",
+          "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Suối Tiên.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "769311c35a13d1e8d032ee9d3529fdae16359e509fd8f8da98c192fe316f0f64"
         }
       },
       {
@@ -277,7 +360,18 @@
         "prompt": "Em sẽ làm gì với rác khi đi dã ngoại?",
         "photo": null,
         "sourceUrl": "https://hoavang.danang.gov.vn/vi/w/khu-sinh-thai-suoi-hoa-53050",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thac-tien-hd.webp",
+          "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Suối Hoa.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "769311c35a13d1e8d032ee9d3529fdae16359e509fd8f8da98c192fe316f0f64"
+        }
       },
       {
         "id": "g1-station-3-3",
@@ -297,6 +391,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "73ea177a9a2499dd345e0d62d8c17d09f13b0e95a537d8dd78f5df342c9bf7d1"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thac-trung-rong-hd.webp",
+          "caption": "Ảnh liên hệ: Thác Trứng Rồng — minh họa dòng nước và cảnh quan miền núi; không phải Suối Lương.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "14c6b6b13cc1adcc47accaa1543a4cd8666f750448520340174882eef015b7a7"
         }
       },
       {
@@ -317,6 +422,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "985bedfdf5ff637d6c76cd19e0ca016c3c6c01d964fc9b58f43887095f2b480e"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thac-tien-hd.webp",
+          "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Suối Mơ – Hà Nha.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "769311c35a13d1e8d032ee9d3529fdae16359e509fd8f8da98c192fe316f0f64"
         }
       },
       {
@@ -337,6 +453,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "3d6f920e45af193496a78d5756da037604f129caf6c0f8cd5ee1d2f48c557415"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/nui-than-tai-hd.webp",
+          "caption": "Ảnh liên hệ: Suối khoáng nóng Núi Thần Tài — minh họa dòng nước và cảnh quan miền núi; không phải Suối Mơ – Bà Nà.",
+          "author": "Linhvvn",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "0da946e450f8da07974198076320bdcb589f376c00797b1f2bc0c9ce82e8f07b"
         }
       },
       {
@@ -346,7 +473,18 @@
         "prompt": "Vì sao mình cần đi cùng người lớn?",
         "photo": null,
         "sourceUrl": "https://baodanang.vn/la-lam-ho-giang-thom-suoi-na-nghe-3305710.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thac-trung-rong-hd.webp",
+          "caption": "Ảnh liên hệ: Thác Trứng Rồng — minh họa dòng nước và cảnh quan miền núi; không phải Suối Nà Nghệ.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "14c6b6b13cc1adcc47accaa1543a4cd8666f750448520340174882eef015b7a7"
+        }
       },
       {
         "id": "g1-station-3-7",
@@ -385,6 +523,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "3b03f137e3d047f8688b27e6ad991c750060668a7315ef55fbffa5ed54fe3933"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thac-tien-hd.webp",
+          "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Thác Grăng.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "769311c35a13d1e8d032ee9d3529fdae16359e509fd8f8da98c192fe316f0f64"
         }
       },
       {
@@ -405,6 +554,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "400301b97a9197a6f7edab03ce43a0f1dded05fcda8e168dbdbf8d5d644008bf"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thac-trung-rong-hd.webp",
+          "caption": "Ảnh liên hệ: Thác Trứng Rồng — minh họa dòng nước và cảnh quan miền núi; không phải Thác Ồ Ồ.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "14c6b6b13cc1adcc47accaa1543a4cd8666f750448520340174882eef015b7a7"
         }
       },
       {
@@ -425,6 +585,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "60d429e82bea0d67e1d2bbf0729ee1310a22d2a27f51ff890f08ae33c60adb29"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thac-tien-hd.webp",
+          "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Hố Giang Thơm.",
+          "author": "Congtroidonggiang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "769311c35a13d1e8d032ee9d3529fdae16359e509fd8f8da98c192fe316f0f64"
         }
       },
       {
@@ -528,6 +699,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "ec4cc5f5c35c72ca9bc10a158c2086607fa126f4d856d12cee520103e3502564"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/com-ga-p4.webp",
+          "caption": "Ảnh liên hệ: Cơm gà Việt Nam, không xác nhận xuất xứ Hội An.",
+          "author": "Taikhuong04",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACom_ga_Viet_Nam_voi_ga_luoc_com_vang_va_nuoc_cham.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "4cfec6e41560750185aca96b722590c4bac4ddb4e14bfaeaa61d91bbdcab7d1f"
         }
       },
       {
@@ -548,6 +730,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "fd44081c6af204e106600255cb4101cee27801923933d362ab79dd803e7fe557"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/banh-trang-nuong-p4.webp",
+          "caption": "Ảnh liên hệ: Bánh tráng Việt Nam; minh họa nguyên liệu, không phải món bánh đập hoàn chỉnh.",
+          "author": "Mini923 from the English Wikipedia.",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARice_paper.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "327b9cee2ad96a8ee348c6525b3a909863bcdaeabb106b30816940f75d343a79"
         }
       },
       {
@@ -568,6 +761,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "4b45a0b3e6d3ad087ecfc0d70f737858ae1c8913aa06801e77856428402af06a"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/banh-trang-p4.webp",
+          "caption": "Ảnh liên hệ: Bánh tráng phơi trên liếp tre; minh họa công đoạn, không xác nhận làng Túy Loan.",
+          "author": "Wanderingspoon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHandmade_rice_paper_wrappers_drying_on_bamboo_mats.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "14292389a0130819e6521160c91ffca30502e79212e643675aa1a85a85c7de99"
         }
       },
       {
@@ -741,20 +945,19 @@
         "title": "Nguyễn Văn Thoại",
         "lead": "Nguyễn Văn Thoại, còn gọi là Thoại Ngọc Hầu, là danh nhân được tìm hiểu qua bài học. Câu chuyện về đóng góp của ông ở vùng Nam Bộ cho ta thấy người quê hương có thể góp sức ở nhiều miền đất nước.",
         "prompt": "Em kể một cách mình có thể giúp cộng đồng.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/thoai-p4.webp",
+          "caption": "Tượng Thoại Ngọc Hầu bên hồ Ông Thoại, An Giang.",
+          "author": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_Tho%E1%BA%A1i_Ng%E1%BB%8Dc_H%E1%BA%A7u.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "a6c440803990bb1d247a89d620f0a40d596422f695221890de0ff36b69d01e15"
+        },
         "sourceUrl": "https://anhai.danang.gov.vn/chi-tiet-tin/group/119/nid/2214/ky-niem-197-nam-ngay-mat-danh-than-thoai-ngoc-hau--nguyen-van-thoai-1829-2-26--phuong-an-hai-tu-bo-sua-chua-nha-tho-tien-hien-lang-an-hai-va-thoai-ngoc-hau",
-        "sourceNote": "Nguồn đọc tham khảo",
-        "referencePhoto": {
-          "src": "/learning/grade2/media/g2s3-thoai.webp",
-          "caption": "Tượng danh tướng Nguyễn Văn Thoại",
-          "author": "Tư liệu GDĐP do giáo viên cung cấp",
-          "sourceUrl": null,
-          "license": "Chưa xác nhận quyền tái sử dụng",
-          "licenseUrl": null,
-          "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
-          "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
-          "sha256": "a6b851cf2c8613d3a681c223a079777704ebcf9ce911d826f991d40d025f5b1e"
-        }
+        "sourceNote": "Nguồn đọc tham khảo"
       },
       {
         "id": "g2-station-3-3",
@@ -778,7 +981,7 @@
       {
         "id": "g2-station-3-4",
         "title": "Nhà lưu niệm",
-        "lead": "Khi thăm một nhà lưu niệm, chúng ta gặp ảnh, tài liệu và câu chuyện về một người đáng kính. Hãy đọc chú thích để biết đâu là chân dung, đâu là hiện vật.",
+        "lead": "Khi đến nhà lưu niệm Huỳnh Thúc Kháng, chúng ta gặp ảnh, tài liệu và câu chuyện về người đáng kính. Em hãy lắng nghe cô kể về ông và nghĩ xem mình muốn biết thêm điều gì.",
         "prompt": "Em sẽ hỏi hướng dẫn viên điều gì?",
         "photo": null,
         "sourceUrl": null,
@@ -793,6 +996,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "c5bb9387e5c5d52480aacf9d7e88e64291c6d766fb33934d9da73a5075c8f0fb"
+        },
+        "contextPhoto": {
+          "src": "/learning/grade3/photos/huynh-thuc-khang.webp",
+          "caption": "Ảnh liên hệ: Chân dung Huỳnh Thúc Kháng; không phải ảnh nhà lưu niệm.",
+          "author": "Không rõ người chụp",
+          "license": "Phạm vi công cộng (theo hồ sơ)",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Vietnam",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mr_Hu%E1%BB%B3nh_Th%C3%BAc_Kh%C3%A1ng.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "f3494c48e23343c4411688d48fa04eed7424f05e7ea77898d3d891633a2a90de"
         }
       }
     ],
@@ -820,6 +1034,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "6ea065d0ac448c89cc8e0acdda244bc5832f08a839052613a99e8ed8416ddae2"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/lang-ngu-ong.webp",
+          "caption": "Ảnh liên hệ: Lăng Ngư Ông Nam Ô, không gian tín ngưỡng làng biển; không phải ảnh buổi lễ Cầu ngư.",
+          "author": "Bánhmỳchảo",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Ng%C6%B0_%C3%94ng_Nam_%C3%94.jpg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "d12b2b60e5da21b5ab9cfaf9dcc6ccf02cab217b5c2fdbc1e9954d65b29f3c6a"
         }
       },
       {
@@ -844,7 +1069,7 @@
       {
         "id": "g2-station-5-3",
         "title": "Mục Đồng",
-        "lead": "Lễ hội Mục Đồng là một nét văn hóa dân gian gắn với làng quê. Hãy cùng cô nghe câu chuyện về ngày hội và quan sát hoạt động của người dân.",
+        "lead": "Lễ hội Mục Đồng là một nét văn hóa dân gian gắn với làng quê. Hãy cùng cô nghe câu chuyện về ngày hội và nghĩ về những hoạt động làm mọi người thêm gắn kết.",
         "prompt": "Em thích hoạt động ngày hội nào?",
         "photo": null,
         "sourceUrl": null,
@@ -859,6 +1084,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "2f8eff8e61e830d8169814e2210231e8798406f155746047b729a23b96513e0e"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/keo-co-hd.webp",
+          "caption": "Ảnh liên hệ: Kéo co — ví dụ sinh hoạt hội làng, không phải ảnh Lễ hội Mục Đồng.",
+          "author": "Nguyenxuanvan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AK%C3%A9o_co_Nam.jpg",
+          "changes": "Chuyển WebP, thu nhỏ tối đa 1920 px; giữ tỷ lệ, không cắt ghép, không dùng AI.",
+          "review": "Đối chiếu mô tả, tác giả và giấy phép trên Wikimedia Commons; kiểm tra trực quan ảnh tải từ bản gốc ngày 23/12/2026.",
+          "sha256": "085cf7a24bda9f957e234d15248b6e817461f4e320f1c400ba35ae7095e05549"
         }
       },
       {
@@ -879,6 +1115,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "9d1bb6ec5440445a6cdc004788d5469ffc9474c83d1065c8d068aa26a20e2a68"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+          "caption": "Ảnh liên hệ: Ruộng lúa Cẩm Kim, Hội An; minh họa đời sống nông nghiệp, không phải ảnh Lễ hội Cầu Bông.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "9f4f0e57bb9cd132a823749c1ad811e4943a688192a793aa7d565b1adcadc194"
         }
       },
       {
@@ -899,6 +1146,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "04376a81c628342454fd45f87ea28f9474f925a36e46047aff050f2d54e70e32"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+          "caption": "Ảnh liên hệ: Ruộng lúa ở Cẩm Kim, Hội An; minh họa mùa vụ, không phải ảnh Lễ hội Mừng lúa mới.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "9f4f0e57bb9cd132a823749c1ad811e4943a688192a793aa7d565b1adcadc194"
         }
       },
       {
@@ -919,6 +1177,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "591e1dc32da3afa72e21bf8928f6bf4e61a2bcd52adb75c208eeca7c425514e3"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/man-thai-p4.webp",
+          "caption": "Ảnh liên hệ: Đình làng Tân Thái, Mân Thái; ví dụ kiến trúc đình làng, không phải đình Túy Loan.",
+          "author": "Linhcandng (thảo luận)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_l%C3%A0ng_T%C3%A2n_Th%C3%A1i%2C_M%C3%A2n_Th%C3%A1i%2C_S%C6%A1n_Tr%C3%A0%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "8c091bb1a40f3a8b3397c13dd55e34ee4c1ce75ebb93907624083bc21dd6c976"
         }
       },
       {
@@ -928,7 +1197,18 @@
         "prompt": "Em nói một điều em quý ở dòng sông.",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/en/le-hoi-truyen-thong/le-hoi-ba-thu-bon",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/grade5/photos/thu-bon-2018.webp",
+          "caption": "Ảnh liên hệ: Sông Thu Bồn — không gian văn hóa ven sông; không phải ảnh Lễ hội Bà Thu Bồn.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thu_Bon_River_in_the_Duy_Xuy%C3%AAn_District.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "b2fd20e013182a08fbf666eea58ec30c9620fd1dbbdbd0fcfdb3001102bbb80c"
+        }
       }
     ],
     "featuredCardId": "g2-station-5-1"
@@ -963,7 +1243,18 @@
         "prompt": "Đảo khác bán đảo như thế nào?",
         "photo": null,
         "sourceUrl": "https://dt.gov.vn/data/chua-hai-tang",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/hon-lao-p4.webp",
+          "caption": "Ảnh liên hệ: Cảnh quan khu bảo tồn biển Cù Lao Chàm; không xác nhận thôn hay bãi tắm riêng.",
+          "author": "Kok Leng Yeo",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACu_Lao_Cham_Marine_Park%2C_Vietnam.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "fc79ac895edf068ee113f19227b5cfec52aa8bf5a056131bec17eec52e7816a1"
+        }
       },
       {
         "id": "g2-station-2-3",
@@ -983,6 +1274,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "45bac6c7f92f65631fa23d9c82c115b13cc31c12b0ce622a21a5ce2137fe9518"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/san-ho-p4.webp",
+          "caption": "Ảnh liên hệ: Rạn san hô ở đảo Kapoposang, Indonesia; minh họa sinh cảnh, không phải Cù Lao Chàm.",
+          "author": "Akram AB",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACoral_reef_Kapoposang_Island.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "ffdebc92a9029fa0b0ea1ff2d7a5aa4489fc4122970b1e5c568af4961e64c712"
         }
       },
       {
@@ -992,7 +1294,18 @@
         "prompt": "Em muốn hỏi người dân đảo điều gì?",
         "photo": null,
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/cang-cu-lao-p4.webp",
+          "caption": "Ảnh liên hệ: Cầu cảng Cù Lao Chàm nhìn từ thuyền; trang nguồn không xác định riêng Bãi Làng.",
+          "author": "Viethavvh",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACulaocham0000.JPG",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "eac2af1b4e79d490e5d93cc4a734d805f6475a0a087e2fdb431cb7604452e4e1"
+        }
       },
       {
         "id": "g2-station-2-5",
@@ -1018,7 +1331,17 @@
         "title": "Rừng và biển",
         "lead": "Cây rừng, nước biển, sinh vật và con người có mối liên hệ với nhau. Bảo vệ một môi trường sống cũng là góp phần bảo vệ các loài sinh vật.",
         "prompt": "Em kể một việc làm bảo vệ rừng và biển.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+          "caption": "Đà Nẵng và bán đảo Sơn Trà nhìn từ trên cao, có rừng xanh và biển.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
@@ -1047,13 +1370,24 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "d51d0dd91c24e9dfa4296c59b48690040e9ba301394d2e39bfb243eac8fc8496"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/det-chieu-p4.webp",
+          "caption": "Ảnh liên hệ: Người thợ dệt chiếu tại Hội An; không xác nhận làng nghề cụ thể.",
+          "author": "Proxodimec",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_03.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "54f3a8eead2df2015f12d972bcb1678ad03499f3d65c36dc1a4afc2a3f593a7d"
         }
       },
       {
         "id": "g2-station-1-2",
         "title": "Bàn Thạch",
-        "lead": "Nhìn chợ chiếu Bàn Thạch, em thấy tấm chiếu gắn với sinh hoạt và việc buôn bán ở làng nghề. Mỗi sản phẩm là thành quả của người dệt chiếu.",
-        "prompt": "Em nhận ra những sản phẩm nào trong ảnh?",
+        "lead": "Tại Bàn Thạch, tấm chiếu gắn với sinh hoạt và việc buôn bán ở làng nghề. Mỗi sản phẩm là thành quả của người dệt chiếu.",
+        "prompt": "Em kể một cách người dân sử dụng chiếu.",
         "photo": null,
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
@@ -1067,6 +1401,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "9a49bbd1c8fd518b575e9a35ee091b44269da4592c177e827092d2869e0a4d07"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/det-chieu-p4.webp",
+          "caption": "Ảnh liên hệ: Người thợ ở Hội An đang dệt chiếu; không phải chợ chiếu Bàn Thạch.",
+          "author": "Proxodimec",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_03.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "54f3a8eead2df2015f12d972bcb1678ad03499f3d65c36dc1a4afc2a3f593a7d"
         }
       },
       {
@@ -1087,6 +1432,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "25db3e4be2d5dc426f26dd2a558a3893861a7b6deb363f79308e516448290d4c"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/det-chieu-phu-yen-p4.webp",
+          "caption": "Ảnh liên hệ: Sợi chiếu nhiều màu và người thợ ở Phú Yên; minh họa kỹ thuật phối màu.",
+          "author": "Proxodimec",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_01.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "fb8191f873fb0f11785c89e6b46b06320ab512e5772c09df4ff299c86b64fc55"
         }
       },
       {
@@ -1107,6 +1463,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "01995df3731184464101319f2c07457e3f61f6a88a7493eb6c311bd58258ba9d"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/det-chieu-p4.webp",
+          "caption": "Ảnh liên hệ: Người thợ dệt chiếu tại Hội An; không xác nhận làng nghề cụ thể.",
+          "author": "Proxodimec",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_03.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "54f3a8eead2df2015f12d972bcb1678ad03499f3d65c36dc1a4afc2a3f593a7d"
         }
       },
       {
@@ -1116,7 +1483,18 @@
         "prompt": "Em kể một điều giống nhau giữa các làng chiếu.",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/nghe-thu-cong-truyen-thong-da-nang/lang-nghe-det-chieu-tai-da-nang",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/cam-kim-p4.webp",
+          "caption": "Ảnh liên hệ: Đồng ngô và hàng cây ở Cẩm Kim, Hội An; cảnh quan làng, không phải ảnh dệt chiếu.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AC%E1%BA%A9m_Kim_Island.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "b1374eabc215b1bbdd0a1bb949efea9ceb450edd5dc9a99f2f8706f35dfb077a"
+        }
       }
     ],
     "featuredCardId": "g2-station-1-4"
@@ -1264,6 +1642,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "de306c123ee9094b26c87f4623927f9e162eb8780b5422c906b432fb68440c05"
+        },
+        "contextPhoto": {
+          "src": "/learning/grade3/photos/co-tu-costumes.webp",
+          "caption": "Ảnh liên hệ: Trang phục Cơ Tu — một ví dụ về sự đa dạng văn hóa; không phải cây nêu của người Co.",
+          "author": "Daderot",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costumes%2C_%28left%29_E_De%2C_Dac_Lac%2C_1970%2C_handmade_cotton_%26_natural_dyes%2C_%28right%29_Co-tu%2C_Quang_Nam%2C_1980%2C_handmade_cotton%2C_indigo%2C_beads_strung_on_weft_-_Vietnamese_Women%27s_Museum_-_Hanoi%2C_Vietnam_-_DSC04067.JPG",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "aac01d5b91cddeef63da05540fbf05e82292757abd920e0d7c4e60a0de06a8b1"
         }
       },
       {
@@ -1303,6 +1692,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "9a05afb291e0478408bea9778de199276cc2aaa7dd432de050141e495a6826fb"
+        },
+        "contextPhoto": {
+          "src": "/learning/grade3/photos/co-tu-costumes.webp",
+          "caption": "Ảnh liên hệ: Trang phục Cơ Tu; không phải ảnh biểu diễn điệu Tung tung – da dá.",
+          "author": "Daderot",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costumes%2C_%28left%29_E_De%2C_Dac_Lac%2C_1970%2C_handmade_cotton_%26_natural_dyes%2C_%28right%29_Co-tu%2C_Quang_Nam%2C_1980%2C_handmade_cotton%2C_indigo%2C_beads_strung_on_weft_-_Vietnamese_Women%27s_Museum_-_Hanoi%2C_Vietnam_-_DSC04067.JPG",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "aac01d5b91cddeef63da05540fbf05e82292757abd920e0d7c4e60a0de06a8b1"
         }
       }
     ],
@@ -1395,7 +1795,18 @@
         "prompt": "Em sẽ giữ bãi biển sạch bằng cách nào?",
         "photo": null,
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/vinh-da-nang-p4.webp",
+          "caption": "Ảnh liên hệ: Vịnh Đà Nẵng nhìn từ tàu hỏa; cảnh quan vùng vịnh, không xác nhận riêng bãi Thanh Bình.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_Bay_1.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "7bb7489a2c58ef5b6d3c06a82b2fea3ddaccbea8105606aeafe83a0dc1e13483"
+        }
       },
       {
         "id": "g3-station-1-6",
@@ -1404,7 +1815,18 @@
         "prompt": "Em nhận biết bán đảo trên bản đồ thế nào?",
         "photo": null,
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+          "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Tiên Sa.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+        }
       },
       {
         "id": "g3-station-1-7",
@@ -1413,7 +1835,18 @@
         "prompt": "Em kể một lý do cần bảo vệ rừng ven biển.",
         "photo": null,
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/bai-but-p4.webp",
+          "caption": "Ảnh liên hệ: Khu nghỉ dưỡng Bãi Bụt, Sơn Trà; ảnh khu vực, không phải toàn cảnh bãi tắm.",
+          "author": "Fa2f",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABai_but_Resort%2C_Da_Nang%2C_Vietnam.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "91c4eaad7d991233ac7755b287ebf4378bd26ef9412813f923c3311c73d28894"
+        }
       },
       {
         "id": "g3-station-1-8",
@@ -1422,7 +1855,18 @@
         "prompt": "Bãi cát khác ghềnh đá ở điểm nào?",
         "photo": null,
         "sourceUrl": "https://baodanang.vn/hoang-so-bai-rang-3196077.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+          "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Rạng (Sơn Trà).",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+        }
       },
       {
         "id": "g3-station-1-9",
@@ -1431,7 +1875,18 @@
         "prompt": "Vì sao nên ghi đủ tên khu vực khi giới thiệu biển?",
         "photo": null,
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+          "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Nam.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+        }
       },
       {
         "id": "g3-station-1-10",
@@ -1440,7 +1895,18 @@
         "prompt": "Em tìm phương bắc trên bản đồ.",
         "photo": null,
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+          "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Bắc.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+        }
       },
       {
         "id": "g3-station-1-11",
@@ -1449,7 +1915,18 @@
         "prompt": "Em đặt một câu hỏi về bờ biển.",
         "photo": null,
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+          "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Con.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+        }
       },
       {
         "id": "g3-station-1-12",
@@ -1458,7 +1935,18 @@
         "prompt": "Em miêu tả màu sắc trong hình dung của mình.",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/en/son-tra-peninsula",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+          "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Cát Vàng.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+        }
       },
       {
         "id": "g3-station-1-13",
@@ -1467,7 +1955,18 @@
         "prompt": "Em nêu một việc giữ an toàn.",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/en/son-tra-peninsula",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+          "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Đá Đen.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+        }
       },
       {
         "id": "g3-station-1-14",
@@ -1476,7 +1975,18 @@
         "prompt": "Em muốn hỏi người làm nghề cá điều gì?",
         "photo": null,
         "sourceUrl": "https://baodanang.vn/duoi-anh-binh-minh-3344908.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/man-thai-p4.webp",
+          "caption": "Ảnh liên hệ: Đình làng Tân Thái ở Mân Thái; ảnh công trình văn hóa làng biển, không phải ảnh bãi tắm.",
+          "author": "Linhcandng (thảo luận)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_l%C3%A0ng_T%C3%A2n_Th%C3%A1i%2C_M%C3%A2n_Th%C3%A1i%2C_S%C6%A1n_Tr%C3%A0%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "8c091bb1a40f3a8b3397c13dd55e34ee4c1ce75ebb93907624083bc21dd6c976"
+        }
       },
       {
         "id": "g3-station-1-15",
@@ -1485,7 +1995,18 @@
         "prompt": "Em sẽ nói tên bãi biển thế nào?",
         "photo": null,
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/bien-dong-p4.webp",
+          "caption": "Ảnh liên hệ: Công viên Biển Đông, khu vực Phạm Văn Đồng; ảnh công viên ven biển, không phải toàn cảnh bãi tắm.",
+          "author": "Leanh2001",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AC%C3%B4ng_vi%C3%AAn_Bi%E1%BB%83n_%C4%90%C3%B4ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "b8b310a0fe14f14a9b7261a80c9db9d20a01b1a655cf2d82a1afb36c8b1875a9"
+        }
       },
       {
         "id": "g3-station-1-16",
@@ -1505,6 +2026,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "8a20307ba05b0d6fab0bb3095f6b3e47fe35553455e210a1661a03d36953e544"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/son-tra-panorama-p4.webp",
+          "caption": "Ảnh liên hệ: Dải biển nhìn từ Sơn Trà (ảnh Mỹ Khê); không xác nhận riêng Bắc Mỹ An.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMy_Khe_Beach_seen_from_the_Son_Tra_Mountain.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "a0db30a2b125f17a9c8fb6c52600ce630476c2dee1204c2da79a7d38a069a4a4"
         }
       },
       {
@@ -1514,7 +2046,18 @@
         "prompt": "Em nhắc bạn không bỏ rác trên cát thế nào?",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/kham-pha/top-bai-bien-dep-tai-da-nang",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/my-khe-panorama.webp",
+          "caption": "Ảnh liên hệ: Bãi biển Mỹ Khê, dải biển gần khu Mỹ An; không phải ảnh riêng Mỹ An.",
+          "author": "Jpatokal",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Coastline.jpg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "e1678546ca54617d49a47000f31658b90b7cf8ea97e636b4edec50fecf6fa86a"
+        }
       },
       {
         "id": "g3-station-1-18",
@@ -1542,7 +2085,18 @@
         "prompt": "Em nhận xét vì sao cần ghi rõ địa danh.",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/kham-pha/nhung-diem-den-khong-nen-bo-lo-quanh-pho-co-hoi-an",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/reviewed/an-bang.webp",
+          "caption": "Ảnh liên hệ: Bãi An Bàng ở Hội An — cảnh quan ven biển lân cận, không phải Hà My.",
+          "author": "Alexkom000",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "f2b884d213682038476f7f138953d1087fefdecafc44e9a54a40db64323c27cd"
+        }
       },
       {
         "id": "g3-station-1-20",
@@ -1589,7 +2143,18 @@
         "prompt": "Em muốn hỏi một người bán cá điều gì?",
         "photo": null,
         "sourceUrl": "https://baodanang.vn/nhon-nhip-cho-ca-binh-minh-3297323.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/reviewed/tam-thanh.webp",
+          "caption": "Ảnh liên hệ: Bãi biển Tam Thanh — cảnh quan ven biển phía nam, không phải Bình Minh.",
+          "author": "Darklight786",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "e1f6da6b816bd3fc2ab4c319964a9625742c59fbe5735587357b5da71cbd3cfd"
+        }
       },
       {
         "id": "g3-station-1-23",
@@ -1617,7 +2182,18 @@
         "prompt": "Ngư dân làm công việc gì?",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/cn/bien-tam-tien-cham-nhip-cho-ca-giua-mien-bien-nguyen-so",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/tam-tien-p4.webp",
+          "caption": "Ảnh liên hệ: Vùng nuôi tôm trên cát ở Tam Tiến; ảnh cảnh quan sinh kế, không phải bãi tắm.",
+          "author": "Nghiem DangVi",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AV%C3%B9ng_nu%C3%B4i_t%C3%B4m_tr%C3%AAn_c%C3%A1t_x%C3%A3_Tam_Ti%E1%BA%BFn_-_N%C3%BAi_Th%C3%A0nh_-_Qu%E1%BA%A3ng_Nam_-_panoramio.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "5cba73e39dc25fb9e94588a4a94417717315cf77f888c59499d4636090113eff"
+        }
       },
       {
         "id": "g3-station-1-25",
@@ -1626,7 +2202,18 @@
         "prompt": "Em thử nói tên đầy đủ hai nơi để phân biệt.",
         "photo": null,
         "sourceUrl": "https://baodanang.vn/bai-bien-rang-nui-thanh-thien-duong-bien-hoang-so-phia-nam-quang-nam-3157087.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/grade3/photos/ban-than.webp",
+          "caption": "Ảnh liên hệ: Bàn Than, vùng ven biển Núi Thành; không phải biển Rạng.",
+          "author": "Giám Định",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ban_Than_cliff%2C_Nui_Thanh%2C_Quang_Nam%2C_Viet_Nam.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "997415613e59bd8659b91b37ffccad7214b0f12990590be2928bf98b5f84060b"
+        }
       }
     ],
     "featuredCardId": "g3-station-1-20"
@@ -1672,6 +2259,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "87c97c625d894e1d5ac7fc220557aa8a03f09d8a23c58d83eeb3e3b10125290f"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/ca-com-p4.webp",
+          "caption": "Ảnh liên hệ: Cá cơm ướp muối dùng sản xuất nước mắm ở Phú Quốc; ảnh liên hệ cách chế biến.",
+          "author": "Frank Fox",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnchovies_for_the_production_of_Fish_sauce.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "f7eb783668a5351f73cf69112659a13443a5c499564c4cfb2f65074afa6840fe"
         }
       },
       {
@@ -1692,6 +2290,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "da868635aa9047b8b1522c5e5f38bfd01fdaf53a4e988f9ed7c8625a59212754"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/nuoc-mam-p4.webp",
+          "caption": "Ảnh liên hệ: Thùng ướp cá làm nước mắm ở Phú Quốc; minh họa công đoạn, không phải làng nghề Đà Nẵng.",
+          "author": "Stefan from Dresden, Germany",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFish_sauce_factory%2C_Phu_Quoc.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "3ce186dfc26fd82722ecde19e37eda907192512e40a36cb0a8a5b9b643248580"
         }
       },
       {
@@ -1701,7 +2310,18 @@
         "prompt": "Nam Ô và Cửa Khe cùng làm sản phẩm gì?",
         "photo": null,
         "sourceUrl": "https://thangan.danang.gov.vn/chi-tiet-tin/group/153/nid/22000/cua-khe--danh-thuc-tiem-nang-du-lich-cong-dong-tu-lang-nghe-nuoc-mam-truyen-thong",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/nuoc-mam-p4.webp",
+          "caption": "Ảnh liên hệ: Thùng ướp cá làm nước mắm tại Phú Quốc; minh họa nghề cùng loại, không phải Cửa Khe.",
+          "author": "Stefan from Dresden, Germany",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFish_sauce_factory%2C_Phu_Quoc.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "3ce186dfc26fd82722ecde19e37eda907192512e40a36cb0a8a5b9b643248580"
+        }
       },
       {
         "id": "g3-station-4-5",
@@ -1710,7 +2330,18 @@
         "prompt": "Em thử giới thiệu một nghề biển bằng lời của mình.",
         "photo": null,
         "sourceUrl": "https://baodanang.vn/san-xuat-nuoc-mam-truyen-thong-thua-tren-san-nha-3014134.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/ca-com-p4.webp",
+          "caption": "Ảnh liên hệ: Cá cơm ướp muối làm nước mắm tại Phú Quốc; không phải ảnh cơ sở Tam Thanh hoặc An Hòa.",
+          "author": "Frank Fox",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnchovies_for_the_production_of_Fish_sauce.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "f7eb783668a5351f73cf69112659a13443a5c499564c4cfb2f65074afa6840fe"
+        }
       }
     ],
     "featuredCardId": "g3-station-4-2"
@@ -1760,11 +2391,22 @@
       {
         "id": "g3-station-5-3",
         "title": "Tre và bàn tay người thợ",
-        "lead": "Treo một chiếc thúng hoàn chỉnh trước mắt, ta thường quên công sức người thợ chuẩn bị tre và tạo thân thúng. Nghề truyền thống đòi hỏi sự bền bỉ.",
+        "lead": "Nhìn chiếc thúng, ta dễ nhận ra từng nan tre đan thành thân tròn. Để làm một sản phẩm như thế, người thợ phải chọn tre, vót nan và đan rất cẩn thận.",
         "prompt": "Em hãy vẽ một mẫu thúng trên giấy.",
         "photo": null,
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/thung-chai-p4.webp",
+          "caption": "Ảnh liên hệ: Thuyền thúng tre Việt Nam tại bảo tàng Douarnenez; quan sát cấu tạo thân thúng.",
+          "author": "Deep silence (Mikaël Restoux)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABasket_boat.JPG",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "3e5c5d53b21390382711878975229f4abda45dfa1af0e8f6e09bc54ff8389eb8"
+        }
       },
       {
         "id": "g3-station-5-4",
@@ -1773,7 +2415,18 @@
         "prompt": "Em kể một công dụng của thuyền thúng.",
         "photo": null,
         "sourceUrl": "https://namphuoc.danang.gov.vn/chi-tiet-tin/group/119/nid/4788/nam-phuoc-dua-du-lich-cong-dong-tra-nhieu-tiep-can-thi-truong-lu-hanh",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/tra-nhieu-p4.webp",
+          "caption": "Ảnh liên hệ: Cầu trong rừng dừa nước Trà Nhiêu; ảnh cảnh quan, không phải xưởng đan thúng.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATra_Nhieu_Nipa_Palm_Forest_5.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "6605ec742b042423ca637440b9c4117937e9a8cd35808b43f8a915c36f29a918"
+        }
       }
     ],
     "featuredCardId": "g3-station-5-2"
@@ -1895,6 +2548,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "93166311c0938e00827f0be4387cde9047e2cee28afddbe0d13a17343586074e"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+          "caption": "Ảnh liên hệ: Cây sâm Ngọc Linh — minh họa loài cây gắn với vùng núi; không phải toàn cảnh dãy núi.",
+          "author": "Sâm Ngọc Linh K5",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
         }
       }
     ],
@@ -1960,6 +2624,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "113431cbaab42083cddd3ec7b0521de159e1763cea255597c8360af134c416b0"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/cang-song-han-p4.webp",
+          "caption": "Ảnh liên hệ: Cổng bến Sông Hàn thuộc cảng Đà Nẵng; minh họa bến cảng, không phải cảng Tiên Sa.",
+          "author": "Dragfyre",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASong_Han_Port_DN.JPG",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "3da7e6f60cba794a7312814dd9cb6a091f4802eb6a4167ee91b4b66426bbcea6"
         }
       },
       {
@@ -1969,27 +2644,37 @@
         "prompt": "Em kể một nghề liên quan vận tải.",
         "photo": null,
         "sourceUrl": "https://thangdien.danang.gov.vn/chi-tiet-tin/group/113/nid/4347/don-bay-tu-kinh-te-bien",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/cang-song-han-p4.webp",
+          "caption": "Ảnh liên hệ: Cổng bến Sông Hàn thuộc cảng Đà Nẵng; minh họa hoạt động cảng, không phải cảng Chu Lai.",
+          "author": "Dragfyre",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASong_Han_Port_DN.JPG",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "3da7e6f60cba794a7312814dd9cb6a091f4802eb6a4167ee91b4b66426bbcea6"
+        }
       },
       {
         "id": "g4-station-3-5",
         "title": "Nông nghiệp quê hương",
         "lead": "Từ ruộng lúa, vườn rau đến sản phẩm đặc trưng, nông nghiệp gắn với tài nguyên và công sức con người. Ở mỗi vùng, cách sản xuất có thể khác nhau.",
         "prompt": "Em giải thích tác dụng của sản xuất sạch.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+          "caption": "Ruộng lúa trên đảo Cẩm Kim, Hội An; ảnh cảnh quan.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "9f4f0e57bb9cd132a823749c1ad811e4943a688192a793aa7d565b1adcadc194"
+        },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
-        "referencePhoto": {
-          "src": "/images/real-photos/tra-que-rau.webp",
-          "caption": "Làng rau Trà Quế",
-          "author": "Cổng thông tin du lịch Đà Nẵng",
-          "sourceUrl": "https://danangfantasticity.com/en/lang-rau-tra-que",
-          "license": "Chưa xác nhận quyền tái sử dụng",
-          "licenseUrl": null,
-          "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
-          "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
-          "sha256": "790dd4316a24b77cfcee1dfc3092367145b8bb458867382e40fda1055a99f3ef"
-        }
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       },
       {
         "id": "g4-station-3-6",
@@ -2117,7 +2802,17 @@
         "title": "Gìn giữ di sản",
         "lead": "Những công trình xưa cần được bảo tồn cẩn thận để các thế hệ sau còn được tìm hiểu. Em có thể góp phần bằng cách tôn trọng nội quy và không tác động vào hiện vật.",
         "prompt": "Em viết một lời nhắc khách tham quan.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/reviewed/my-son.jpg",
+          "caption": "Tháp gạch tại Khu đền tháp Mỹ Sơn (ảnh 03/04/2024).",
+          "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-04-03-My_Son-3824.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "89496f0f78a794d226211413a9b9a669c0cd13770b91df0776c14944e1d8307a"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
@@ -2171,7 +2866,17 @@
         "title": "Bãi bồi và làng ven sông",
         "lead": "Dòng sông mang nước và vật liệu bồi đắp ở nhiều nơi. Các bãi bồi, ruộng vườn và làng ven sông phản ánh sự gắn bó của người dân với thiên nhiên.",
         "prompt": "Em nêu một lợi ích và một điều cần lưu ý khi sống ven sông.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+          "caption": "Ruộng lúa trên đảo Cẩm Kim, Hội An; ảnh cảnh quan.",
+          "author": "Christophe95",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "9f4f0e57bb9cd132a823749c1ad811e4943a688192a793aa7d565b1adcadc194"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       },
@@ -2199,7 +2904,17 @@
         "title": "Di sản bên dòng sông",
         "lead": "Dọc dòng Thu Bồn, các làng nghề và hoạt động văn hóa liên hệ với đời sống sông nước. Khám phá dòng sông cũng là khám phá người dân và lịch sử vùng đất.",
         "prompt": "Em chọn một câu chuyện về dòng sông để kể.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/chua-cau-2024-hd.webp",
+          "caption": "Chùa Cầu tại phố cổ Hội An — một công trình di sản trong không gian văn hóa vùng Thu Bồn.",
+          "author": "Chainwit.",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_%28Ch%C3%B9a_C%E1%BA%A7u%29_after_renovation_-_img_03.jpg",
+          "changes": "Chuyển WebP, thu nhỏ tối đa 1920 px; giữ tỷ lệ, không cắt ghép, không dùng AI.",
+          "review": "Đối chiếu mô tả, tác giả và giấy phép trên Wikimedia Commons; kiểm tra trực quan ảnh tải từ bản gốc ngày 23/12/2026.",
+          "sha256": "c95eabe097a88ebed6b354ee1f11eea63dc5337ee4f6291617480b63f653ffd7"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
@@ -2236,7 +2951,18 @@
         "prompt": "Vì sao chuông phát ra âm thanh?",
         "photo": null,
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/chuong-dong-p4.webp",
+          "caption": "Ảnh liên hệ: Đại hồng chung ở chùa Pháp Vân; minh họa chuông đồng, không phải ảnh sản phẩm Phước Kiều.",
+          "author": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a_Ph%C3%A1p_V%C3%A2n_th10n2022_%28%C4%90%E1%BA%A1i_h%E1%BB%93ng_chung%29.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "575c530b6d6f44f63932a9a0662ba7343c05a456812a120432793ee3e6218c1c"
+        }
       },
       {
         "id": "g4-station-4-3",
@@ -2245,7 +2971,18 @@
         "prompt": "Em phân biệt hình dáng chuông và chiêng như thế nào?",
         "photo": null,
         "sourceUrl": "https://dienban.danang.gov.vn/Portals/0/XUANDIENBAN2026sua.pdf#page=66",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/cong-chieng-p4.webp",
+          "caption": "Ảnh liên hệ: Bộ cồng chiêng Tây Nguyên trưng bày tại bảo tàng ở Buôn Ma Thuột; minh họa nhạc cụ, không xác nhận nơi sản xuất Phước Kiều.",
+          "author": "Đỗ Tuấn Hưng",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATay_Nguyen_gongs.JPG",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "02b86ec2188649e6cab8562f44007327fe950319325409e2c5b38529dee4b4a6"
+        }
       },
       {
         "id": "g4-station-4-4",
@@ -2254,7 +2991,18 @@
         "prompt": "Em chọn hoa văn nào từ quê hương?",
         "photo": null,
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/chuong-dong-p4.webp",
+          "caption": "Ảnh liên hệ: Hoa văn trên chuông ở chùa Pháp Vân; minh họa hoa văn trên sản phẩm đồng, không phải Phước Kiều.",
+          "author": "Phương Huy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a_Ph%C3%A1p_V%C3%A2n_th10n2022_%28%C4%90%E1%BA%A1i_h%E1%BB%93ng_chung%29.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "575c530b6d6f44f63932a9a0662ba7343c05a456812a120432793ee3e6218c1c"
+        }
       },
       {
         "id": "g4-station-4-5",
@@ -2274,6 +3022,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "bb46b6fc3110ab79b9ef02f74d5a549d3436c943a95f172f780682f7c670d272"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/phuoc-kieu.webp",
+          "caption": "Ảnh liên hệ: Cổng làng nghề đúc đồng Phước Kiều; ảnh địa danh, không phải xưởng đúc.",
+          "author": "Linhcandng",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A0ng_%C4%90%C3%BAc_%C4%91%E1%BB%93ng_Ph%C6%B0%E1%BB%9Bc_Ki%E1%BB%81u%2C_%C4%90i%E1%BB%87n_B%C3%A0n%2C_Qu%E1%BA%A3ng_Nam.jpeg",
+          "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
+          "review": "Đã đối chiếu trang nguồn và xem ảnh",
+          "sha256": "66eaef6018caea4364f64d29a13cd2439bdae1c26f3ba71cfe669c05fd7df220"
         }
       }
     ],
@@ -2301,6 +3060,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "31d2af57b7ea4729a52a55d1c091191f4e35776509f98596da9c9506ff70212c"
+        },
+        "contextPhoto": {
+          "src": "/learning/grade1/media/dien-hai-gate.webp",
+          "caption": "Ảnh liên hệ: Thành Điện Hải — một di tích lịch sử quê hương cần gìn giữ; không phải địa đạo Kỳ Anh.",
+          "author": "Botminh24",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
         }
       },
       {
@@ -2321,6 +3091,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "6cf7b6e5b2eacb7ded91853bb2a02b17ce02d0e4d7662dc5208bc2b0ec7280e2"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/man-thai-p4.webp",
+          "caption": "Ảnh liên hệ: Đình Tân Thái, Mân Thái — ví dụ kiến trúc đình làng; không phải đình Thạch Tân.",
+          "author": "Linhcandng (thảo luận)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_l%C3%A0ng_T%C3%A2n_Th%C3%A1i%2C_M%C3%A2n_Th%C3%A1i%2C_S%C6%A1n_Tr%C3%A0%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "8c091bb1a40f3a8b3397c13dd55e34ee4c1ce75ebb93907624083bc21dd6c976"
         }
       },
       {
@@ -2341,6 +3122,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "9dd128aa692aa51d99fe1b8d17ef8995ce87d782be43fb12ff57a84190684855"
+        },
+        "contextPhoto": {
+          "src": "/learning/grade1/media/dien-hai-gate.webp",
+          "caption": "Ảnh liên hệ: Thành Điện Hải — di tích lịch sử ở Đà Nẵng; không phải ảnh Mẹ Nhu.",
+          "author": "Botminh24",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
         }
       },
       {
@@ -2361,6 +3153,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "f2ed60bf05aa0b2dd209bc441e055f98b560491c9ff4c1f8883386cdbb748d55"
+        },
+        "contextPhoto": {
+          "src": "/learning/grade1/media/dien-hai-gate.webp",
+          "caption": "Ảnh liên hệ: Thành Điện Hải — ví dụ về bảo tồn di tích; không phải khu lưu niệm Mẹ Nhu.",
+          "author": "Botminh24",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
         }
       }
     ],
@@ -2407,6 +3210,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "a67f041444506d94af0b3324b0ae886bbd3f748cf40aef97d918445cc6a91833"
+        },
+        "contextPhoto": {
+          "src": "/learning/grade45/photos/bana.webp",
+          "caption": "Ảnh liên hệ: Cảnh khu vực Bà Nà; không xác nhận riêng khu rừng Núi Chúa.",
+          "author": "Suicasmo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_20190920.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "fc3328183dd93ccc3e0b8f135cd67f7812095cb25a166c56d7531521b83dd3d6"
         }
       },
       {
@@ -2518,7 +3332,18 @@
         "prompt": "Vì sao chữ khắc cổ quý giá?",
         "photo": null,
         "sourceUrl": "https://baodanang.vn/kham-pha-son-ky-thuy-tu-o-ngu-hanh-son-3195770.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/hoa-nghiem-p4.webp",
+          "caption": "Ảnh liên hệ: Tượng Quan Âm trong hang tại Ngũ Hành Sơn; trang nguồn chưa xác định chắc động Hoa Nghiêm.",
+          "author": "Jean-Pierre Dalbéra",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AQuan_Am_Montagne_de_Marbre%2C_Danang.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "c29b5db59fa1341e3caae7d19158f5f616bcc4b4587dd96ac1f0921999b4a3c6"
+        }
       },
       {
         "id": "g5-station-4-5",
@@ -2527,7 +3352,18 @@
         "prompt": "Em đề xuất quy tắc an toàn khi quan sát hang động.",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/bia-ma-nhai-tai-danh-thang-ngu-hanh-son",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/hang-da-p4.webp",
+          "caption": "Ảnh liên hệ: Điện thờ trong hang tại Ngũ Hành Sơn; ảnh cùng danh thắng, không xác nhận tên động Vân Thông.",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACave_Temple%2C_Marble_Mountains%2C_Danang%2C_Vietnam_%282560416896%29.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "963edc10442efac10ee5ac69fcdd97000fafa0425099e39f123de21f9a8cbe5a"
+        }
       },
       {
         "id": "g5-station-4-6",
@@ -2536,7 +3372,18 @@
         "prompt": "Em nói một điều cần bảo vệ tại danh thắng.",
         "photo": null,
         "sourceUrl": "https://danangfantasticity.com/bia-ma-nhai-tai-danh-thang-ngu-hanh-son",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/hang-da-p4.webp",
+          "caption": "Ảnh liên hệ: Điện thờ trong hang tại Ngũ Hành Sơn; ảnh cùng danh thắng, không xác nhận tên động Linh Nham.",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACave_Temple%2C_Marble_Mountains%2C_Danang%2C_Vietnam_%282560416896%29.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "963edc10442efac10ee5ac69fcdd97000fafa0425099e39f123de21f9a8cbe5a"
+        }
       },
       {
         "id": "g5-station-4-7",
@@ -2545,7 +3392,18 @@
         "prompt": "Em phân biệt tên các hang từng học.",
         "photo": null,
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/hang-da-p4.webp",
+          "caption": "Ảnh liên hệ: Điện thờ trong hang tại Ngũ Hành Sơn; ảnh cùng danh thắng, không xác nhận tên động Tàng Chơn.",
+          "author": "yeowatzup",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACave_Temple%2C_Marble_Mountains%2C_Danang%2C_Vietnam_%282560416896%29.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "963edc10442efac10ee5ac69fcdd97000fafa0425099e39f123de21f9a8cbe5a"
+        }
       },
       {
         "id": "g5-station-4-8",
@@ -2565,6 +3423,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "ff0b466abf31fb21c1ce4b6924a7ea260b938b0804d1d0aa1b6c18e779e96925"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/reviewed/huyen-khong.jpg",
+          "caption": "Ảnh liên hệ: Động Huyền Không, Ngũ Hành Sơn; ảnh không gian hang, không phải ảnh cận cảnh chữ ma nhai.",
+          "author": "Chainwit.",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Nang_-_%C3%90%E1%BB%99ng_Huy%E1%BB%81n_Kh%C3%B4ng_(2024)_-_img_07.jpg",
+          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
+          "review": "Hồ sơ giấy phép mở hiện có",
+          "sha256": "bb0fbee77b3ba0715dcaba0cdf48cdd9a1851b7623ef6a2282599a7dd148efc2"
         }
       },
       {
@@ -2585,6 +3454,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "b0d4369520191bfa69d1bf3e8bf0a0419df0ffbe777b39b89494d6d07c46558d"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/tuong-da-p4.webp",
+          "caption": "Ảnh liên hệ: Tác phẩm đá tại khu vực Ngũ Hành Sơn; không xác nhận xưởng chế tác Non Nước.",
+          "author": "Martin Lewison from Forest Hills, NY, U.S.A.",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStone_sculpture%2C_Ngu_Hanh_Son%2C_Da_Nang_%2849357080567%29.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "bcb7cfd0125ad733046fc731a255d3c51eb85531aa9f0927b36782ba9c2e352b"
         }
       }
     ],
@@ -2618,25 +3498,24 @@
         "title": "Cây dâu và con tằm",
         "lead": "Chuyến đi của một tấm lụa bắt đầu từ lá dâu và con tằm. Qua vòng đời của tằm, em hiểu thêm nơi sợi tơ bắt nguồn.",
         "prompt": "Em kết nối cây dâu, tằm và kén.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/tam-hoi-an-p4.webp",
+          "caption": "Tằm nuôi tại một cơ sở thủ công ở Hội An; ảnh tư liệu.",
+          "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Dennis G. Jarvis Alternative names pseudonym: archer10; Archer10 Description photographer Authority file : Q122977591 creator QS:P170,Q122977591 .mw-parser-output .note{background-position:left 7px top 50%;padding:0.5em 0.5em 0.5em 40px;margin:0.5em 0;overflow:hidden;background-color:var(--background-color-base,#fff);color:var(--color-base,#202122);background-repeat:no-repeat;border:1px solid var(--border-color-base,#ddd)}.mw-parser-output .note-inline{display:inline-block;vertical-align:middle}.mw-parser-output .note-info{background-color:var(--background-color-base,#fff);color:var(--color-base,#202122);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/e/ec/OOjs_UI_icon_information-progressive.svg\");background-size:25px;border:1px solid var(--border-color-progressive,#6485d1);padding-left:40px;min-height:25px}.mw-parser-output .note-reminder{background-color:var(--background-color-warning-subtle,#fdf2d5);color:var(--color-base,#202122);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/a/a8/OOjs_UI_icon_lightbulb-yellow.svg\");background-size:25px;border:1px solid var(--border-color-content-removed,#ffe49c);min-height:25px}.mw-parser-output .note-warn{background-color:var(--background-color-warning-subtle,#fdf2d5);color:var(--color-base,#202122);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/3/3b/OOjs_UI_icon_alert-warning.svg\");background-size:25px;border:1px solid var(--border-color-content-removed,#ffe49c);min-height:25px}.mw-parser-output .note-error{background-color:var(--background-color-error-subtle,#ffe9e5);color:var(--color-base,#202122);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/b/bf/OOjs_UI_icon_notice-destructive.svg\");background-size:25px;border:1px solid var(--border-color-destructive,#f54739);min-height:25px}Please see the license conditions. Also, if used outside WMF projects, the photographer would appreciate if you'd let them know",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASilk_worms.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "c766a37269a796488b4c22fdd9314cb66bd0ccd206b197e59d1cf276dc3d23c5"
+        },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
-        "referencePhoto": {
-          "src": "/images/real-photos/ma-chau-tam.webp",
-          "caption": "Tằm ăn lá dâu",
-          "author": "Thông Thiện – Hoàng Giáp / Báo ảnh Việt Nam – TTXVN",
-          "sourceUrl": "https://vietnam.vnanet.vn/english/english/english/tin-tuc/tam-tangs-silk-36803.html",
-          "license": "Chưa xác nhận quyền tái sử dụng",
-          "licenseUrl": null,
-          "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
-          "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
-          "sha256": "70dbc2f344f99429e61132db45e0dd8e94d992f359d0d62989ccfb3bfa31b882"
-        }
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       },
       {
         "id": "g5-lua-ma-chau-3",
         "title": "Tơ và hoa văn",
-        "lead": "Nhìn những sợi tơ đã nhuộm màu ở Mã Châu, em có thể hình dung bước chuẩn bị cho tấm lụa đẹp. Người thợ sẽ phối và dệt sợi để tạo nên sản phẩm.",
+        "lead": "Từ những sợi tơ, người thợ phối màu và dệt thành tấm lụa đẹp. Hãy nghĩ về công sức người thợ khi tạo nên các hoa văn.",
         "prompt": "Nếu chọn hai màu tơ để dệt vải, em sẽ chọn màu gì? Vì sao?",
         "photo": null,
         "sourceUrl": null,
@@ -2651,6 +3530,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "774378021818e300692b264830568c41e158710547b02927fa741bd271a4089e"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/lua-hoi-an-p4.webp",
+          "caption": "Ảnh liên hệ: Cửa hàng lụa và tranh ở Hội An; minh họa sản phẩm lụa, không phải ảnh sợi tơ Mã Châu.",
+          "author": "Fa2f",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_silk_and_painting_shop_in_Hoi_An.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "b8b833549b84dc3c0b51bb009eed50c760d4854d56b39361ef0082280c227ca2"
         }
       },
       {
@@ -2660,14 +3550,35 @@
         "prompt": "Vì sao dòng sông có thể gắn với làng nghề?",
         "photo": null,
         "sourceUrl": "https://hoianheritage.danang.gov.vn/vi/trao-doi-chuyen-nganh/chuyen-de-nghien-cuu-trao-doi/to-tam-quang-nam-trong-con-duong-to-lua-tren-bien-648.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/lua-ma-chau-hd.webp",
+          "caption": "Ảnh liên hệ: Sản phẩm lụa Mã Châu; liên hệ lịch sử nghề tơ lụa xứ Quảng, không phải ảnh riêng Đông Yên hay Thi Lai.",
+          "author": "Ptdtch",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_m%C3%A3_ch%C3%A2u_2.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "bdd8b0cdeb38afce93e0771e8997699dd62c5dc13f09de933b9abae63d631151"
+        }
       },
       {
         "id": "g5-lua-ma-chau-5",
         "title": "Lụa và thương cảng Hội An",
         "lead": "Tơ lụa từng gắn với các hoạt động trao đổi hàng hóa của vùng đất Quảng. Từ một tấm vải, em có thể tìm hiểu câu chuyện lao động và giao thương.",
         "prompt": "Em kể hành trình tưởng tượng của một tấm lụa tới người dùng.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/lua-hoi-an-p4.webp",
+          "caption": "Cửa hàng lụa và tranh ở Hội An; ảnh tư liệu.",
+          "author": "Fa2f",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_silk_and_painting_shop_in_Hoi_An.jpg",
+          "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
+          "sha256": "b8b833549b84dc3c0b51bb009eed50c760d4854d56b39361ef0082280c227ca2"
+        },
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/lang-nghe-det-vai-to-lua-ma-chau-cham-vao-soi-to-ngan-nam-xu-quang",
         "sourceNote": "Nguồn đọc tham khảo"
       }
@@ -2715,6 +3626,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "93166311c0938e00827f0be4387cde9047e2cee28afddbe0d13a17343586074e"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+          "caption": "Ảnh liên hệ: Sâm Ngọc Linh; minh họa loài cây gắn với rừng, không phải toàn cảnh vùng núi.",
+          "author": "Sâm Ngọc Linh K5",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
         }
       },
       {
@@ -2735,6 +3657,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "1d3fdd6d3444f6ff1b175b84ad17433a952c39302910ceb254ed797b8d23fd95"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+          "caption": "Ảnh liên hệ: Sâm Ngọc Linh; minh họa loài cây được bảo tồn, không phải ảnh vườn Trà Linh.",
+          "author": "Sâm Ngọc Linh K5",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
         }
       },
       {
@@ -2755,6 +3688,17 @@
           "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
           "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
           "sha256": "bde7ba7c219f2f0358e50f2baee799595b0f6c5f586a2930c1513f52d6acebd6"
+        },
+        "contextPhoto": {
+          "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+          "caption": "Ảnh liên hệ: Sâm Ngọc Linh; minh họa cây trồng, không phải ảnh người chăm sóc.",
+          "author": "Sâm Ngọc Linh K5",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
         }
       },
       {
@@ -2762,7 +3706,17 @@
         "title": "Gìn giữ dược liệu",
         "lead": "Kiến thức bản địa và nghiên cứu khoa học đều có vai trò trong việc tìm hiểu dược liệu. Khi đọc thông tin về sâm, em cần phân biệt chứng cứ khoa học với lời quảng cáo.",
         "prompt": "Em nêu một cách kiểm tra thông tin đáng tin cậy.",
-        "photo": null,
+        "photo": {
+          "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+          "caption": "Cây sâm Ngọc Linh tại Măng Ri theo nguồn ảnh; ảnh tham khảo ngoài Đà Nẵng, không dùng xác thực cây/sản phẩm thật giả.",
+          "author": "Sâm Ngọc Linh K5",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }

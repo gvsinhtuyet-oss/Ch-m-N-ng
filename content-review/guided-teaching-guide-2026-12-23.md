@@ -31,3 +31,5 @@ Mỗi lần mở một nội dung phù hợp mục tiêu tiết học. Để ti�
 | 5 – Sâm Ngọc Linh | Vườn bảo tồn Trà Linh | Vì sao cần bảo tồn nguồn gen cây? | Tư liệu chờ xác nhận |
 
 Không thêm lượt đọc/ghi Firestore, không thay đổi tiến độ hay điều kiện hộ chiếu. Không phát hành qua nhánh chính.
+
+**Bổ sung:** mọi nội dung đều có ảnh. Đọc dòng chú thích dưới ảnh trước khi chiếu lớp: nếu ghi “Ảnh liên hệ” thì sử dụng để minh họa khái niệm hoặc cảnh quan chung, không giới thiệu đó là ảnh riêng của địa danh đang học. Ảnh tư liệu cũ gắn nhãn đang xác nhận quyền sử dụng chỉ hiện khi nghiệm thu nội bộ.

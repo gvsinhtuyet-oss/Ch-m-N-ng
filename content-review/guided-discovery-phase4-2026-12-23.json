@@ -1,0 +1,1934 @@
+{
+  "date": "2026-12-23",
+  "notes": "Ảnh thật nguồn mở, có chú thích ảnh liên hệ; chỉ bản QA sử dụng tư liệu cũ chưa xác nhận. Không phát hành chính thức.",
+  "assets": [
+    {
+      "key": "cong-vien-29-3",
+      "title": "Công viên quê em",
+      "filename": "March 29 Park, Da Nang (49358095917).jpg",
+      "caption": "Công viên 29 tháng 3, Đà Nẵng; ảnh tư liệu.",
+      "description": "",
+      "author": "Martin Lewison from Forest Hills, NY, U.S.A.",
+      "date": "3 January 2020, 12:04",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarch_29_Park%2C_Da_Nang_%2849358095917%29.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/March_29_Park%2C_Da_Nang_%2849358095917%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalPixels": [
+        4032,
+        3024
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 604224,
+      "src": "/learning/discovery/guided/cong-vien-29-3-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "aa6887c902525c2b8a27a558d3eb39e855697da567f9e595454be998cc285529"
+    },
+    {
+      "key": "cho-hoi-an",
+      "title": "Chợ quê và chợ phố",
+      "filename": "Market in Hoi An.jpg",
+      "caption": "Một buổi chợ ở Hội An.",
+      "description": "English: A market in Hoi An early in the morning.",
+      "author": "Christophe95",
+      "date": "26 July 2018, 05:42:32",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarket_in_Hoi_An.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Market_in_Hoi_An.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        4032,
+        3024
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 265356,
+      "src": "/learning/discovery/guided/cho-hoi-an-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "690e749a3e733b08c98e31443cb1436be542ee128bdc423c06272de552028ba3"
+    },
+    {
+      "key": "o-an-quan",
+      "title": "Ô ăn quan",
+      "filename": "Newone - ô ăn quan.jpg",
+      "caption": "Trò ô ăn quan trong ngày hội Tết Kỷ Hợi tại Times City; ảnh minh họa trò chơi.",
+      "description": "Tiếng Việt: Trò chơi dân gian ngày tết Kỷ Hợi vi:ô ăn quan tại Times City",
+      "author": "Newone",
+      "date": "2 February 2019",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANewone_-_%C3%B4_%C4%83n_quan.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Newone_-_%C3%B4_%C4%83n_quan.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        3024,
+        4032
+      ],
+      "webpPixels": [
+        1440,
+        1920
+      ],
+      "bytes": 240038,
+      "src": "/learning/discovery/guided/o-an-quan-p4.webp",
+      "pixels": [
+        1200,
+        1600
+      ],
+      "sha256": "61be3afb9108a3569ba3a63a1d0926a4211174d9e7a3525f5175d3c563ce893c"
+    },
+    {
+      "key": "nhay-bao-bo",
+      "title": "Nhảy bao bố",
+      "filename": "We're ready to race!.jpg",
+      "caption": "Trẻ em chuẩn bị nhảy bao bố tại Indonesia; minh họa cùng trò chơi.",
+      "description": "Bahasa Indonesia: Anak-anak sedang bersiap untuk lomba balap karung pada perayaan HUT RI ke-70 di Desa Sumbang, Purwokerto, Jawa Tengah English: The Children are preparing for the sack race at the 70th Indonesian Anniversary in Sumbang Village, Purwokerto, Central Java.",
+      "author": "Dhita Gustiani",
+      "date": "16 August 2015, 16:24:59",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWe%27re_ready_to_race%21.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/We%27re_ready_to_race%21.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1280,
+        853
+      ],
+      "webpPixels": [
+        1280,
+        853
+      ],
+      "bytes": 163674,
+      "src": "/learning/discovery/guided/nhay-bao-bo-p4.webp",
+      "pixels": [
+        1280,
+        853
+      ],
+      "sha256": "14d9854b7e6169d5125151fa3d8a2e6720d1559a9ccf29ffe31d746a31f64449"
+    },
+    {
+      "key": "com-ga",
+      "title": "Cơm gà Hội An",
+      "filename": "Com ga Viet Nam voi ga luoc com vang va nuoc cham.jpg",
+      "caption": "Cơm gà Việt Nam, không xác nhận xuất xứ Hội An.",
+      "description": "Tiếng Việt: Cơm gà là món ăn phổ biến tại Việt Nam, gồm cơm nấu từ nước luộc gà, gà luộc hoặc chiên và các món kèm như dưa leo, rau thơm, nước mắm gừng hoặc nước tương tỏi ớt. Cơm gà có nhiều biến thể vùng miền như cơm gà Hội An, cơm gà Tam Kỳ.",
+      "author": "Taikhuong04",
+      "date": "11 July 2025",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACom_ga_Viet_Nam_voi_ga_luoc_com_vang_va_nuoc_cham.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Com_ga_Viet_Nam_voi_ga_luoc_com_vang_va_nuoc_cham.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1280,
+        1843
+      ],
+      "webpPixels": [
+        1280,
+        1843
+      ],
+      "bytes": 220472,
+      "src": "/learning/discovery/guided/com-ga-p4.webp",
+      "pixels": [
+        1111,
+        1600
+      ],
+      "sha256": "4cfec6e41560750185aca96b722590c4bac4ddb4e14bfaeaa61d91bbdcab7d1f"
+    },
+    {
+      "key": "banh-trang-nuong",
+      "title": "Bánh đập",
+      "filename": "Rice paper.jpg",
+      "caption": "Bánh tráng Việt Nam; minh họa nguyên liệu, không phải món bánh đập hoàn chỉnh.",
+      "description": "rice paper can come in squares or circles",
+      "author": "Mini923 from the English Wikipedia.",
+      "date": "22 March 2008",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARice_paper.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Rice_paper.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 192220,
+      "src": "/learning/discovery/guided/banh-trang-nuong-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "327b9cee2ad96a8ee348c6525b3a909863bcdaeabb106b30816940f75d343a79"
+    },
+    {
+      "key": "banh-trang",
+      "title": "Bánh tráng Túy Loan",
+      "filename": "Handmade rice paper wrappers drying on bamboo mats.jpg",
+      "caption": "Bánh tráng phơi trên liếp tre; minh họa công đoạn, không xác nhận làng Túy Loan.",
+      "description": "English: Freshly steamed rice paper rounds laid on woven mats in preparation for sun-drying outside.",
+      "author": "Wanderingspoon",
+      "date": "9 February 2012, 07:59:01",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHandmade_rice_paper_wrappers_drying_on_bamboo_mats.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Handmade_rice_paper_wrappers_drying_on_bamboo_mats.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1280,
+        851
+      ],
+      "webpPixels": [
+        1280,
+        851
+      ],
+      "bytes": 151770,
+      "src": "/learning/discovery/guided/banh-trang-p4.webp",
+      "pixels": [
+        1280,
+        851
+      ],
+      "sha256": "14292389a0130819e6521160c91ffca30502e79212e643675aa1a85a85c7de99"
+    },
+    {
+      "key": "thoai",
+      "title": "Nguyễn Văn Thoại",
+      "filename": "Tượng Thoại Ngọc Hầu.jpg",
+      "caption": "Tượng Thoại Ngọc Hầu bên hồ Ông Thoại, An Giang.",
+      "description": "Tiếng Việt: Tượng danh tướng Thoại Ngọc Hầu (1761-1829), bên hồ Ông Thoại tại thị trấn Núi Sập, thuộc huyện Thoại Sơn, An Giang, Việt Nam.",
+      "author": "Bùi Thụy Đào Nguyên",
+      "date": "23 July 2008, 21:27:45",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_Tho%E1%BA%A1i_Ng%E1%BB%8Dc_H%E1%BA%A7u.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/T%C6%B0%E1%BB%A3ng_Tho%E1%BA%A1i_Ng%E1%BB%8Dc_H%E1%BA%A7u.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 335774,
+      "src": "/learning/discovery/guided/thoai-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "a6c440803990bb1d247a89d620f0a40d596422f695221890de0ff36b69d01e15"
+    },
+    {
+      "key": "ruong-cam-kim",
+      "title": "Bãi bồi và làng ven sông",
+      "filename": "Paddy fields on Cam Kim Island.jpg",
+      "caption": "Ruộng lúa trên đảo Cẩm Kim, Hội An; ảnh cảnh quan.",
+      "description": "English: Paddy fields on Cẩm Kim Island in Hoi An, Vietnam.",
+      "author": "Christophe95",
+      "date": "28 July 2018, 10:04:32",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Paddy_fields_on_Cam_Kim_Island.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 250798,
+      "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "9f4f0e57bb9cd132a823749c1ad811e4943a688192a793aa7d565b1adcadc194"
+    },
+    {
+      "key": "man-thai",
+      "title": "Mân Thái",
+      "filename": "Đình làng Tân Thái, Mân Thái, Sơn Trà, Đà Nẵng.jpeg",
+      "caption": "Đình làng Tân Thái ở Mân Thái; ảnh công trình văn hóa làng biển, không phải ảnh bãi tắm.",
+      "description": "Tiếng Việt: Đình làng Tân Thái, Mân Thái, Sơn Trà, Đà Nẵng",
+      "author": "Linhcandng (thảo luận)",
+      "date": "18 November 2017",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_l%C3%A0ng_T%C3%A2n_Th%C3%A1i%2C_M%C3%A2n_Th%C3%A1i%2C_S%C6%A1n_Tr%C3%A0%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%C4%90%C3%ACnh_l%C3%A0ng_T%C3%A2n_Th%C3%A1i%2C_M%C3%A2n_Th%C3%A1i%2C_S%C6%A1n_Tr%C3%A0%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        4224,
+        2368
+      ],
+      "webpPixels": [
+        1920,
+        1076
+      ],
+      "bytes": 314368,
+      "src": "/learning/discovery/guided/man-thai-p4.webp",
+      "pixels": [
+        1600,
+        897
+      ],
+      "sha256": "8c091bb1a40f3a8b3397c13dd55e34ee4c1ce75ebb93907624083bc21dd6c976"
+    },
+    {
+      "key": "hon-lao",
+      "title": "Hòn Lao",
+      "filename": "Cu Lao Cham Marine Park, Vietnam.jpg",
+      "caption": "Cảnh quan khu bảo tồn biển Cù Lao Chàm; không xác nhận thôn hay bãi tắm riêng.",
+      "description": "Cu Lao Cham Marine Park, Vietnam.",
+      "author": "Kok Leng Yeo",
+      "date": "18 May 2008, 15:30:48",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACu_Lao_Cham_Marine_Park%2C_Vietnam.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cu_Lao_Cham_Marine_Park%2C_Vietnam.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalPixels": [
+        2999,
+        2249
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 121806,
+      "src": "/learning/discovery/guided/hon-lao-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "fc79ac895edf068ee113f19227b5cfec52aa8bf5a056131bec17eec52e7816a1"
+    },
+    {
+      "key": "san-ho",
+      "title": "San hô Cù Lao Chàm",
+      "filename": "Coral reef Kapoposang Island.jpg",
+      "caption": "Rạn san hô ở đảo Kapoposang, Indonesia; minh họa sinh cảnh, không phải Cù Lao Chàm.",
+      "description": "English: Coral reef Kapoposang Island",
+      "author": "Akram AB",
+      "date": "16 August 2018",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACoral_reef_Kapoposang_Island.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Coral_reef_Kapoposang_Island.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 354082,
+      "src": "/learning/discovery/guided/san-ho-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "ffdebc92a9029fa0b0ea1ff2d7a5aa4489fc4122970b1e5c568af4961e64c712"
+    },
+    {
+      "key": "cang-cu-lao",
+      "title": "Làng chài Bãi Làng",
+      "filename": "Culaocham0000.JPG",
+      "caption": "Cầu cảng Cù Lao Chàm nhìn từ thuyền; trang nguồn không xác định riêng Bãi Làng.",
+      "description": "Tiếng Việt: Quang cảnh Cù Lao Chàm. Hình chụp cầu cảng Cù Lao Chàm từ trên thuyền ra đảo.",
+      "author": "Viethavvh",
+      "date": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACulaocham0000.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Culaocham0000.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 185150,
+      "src": "/learning/discovery/guided/cang-cu-lao-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "eac2af1b4e79d490e5d93cc4a734d805f6475a0a087e2fdb431cb7604452e4e1"
+    },
+    {
+      "key": "son-tra-coast2",
+      "title": "Rừng và biển",
+      "filename": "Da Nang and the Son Tra Peninsula.jpg",
+      "caption": "Toàn cảnh Đà Nẵng và bán đảo Sơn Trà, không xác nhận từng bãi riêng.",
+      "description": "English: View of Da Nang and the Tháp Xá Lợi of the Linh Ung Pagoda from the Son Tra Peninsula.",
+      "author": "Christophe95",
+      "date": "30 July 2018, 10:49:15",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Da_Nang_and_the_Son_Tra_Peninsula.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        4032,
+        3024
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 287580,
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "85259bf6814672131c6c68ee2cae646ef7362574b40aaaa1d33ab82ccc21731f"
+    },
+    {
+      "key": "det-chieu",
+      "title": "Khung dệt chiếu",
+      "filename": "Sedge mat manufacture 03.jpg",
+      "caption": "Người thợ dệt chiếu tại Hội An; không xác nhận làng nghề cụ thể.",
+      "description": "English: Woman weaves sedge mats in Hoi An, VietnamIgbo: Nwanyị na-akpa akwa sedge na Hoi An, Vietnam中文：​越南會安，婦女正在編織莎草墊 This media has been taken in the country: Vietnam",
+      "author": "Proxodimec",
+      "date": "Taken on 20 March 2023, 14:16:36",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_03.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sedge_mat_manufacture_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1280,
+        853
+      ],
+      "webpPixels": [
+        1280,
+        853
+      ],
+      "bytes": 250626,
+      "src": "/learning/discovery/guided/det-chieu-p4.webp",
+      "pixels": [
+        1280,
+        853
+      ],
+      "sha256": "54f3a8eead2df2015f12d972bcb1678ad03499f3d65c36dc1a4afc2a3f593a7d"
+    },
+    {
+      "key": "det-chieu-phu-yen",
+      "title": "Khung dệt chiếu",
+      "filename": "Sedge mat manufacture 01.jpg",
+      "caption": "Người thợ dệt chiếu cói ở Phú Yên; minh họa kỹ thuật, không phải ảnh làng nghề Đà Nẵng.",
+      "description": "English: Woman weaves sedge mats in Phu Yen, VietnamIgbo: Nwanyị na-akpa akwa sedge na Phu Yen, Vietnam中文：​越南富安省，婦女正在編織莎草墊",
+      "author": "Proxodimec",
+      "date": "Taken on 8 March 2023, 15:25:51",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_01.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sedge_mat_manufacture_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        5472,
+        3648
+      ],
+      "webpPixels": [
+        1920,
+        1280
+      ],
+      "bytes": 202594,
+      "src": "/learning/discovery/guided/det-chieu-phu-yen-p4.webp",
+      "pixels": [
+        1600,
+        1067
+      ],
+      "sha256": "fb8191f873fb0f11785c89e6b46b06320ab512e5772c09df4ff299c86b64fc55"
+    },
+    {
+      "key": "cam-kim",
+      "title": "Cẩm Kim",
+      "filename": "Cẩm Kim Island.jpg",
+      "caption": "Đồng ngô và hàng cây ở Cẩm Kim, Hội An; ảnh cảnh quan làng.",
+      "description": "English: Corn field and trees on Cẩm Kim Island in Hoi An, Vietnam.",
+      "author": "Christophe95",
+      "date": "28 July 2018, 09:58:08",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AC%E1%BA%A9m_Kim_Island.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/C%E1%BA%A9m_Kim_Island.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        4032,
+        3024
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 340902,
+      "src": "/learning/discovery/guided/cam-kim-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "b1374eabc215b1bbdd0a1bb949efea9ceb450edd5dc9a99f2f8706f35dfb077a"
+    },
+    {
+      "key": "vinh-da-nang",
+      "title": "Thanh Bình",
+      "filename": "Da Nang Bay 1.jpg",
+      "caption": "Cảnh vịnh Đà Nẵng; ảnh liên hệ cảnh quan, không xác nhận bãi tắm riêng.",
+      "description": "English: View of Da Nang across the Da Nang Bay from a train to Huế.",
+      "author": "Christophe95",
+      "date": "31 July 2018, 09:10:42",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_Bay_1.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Da_Nang_Bay_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        4996,
+        3414
+      ],
+      "webpPixels": [
+        1920,
+        1312
+      ],
+      "bytes": 98118,
+      "src": "/learning/discovery/guided/vinh-da-nang-p4.webp",
+      "pixels": [
+        1600,
+        1093
+      ],
+      "sha256": "7bb7489a2c58ef5b6d3c06a82b2fea3ddaccbea8105606aeafe83a0dc1e13483"
+    },
+    {
+      "key": "bai-but",
+      "title": "Bãi Bụt",
+      "filename": "Bai but Resort, Da Nang, Vietnam.jpg",
+      "caption": "Cảnh khu nghỉ dưỡng ở Bãi Bụt, Sơn Trà; ảnh tư liệu.",
+      "description": "English: Bai but Beach Resort in Da Nang, Vietnam",
+      "author": "Fa2f",
+      "date": "15 March 2007",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABai_but_Resort%2C_Da_Nang%2C_Vietnam.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Bai_but_Resort%2C_Da_Nang%2C_Vietnam.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "originalPixels": [
+        2304,
+        1728
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 144756,
+      "src": "/learning/discovery/guided/bai-but-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "91c4eaad7d991233ac7755b287ebf4378bd26ef9412813f923c3311c73d28894"
+    },
+    {
+      "key": "bien-dong",
+      "title": "Phạm Văn Đồng",
+      "filename": "Công viên Biển Đông Đà Nẵng.jpg",
+      "caption": "Công viên Biển Đông, khu vực ven biển Phạm Văn Đồng; ảnh tư liệu.",
+      "description": "English: Đà Nẵng",
+      "author": "Leanh2001",
+      "date": "31 May 2020",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AC%C3%B4ng_vi%C3%AAn_Bi%E1%BB%83n_%C4%90%C3%B4ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/C%C3%B4ng_vi%C3%AAn_Bi%E1%BB%83n_%C4%90%C3%B4ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1080,
+        810
+      ],
+      "webpPixels": [
+        1080,
+        810
+      ],
+      "bytes": 67430,
+      "src": "/learning/discovery/guided/bien-dong-p4.webp",
+      "pixels": [
+        1080,
+        810
+      ],
+      "sha256": "b8b310a0fe14f14a9b7261a80c9db9d20a01b1a655cf2d82a1afb36c8b1875a9"
+    },
+    {
+      "key": "son-tra-panorama",
+      "title": "Rừng và biển",
+      "filename": "My Khe Beach seen from the Son Tra Mountain.jpg",
+      "caption": "Bãi biển Mỹ Khê nhìn từ núi Sơn Trà; ảnh toàn cảnh khu vực.",
+      "description": "English: My Khe Beach seen from the Son Tra Mountain in Da Nang.",
+      "author": "Christophe95",
+      "date": "30 July 2018, 14:55:58",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMy_Khe_Beach_seen_from_the_Son_Tra_Mountain.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/My_Khe_Beach_seen_from_the_Son_Tra_Mountain.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        5184,
+        3888
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 151292,
+      "src": "/learning/discovery/guided/son-tra-panorama-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "a0db30a2b125f17a9c8fb6c52600ce630476c2dee1204c2da79a7d38a069a4a4"
+    },
+    {
+      "key": "tam-tien",
+      "title": "Tam Tiến",
+      "filename": "Vùng nuôi tôm trên cát xã Tam Tiến - Núi Thành - Quảng Nam - panoramio.jpg",
+      "caption": "Vùng nuôi tôm trên cát ở Tam Tiến; ảnh cảnh quan sinh kế, không phải bãi tắm.",
+      "description": "Vùng nuôi tôm trên cát xã Tam Tiến - Núi Thành - Quảng Nam",
+      "author": "Nghiem DangVi",
+      "date": "Taken on 18 November 2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AV%C3%B9ng_nu%C3%B4i_t%C3%B4m_tr%C3%AAn_c%C3%A1t_x%C3%A3_Tam_Ti%E1%BA%BFn_-_N%C3%BAi_Th%C3%A0nh_-_Qu%E1%BA%A3ng_Nam_-_panoramio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/V%C3%B9ng_nu%C3%B4i_t%C3%B4m_tr%C3%AAn_c%C3%A1t_x%C3%A3_Tam_Ti%E1%BA%BFn_-_N%C3%BAi_Th%C3%A0nh_-_Qu%E1%BA%A3ng_Nam_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "originalPixels": [
+        5184,
+        3456
+      ],
+      "webpPixels": [
+        1920,
+        1280
+      ],
+      "bytes": 101538,
+      "src": "/learning/discovery/guided/tam-tien-p4.webp",
+      "pixels": [
+        1600,
+        1067
+      ],
+      "sha256": "5cba73e39dc25fb9e94588a4a94417717315cf77f888c59499d4636090113eff"
+    },
+    {
+      "key": "ca-com",
+      "title": "Cá cơm và muối",
+      "filename": "Anchovies for the production of Fish sauce.jpg",
+      "caption": "Cá cơm ướp muối dùng sản xuất nước mắm ở Phú Quốc; ảnh liên hệ cách chế biến.",
+      "description": "English: Salted anchovies get delivered to a fish sauce factory on Phu Quoc Island in Vietnam.",
+      "author": "Frank Fox",
+      "date": "27 June 2015",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnchovies_for_the_production_of_Fish_sauce.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Anchovies_for_the_production_of_Fish_sauce.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1280,
+        853
+      ],
+      "webpPixels": [
+        1280,
+        853
+      ],
+      "bytes": 213194,
+      "src": "/learning/discovery/guided/ca-com-p4.webp",
+      "pixels": [
+        1280,
+        853
+      ],
+      "sha256": "f7eb783668a5351f73cf69112659a13443a5c499564c4cfb2f65074afa6840fe"
+    },
+    {
+      "key": "nuoc-mam",
+      "title": "Cửa Khe",
+      "filename": "Fish sauce factory, Phu Quoc.jpg",
+      "caption": "Thùng ướp cá làm nước mắm ở Phú Quốc; minh họa công đoạn, không phải làng nghề Đà Nẵng.",
+      "description": "Tiếng Việt: Những thùng ướp cá làm nước mắm tại một xưởng sản xuất nước mắm ở Phú QuốcEnglish: A fish sauce factory in Phú Quốc, Kiên Giang, Vietnam",
+      "author": "Stefan from Dresden, Germany",
+      "date": "23 November 2006, 03:53",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFish_sauce_factory%2C_Phu_Quoc.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Fish_sauce_factory%2C_Phu_Quoc.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalPixels": [
+        1280,
+        853
+      ],
+      "webpPixels": [
+        1280,
+        853
+      ],
+      "bytes": 135380,
+      "src": "/learning/discovery/guided/nuoc-mam-p4.webp",
+      "pixels": [
+        1280,
+        853
+      ],
+      "sha256": "3ce186dfc26fd82722ecde19e37eda907192512e40a36cb0a8a5b9b643248580"
+    },
+    {
+      "key": "thung-chai",
+      "title": "Tre và bàn tay người thợ",
+      "filename": "Basket boat.JPG",
+      "caption": "Thuyền thúng tre Việt Nam tại bảo tàng Douarnenez; minh họa cấu tạo thúng.",
+      "description": "English: Basket boat from Vietnam. Made with bamboos (Port-musée de Douarnenez). Français : Bateau panier du Vietnam. Fabriqué avec des bambous (Port-musée de Douarnenez).",
+      "author": "Deep silence (Mikaël Restoux)",
+      "date": "9 September 2008",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABasket_boat.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Basket_boat.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 234676,
+      "src": "/learning/discovery/guided/thung-chai-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "3e5c5d53b21390382711878975229f4abda45dfa1af0e8f6e09bc54ff8389eb8"
+    },
+    {
+      "key": "tra-nhieu",
+      "title": "Trà Nhiêu",
+      "filename": "Tra Nhieu Nipa Palm Forest 5.jpg",
+      "caption": "Cầu trong rừng dừa nước Trà Nhiêu; ảnh tư liệu.",
+      "description": "English: The bridge of the Tra Nhieu Nipa Palm Forest in Duy Xuyên District, Quảng Nam Province.",
+      "author": "Christophe95",
+      "date": "28 July 2018, 11:08:24",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATra_Nhieu_Nipa_Palm_Forest_5.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Tra_Nhieu_Nipa_Palm_Forest_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        4032,
+        3024
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 322104,
+      "src": "/learning/discovery/guided/tra-nhieu-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "6605ec742b042423ca637440b9c4117937e9a8cd35808b43f8a915c36f29a918"
+    },
+    {
+      "key": "cang-song-han",
+      "title": "Cảng Chu Lai",
+      "filename": "Song Han Port DN.JPG",
+      "caption": "Cổng bến Sông Hàn thuộc cảng Đà Nẵng; minh họa hoạt động cảng, không phải cảng Chu Lai.",
+      "description": "The entrance to Song Han terminal at Da Nang Port.",
+      "author": "Dragfyre",
+      "date": "12 September 2010",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASong_Han_Port_DN.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Song_Han_Port_DN.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 152006,
+      "src": "/learning/discovery/guided/cang-song-han-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "3da7e6f60cba794a7312814dd9cb6a091f4802eb6a4167ee91b4b66426bbcea6"
+    },
+    {
+      "key": "chuong-dong",
+      "title": "Chuông đồng",
+      "filename": "Chùa Pháp Vân th10n2022 (Đại hồng chung).jpg",
+      "caption": "Đại hồng chung ở chùa Pháp Vân; minh họa chuông đồng, không phải ảnh sản phẩm Phước Kiều.",
+      "description": "Tiếng Việt: Bronze bells of Vietnam",
+      "author": "Phương Huy",
+      "date": "9 October 2022, 17:19:14",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a_Ph%C3%A1p_V%C3%A2n_th10n2022_%28%C4%90%E1%BA%A1i_h%E1%BB%93ng_chung%29.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ch%C3%B9a_Ph%C3%A1p_V%C3%A2n_th10n2022_%28%C4%90%E1%BA%A1i_h%E1%BB%93ng_chung%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        1280,
+        1625
+      ],
+      "webpPixels": [
+        1280,
+        1625
+      ],
+      "bytes": 425692,
+      "src": "/learning/discovery/guided/chuong-dong-p4.webp",
+      "pixels": [
+        1260,
+        1600
+      ],
+      "sha256": "575c530b6d6f44f63932a9a0662ba7343c05a456812a120432793ee3e6218c1c"
+    },
+    {
+      "key": "cong-chieng",
+      "title": "Cồng chiêng",
+      "filename": "Tay Nguyen gongs.JPG",
+      "caption": "Bộ cồng chiêng Tây Nguyên trưng bày tại bảo tàng ở Buôn Ma Thuột; minh họa nhạc cụ, không xác nhận nơi sản xuất Phước Kiều.",
+      "description": "Tiếng Việt: Những bộ cồng chiêng Tây Nguyên được trưng bày tại Bảo tàng các dân tộc Việt Nam, Buôn Ma Thuột, Đăk LăkEnglish: Sets of Tây Nguyên gongs, Vietnam",
+      "author": "Đỗ Tuấn Hưng",
+      "date": "1 January 2002",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATay_Nguyen_gongs.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tay_Nguyen_gongs.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 164866,
+      "src": "/learning/discovery/guided/cong-chieng-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "02b86ec2188649e6cab8562f44007327fe950319325409e2c5b38529dee4b4a6"
+    },
+    {
+      "key": "hoa-nghiem",
+      "title": "Hoa Nghiêm",
+      "filename": "Quan Am Montagne de Marbre, Danang.jpg",
+      "caption": "Tượng Quan Âm trong hang tại Ngũ Hành Sơn; trang nguồn chưa xác định chắc động Hoa Nghiêm.",
+      "description": "La forme féminine du bodhisattva Avalokiteshvara est Quan Âm (Guan Yin), elle est très vénérée à Danang et au Vietnam, c'est la déesse de la compassion. Grotte Hoa Nghiem (?) Un escalier de 156 marches permet de parvenir au sommet de Thuy Son (mont de l’eau), seule montagne de marbre accessible aux visiteurs. La terrasse panoramique, qui la surplombe, offre une vue imprenable sur les montagnes de marbre et la campagne environnante. Cette montagne de l’Eau renferme différentes grottes naturelles, dont celle de Huyen Khong et Tang Chon, ainsi que plusieurs sanctuaires hindous et bouddhiques, la pagode Tam Thai, édifiée en 1825, celles de Tu Tam et de Linh Ung et la tour de Pho Dong.",
+      "author": "Jean-Pierre Dalbéra",
+      "date": "2 February 2010, 09:32:09",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AQuan_Am_Montagne_de_Marbre%2C_Danang.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Quan_Am_Montagne_de_Marbre%2C_Danang.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalPixels": [
+        1280,
+        1920
+      ],
+      "webpPixels": [
+        1280,
+        1920
+      ],
+      "bytes": 181548,
+      "src": "/learning/discovery/guided/hoa-nghiem-p4.webp",
+      "pixels": [
+        1067,
+        1600
+      ],
+      "sha256": "c29b5db59fa1341e3caae7d19158f5f616bcc4b4587dd96ac1f0921999b4a3c6"
+    },
+    {
+      "key": "hang-da",
+      "title": "Hang động Ngũ Hành Sơn",
+      "filename": "Cave Temple, Marble Mountains, Danang, Vietnam (2560416896).jpg",
+      "caption": "Điện thờ trong hang ở Ngũ Hành Sơn, không xác nhận tên hang.",
+      "description": "Cave Temple, Marble Mountains, Danang, Vietnam",
+      "author": "yeowatzup",
+      "date": "14 May 2008, 10:13",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACave_Temple%2C_Marble_Mountains%2C_Danang%2C_Vietnam_%282560416896%29.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Cave_Temple%2C_Marble_Mountains%2C_Danang%2C_Vietnam_%282560416896%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalPixels": [
+        1280,
+        1707
+      ],
+      "webpPixels": [
+        1280,
+        1707
+      ],
+      "bytes": 363344,
+      "src": "/learning/discovery/guided/hang-da-p4.webp",
+      "pixels": [
+        1200,
+        1600
+      ],
+      "sha256": "963edc10442efac10ee5ac69fcdd97000fafa0425099e39f123de21f9a8cbe5a"
+    },
+    {
+      "key": "tuong-da",
+      "title": "Đá mỹ nghệ Non Nước",
+      "filename": "Stone sculpture, Ngu Hanh Son, Da Nang (49357080567).jpg",
+      "caption": "Tượng đá tại Ngũ Hành Sơn, Đà Nẵng; ảnh tư liệu.",
+      "description": "",
+      "author": "Martin Lewison from Forest Hills, NY, U.S.A.",
+      "date": "4 January 2020, 09:44",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStone_sculpture%2C_Ngu_Hanh_Son%2C_Da_Nang_%2849357080567%29.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Stone_sculpture%2C_Ngu_Hanh_Son%2C_Da_Nang_%2849357080567%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalPixels": [
+        1280,
+        960
+      ],
+      "webpPixels": [
+        1280,
+        960
+      ],
+      "bytes": 291768,
+      "src": "/learning/discovery/guided/tuong-da-p4.webp",
+      "pixels": [
+        1280,
+        960
+      ],
+      "sha256": "bcb7cfd0125ad733046fc731a255d3c51eb85531aa9f0927b36782ba9c2e352b"
+    },
+    {
+      "key": "tam-hoi-an",
+      "title": "Cây dâu và con tằm",
+      "filename": "Silk worms.jpg",
+      "caption": "Tằm nuôi tại một cơ sở thủ công ở Hội An; ảnh tư liệu.",
+      "description": "English: Visited a crafts factory where it was possible to buy many things. These are silk worms. Hoi An, Vietnam",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Dennis G. Jarvis Alternative names pseudonym: archer10; Archer10 Description photographer Authority file : Q122977591 creator QS:P170,Q122977591 .mw-parser-output .note{background-position:left 7px top 50%;padding:0.5em 0.5em 0.5em 40px;margin:0.5em 0;overflow:hidden;background-color:var(--background-color-base,#fff);color:var(--color-base,#202122);background-repeat:no-repeat;border:1px solid var(--border-color-base,#ddd)}.mw-parser-output .note-inline{display:inline-block;vertical-align:middle}.mw-parser-output .note-info{background-color:var(--background-color-base,#fff);color:var(--color-base,#202122);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/e/ec/OOjs_UI_icon_information-progressive.svg\");background-size:25px;border:1px solid var(--border-color-progressive,#6485d1);padding-left:40px;min-height:25px}.mw-parser-output .note-reminder{background-color:var(--background-color-warning-subtle,#fdf2d5);color:var(--color-base,#202122);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/a/a8/OOjs_UI_icon_lightbulb-yellow.svg\");background-size:25px;border:1px solid var(--border-color-content-removed,#ffe49c);min-height:25px}.mw-parser-output .note-warn{background-color:var(--background-color-warning-subtle,#fdf2d5);color:var(--color-base,#202122);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/3/3b/OOjs_UI_icon_alert-warning.svg\");background-size:25px;border:1px solid var(--border-color-content-removed,#ffe49c);min-height:25px}.mw-parser-output .note-error{background-color:var(--background-color-error-subtle,#ffe9e5);color:var(--color-base,#202122);background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/b/bf/OOjs_UI_icon_notice-destructive.svg\");background-size:25px;border:1px solid var(--border-color-destructive,#f54739);min-height:25px}Please see the license conditions. Also, if used outside WMF projects, the photographer would appreciate if you'd let them know",
+      "date": "28 January 2009, 04:45",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASilk_worms.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Silk_worms.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "originalPixels": [
+        1280,
+        850
+      ],
+      "webpPixels": [
+        1280,
+        850
+      ],
+      "bytes": 159864,
+      "src": "/learning/discovery/guided/tam-hoi-an-p4.webp",
+      "pixels": [
+        1280,
+        850
+      ],
+      "sha256": "c766a37269a796488b4c22fdd9314cb66bd0ccd206b197e59d1cf276dc3d23c5"
+    },
+    {
+      "key": "lua-hoi-an",
+      "title": "Lụa và thương cảng Hội An",
+      "filename": "A silk and painting shop in Hoi An.jpg",
+      "caption": "Cửa hàng lụa và tranh ở Hội An; ảnh tư liệu.",
+      "description": "English: A silk and painting shop in Hoi An, Vietnam",
+      "author": "Fa2f",
+      "date": "Tet of Lunar 2008, February 2, 2008",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_silk_and_painting_shop_in_Hoi_An.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/A_silk_and_painting_shop_in_Hoi_An.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "originalPixels": [
+        2048,
+        1536
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 159792,
+      "src": "/learning/discovery/guided/lua-hoi-an-p4.webp",
+      "pixels": [
+        1600,
+        1200
+      ],
+      "sha256": "b8b833549b84dc3c0b51bb009eed50c760d4854d56b39361ef0082280c227ca2"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "g1-station-1-4",
+      "title": "Công viên quê em",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/cong-vien-29-3-p4.webp",
+      "caption": "Công viên 29 tháng 3, Đà Nẵng; ảnh tư liệu.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarch_29_Park%2C_Da_Nang_%2849358095917%29.jpg"
+    },
+    {
+      "id": "g1-station-1-5",
+      "title": "Chợ quê và chợ phố",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/cho-hoi-an-p4.webp",
+      "caption": "Một buổi chợ ở Hội An.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarket_in_Hoi_An.jpg"
+    },
+    {
+      "id": "g1-station-4-3",
+      "title": "Dấu ấn kiến trúc",
+      "kind": "photo",
+      "src": "/learning/grade1/media/dien-hai-moat.webp",
+      "caption": "Tường thành và hào nước Thành Điện Hải; quan sát một phần kiến trúc, không phải toàn cảnh từ trên cao.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_Moat_1.jpg"
+    },
+    {
+      "id": "g1-station-4-5",
+      "title": "Gìn giữ di tích",
+      "kind": "photo",
+      "src": "/learning/grade1/media/dien-hai-gate.webp",
+      "caption": "Cửa Đông Thành Điện Hải theo chú thích nguồn ảnh, năm 2024.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg"
+    },
+    {
+      "id": "g1-station-2-1",
+      "title": "Ô ăn quan",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/o-an-quan-p4.webp",
+      "caption": "Trò ô ăn quan trong ngày hội Tết Kỷ Hợi tại Times City; ảnh minh họa cách chơi.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANewone_-_%C3%B4_%C4%83n_quan.jpg"
+    },
+    {
+      "id": "g1-station-2-3",
+      "title": "Nhảy bao bố",
+      "kind": "context",
+      "src": "/learning/discovery/guided/nhay-bao-bo-p4.webp",
+      "caption": "Ảnh liên hệ: Trẻ em chuẩn bị chơi nhảy bao bố tại Indonesia; cùng trò chơi, không phải ảnh Đà Nẵng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWe%27re_ready_to_race%21.jpg"
+    },
+    {
+      "id": "g1-station-2-4",
+      "title": "Rồng rắn lên mây",
+      "kind": "context",
+      "src": "/learning/discovery/guided/keo-co-hd.webp",
+      "caption": "Ảnh liên hệ: Kéo co — một trò chơi tập thể khác, không phải Rồng rắn lên mây.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AK%C3%A9o_co_Nam.jpg"
+    },
+    {
+      "id": "g1-station-3-1",
+      "title": "Suối Tiên",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thac-tien-hd.webp",
+      "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Suối Tiên.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg"
+    },
+    {
+      "id": "g1-station-3-2",
+      "title": "Suối Hoa",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thac-tien-hd.webp",
+      "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Suối Hoa.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg"
+    },
+    {
+      "id": "g1-station-3-3",
+      "title": "Suối Lương",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thac-trung-rong-hd.webp",
+      "caption": "Ảnh liên hệ: Thác Trứng Rồng — minh họa dòng nước và cảnh quan miền núi; không phải Suối Lương.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg"
+    },
+    {
+      "id": "g1-station-3-4",
+      "title": "Suối Mơ – Hà Nha",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thac-tien-hd.webp",
+      "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Suối Mơ – Hà Nha.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg"
+    },
+    {
+      "id": "g1-station-3-5",
+      "title": "Suối Mơ – Bà Nà",
+      "kind": "context",
+      "src": "/learning/discovery/guided/nui-than-tai-hd.webp",
+      "caption": "Ảnh liên hệ: Suối khoáng nóng Núi Thần Tài — minh họa dòng nước và cảnh quan miền núi; không phải Suối Mơ – Bà Nà.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg"
+    },
+    {
+      "id": "g1-station-3-6",
+      "title": "Suối Nà Nghệ",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thac-trung-rong-hd.webp",
+      "caption": "Ảnh liên hệ: Thác Trứng Rồng — minh họa dòng nước và cảnh quan miền núi; không phải Suối Nà Nghệ.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg"
+    },
+    {
+      "id": "g1-station-3-8",
+      "title": "Thác Grăng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thac-tien-hd.webp",
+      "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Thác Grăng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg"
+    },
+    {
+      "id": "g1-station-3-9",
+      "title": "Thác Ồ Ồ",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thac-trung-rong-hd.webp",
+      "caption": "Ảnh liên hệ: Thác Trứng Rồng — minh họa dòng nước và cảnh quan miền núi; không phải Thác Ồ Ồ.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg"
+    },
+    {
+      "id": "g1-station-3-10",
+      "title": "Hố Giang Thơm",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thac-tien-hd.webp",
+      "caption": "Ảnh liên hệ: Thác Tiên — minh họa dòng nước và cảnh quan miền núi; không phải Hố Giang Thơm.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg"
+    },
+    {
+      "id": "g1-station-5-3",
+      "title": "Cơm gà Hội An",
+      "kind": "context",
+      "src": "/learning/discovery/guided/com-ga-p4.webp",
+      "caption": "Ảnh liên hệ: Cơm gà Việt Nam, không xác nhận xuất xứ Hội An.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACom_ga_Viet_Nam_voi_ga_luoc_com_vang_va_nuoc_cham.jpg"
+    },
+    {
+      "id": "g1-station-5-4",
+      "title": "Bánh đập",
+      "kind": "context",
+      "src": "/learning/discovery/guided/banh-trang-nuong-p4.webp",
+      "caption": "Ảnh liên hệ: Bánh tráng Việt Nam; minh họa nguyên liệu, không phải món bánh đập hoàn chỉnh.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARice_paper.jpg"
+    },
+    {
+      "id": "g1-station-5-5",
+      "title": "Bánh tráng Túy Loan",
+      "kind": "context",
+      "src": "/learning/discovery/guided/banh-trang-p4.webp",
+      "caption": "Ảnh liên hệ: Bánh tráng phơi trên liếp tre; minh họa công đoạn, không xác nhận làng Túy Loan.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHandmade_rice_paper_wrappers_drying_on_bamboo_mats.jpg"
+    },
+    {
+      "id": "g2-station-3-2",
+      "title": "Nguyễn Văn Thoại",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/thoai-p4.webp",
+      "caption": "Tượng Thoại Ngọc Hầu bên hồ Ông Thoại, An Giang.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AT%C6%B0%E1%BB%A3ng_Tho%E1%BA%A1i_Ng%E1%BB%8Dc_H%E1%BA%A7u.jpg"
+    },
+    {
+      "id": "g2-station-3-4",
+      "title": "Nhà lưu niệm",
+      "kind": "context",
+      "src": "/learning/grade3/photos/huynh-thuc-khang.webp",
+      "caption": "Ảnh liên hệ: Chân dung Huỳnh Thúc Kháng; không phải ảnh nhà lưu niệm.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mr_Hu%E1%BB%B3nh_Th%C3%BAc_Kh%C3%A1ng.jpg"
+    },
+    {
+      "id": "g2-station-5-1",
+      "title": "Cầu ngư",
+      "kind": "context",
+      "src": "/learning/discovery/guided/lang-ngu-ong.webp",
+      "caption": "Ảnh liên hệ: Lăng Ngư Ông Nam Ô, không gian tín ngưỡng làng biển; không phải ảnh buổi lễ Cầu ngư.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Ng%C6%B0_%C3%94ng_Nam_%C3%94.jpg"
+    },
+    {
+      "id": "g2-station-5-3",
+      "title": "Mục Đồng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/keo-co-hd.webp",
+      "caption": "Ảnh liên hệ: Kéo co — ví dụ sinh hoạt hội làng, không phải ảnh Lễ hội Mục Đồng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AK%C3%A9o_co_Nam.jpg"
+    },
+    {
+      "id": "g2-station-5-4",
+      "title": "Cầu Bông",
+      "kind": "context",
+      "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+      "caption": "Ảnh liên hệ: Ruộng lúa Cẩm Kim, Hội An; minh họa đời sống nông nghiệp, không phải ảnh Lễ hội Cầu Bông.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg"
+    },
+    {
+      "id": "g2-station-5-5",
+      "title": "Mừng lúa mới",
+      "kind": "context",
+      "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+      "caption": "Ảnh liên hệ: Ruộng lúa ở Cẩm Kim, Hội An; minh họa mùa vụ, không phải ảnh Lễ hội Mừng lúa mới.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg"
+    },
+    {
+      "id": "g2-station-5-6",
+      "title": "Lễ hội đình làng Túy Loan",
+      "kind": "context",
+      "src": "/learning/discovery/guided/man-thai-p4.webp",
+      "caption": "Ảnh liên hệ: Đình làng Tân Thái, Mân Thái; ví dụ kiến trúc đình làng, không phải đình Túy Loan.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_l%C3%A0ng_T%C3%A2n_Th%C3%A1i%2C_M%C3%A2n_Th%C3%A1i%2C_S%C6%A1n_Tr%C3%A0%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg"
+    },
+    {
+      "id": "g2-station-5-7",
+      "title": "Lễ hội Bà Thu Bồn",
+      "kind": "context",
+      "src": "/learning/grade5/photos/thu-bon-2018.webp",
+      "caption": "Ảnh liên hệ: Sông Thu Bồn — không gian văn hóa ven sông; không phải ảnh Lễ hội Bà Thu Bồn.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thu_Bon_River_in_the_Duy_Xuy%C3%AAn_District.jpg"
+    },
+    {
+      "id": "g2-station-2-2",
+      "title": "Hòn Lao",
+      "kind": "context",
+      "src": "/learning/discovery/guided/hon-lao-p4.webp",
+      "caption": "Ảnh liên hệ: Cảnh quan khu bảo tồn biển Cù Lao Chàm; không xác nhận thôn hay bãi tắm riêng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACu_Lao_Cham_Marine_Park%2C_Vietnam.jpg"
+    },
+    {
+      "id": "g2-station-2-3",
+      "title": "San hô Cù Lao Chàm",
+      "kind": "context",
+      "src": "/learning/discovery/guided/san-ho-p4.webp",
+      "caption": "Ảnh liên hệ: Rạn san hô ở đảo Kapoposang, Indonesia; minh họa sinh cảnh, không phải Cù Lao Chàm.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACoral_reef_Kapoposang_Island.jpg"
+    },
+    {
+      "id": "g2-station-2-4",
+      "title": "Làng chài Bãi Làng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/cang-cu-lao-p4.webp",
+      "caption": "Ảnh liên hệ: Cầu cảng Cù Lao Chàm nhìn từ thuyền; trang nguồn không xác định riêng Bãi Làng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACulaocham0000.JPG"
+    },
+    {
+      "id": "g2-station-2-6",
+      "title": "Rừng và biển",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "caption": "Đà Nẵng và bán đảo Sơn Trà nhìn từ trên cao, có rừng xanh và biển.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg"
+    },
+    {
+      "id": "g2-station-1-1",
+      "title": "Cẩm Nê",
+      "kind": "context",
+      "src": "/learning/discovery/guided/det-chieu-p4.webp",
+      "caption": "Ảnh liên hệ: Người thợ dệt chiếu tại Hội An; không xác nhận làng nghề cụ thể.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_03.jpg"
+    },
+    {
+      "id": "g2-station-1-2",
+      "title": "Bàn Thạch",
+      "kind": "context",
+      "src": "/learning/discovery/guided/det-chieu-p4.webp",
+      "caption": "Ảnh liên hệ: Người thợ ở Hội An đang dệt chiếu; không phải chợ chiếu Bàn Thạch.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_03.jpg"
+    },
+    {
+      "id": "g2-station-1-3",
+      "title": "Sợi cói và màu sắc",
+      "kind": "context",
+      "src": "/learning/discovery/guided/det-chieu-phu-yen-p4.webp",
+      "caption": "Ảnh liên hệ: Sợi chiếu nhiều màu và người thợ ở Phú Yên; minh họa kỹ thuật phối màu.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_01.jpg"
+    },
+    {
+      "id": "g2-station-1-4",
+      "title": "Khung dệt chiếu",
+      "kind": "context",
+      "src": "/learning/discovery/guided/det-chieu-p4.webp",
+      "caption": "Ảnh liên hệ: Người thợ dệt chiếu tại Hội An; không xác nhận làng nghề cụ thể.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASedge_mat_manufacture_03.jpg"
+    },
+    {
+      "id": "g2-station-1-5",
+      "title": "Cẩm Kim",
+      "kind": "context",
+      "src": "/learning/discovery/guided/cam-kim-p4.webp",
+      "caption": "Ảnh liên hệ: Đồng ngô và hàng cây ở Cẩm Kim, Hội An; cảnh quan làng, không phải ảnh dệt chiếu.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AC%E1%BA%A9m_Kim_Island.jpg"
+    },
+    {
+      "id": "g3-station-3-3",
+      "title": "Cây nêu người Co",
+      "kind": "context",
+      "src": "/learning/grade3/photos/co-tu-costumes.webp",
+      "caption": "Ảnh liên hệ: Trang phục Cơ Tu — một ví dụ về sự đa dạng văn hóa; không phải cây nêu của người Co.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costumes%2C_%28left%29_E_De%2C_Dac_Lac%2C_1970%2C_handmade_cotton_%26_natural_dyes%2C_%28right%29_Co-tu%2C_Quang_Nam%2C_1980%2C_handmade_cotton%2C_indigo%2C_beads_strung_on_weft_-_Vietnamese_Women%27s_Museum_-_Hanoi%2C_Vietnam_-_DSC04067.JPG"
+    },
+    {
+      "id": "g3-station-3-5",
+      "title": "Điệu múa Tung tung – da dá",
+      "kind": "context",
+      "src": "/learning/grade3/photos/co-tu-costumes.webp",
+      "caption": "Ảnh liên hệ: Trang phục Cơ Tu; không phải ảnh biểu diễn điệu Tung tung – da dá.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costumes%2C_%28left%29_E_De%2C_Dac_Lac%2C_1970%2C_handmade_cotton_%26_natural_dyes%2C_%28right%29_Co-tu%2C_Quang_Nam%2C_1980%2C_handmade_cotton%2C_indigo%2C_beads_strung_on_weft_-_Vietnamese_Women%27s_Museum_-_Hanoi%2C_Vietnam_-_DSC04067.JPG"
+    },
+    {
+      "id": "g3-station-1-5",
+      "title": "Thanh Bình",
+      "kind": "context",
+      "src": "/learning/discovery/guided/vinh-da-nang-p4.webp",
+      "caption": "Ảnh liên hệ: Vịnh Đà Nẵng nhìn từ tàu hỏa; cảnh quan vùng vịnh, không xác nhận riêng bãi Thanh Bình.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_Bay_1.jpg"
+    },
+    {
+      "id": "g3-station-1-6",
+      "title": "Tiên Sa",
+      "kind": "context",
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Tiên Sa.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg"
+    },
+    {
+      "id": "g3-station-1-8",
+      "title": "Bãi Rạng (Sơn Trà)",
+      "kind": "context",
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Rạng (Sơn Trà).",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg"
+    },
+    {
+      "id": "g3-station-1-9",
+      "title": "Bãi Nam",
+      "kind": "context",
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Nam.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg"
+    },
+    {
+      "id": "g3-station-1-10",
+      "title": "Bãi Bắc",
+      "kind": "context",
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Bắc.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg"
+    },
+    {
+      "id": "g3-station-1-11",
+      "title": "Bãi Con",
+      "kind": "context",
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Con.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg"
+    },
+    {
+      "id": "g3-station-1-12",
+      "title": "Bãi Cát Vàng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Cát Vàng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg"
+    },
+    {
+      "id": "g3-station-1-13",
+      "title": "Bãi Đá Đen",
+      "kind": "context",
+      "src": "/learning/discovery/guided/son-tra-coast2-p4.webp",
+      "caption": "Ảnh liên hệ: Toàn cảnh bán đảo Sơn Trà — vị trí các bãi cần đối chiếu bản đồ; không xác nhận riêng Bãi Đá Đen.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADa_Nang_and_the_Son_Tra_Peninsula.jpg"
+    },
+    {
+      "id": "g3-station-1-7",
+      "title": "Bãi Bụt",
+      "kind": "context",
+      "src": "/learning/discovery/guided/bai-but-p4.webp",
+      "caption": "Ảnh liên hệ: Khu nghỉ dưỡng Bãi Bụt, Sơn Trà; ảnh khu vực, không phải toàn cảnh bãi tắm.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABai_but_Resort%2C_Da_Nang%2C_Vietnam.jpg"
+    },
+    {
+      "id": "g3-station-1-14",
+      "title": "Mân Thái",
+      "kind": "context",
+      "src": "/learning/discovery/guided/man-thai-p4.webp",
+      "caption": "Ảnh liên hệ: Đình làng Tân Thái ở Mân Thái; ảnh công trình văn hóa làng biển, không phải ảnh bãi tắm.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_l%C3%A0ng_T%C3%A2n_Th%C3%A1i%2C_M%C3%A2n_Th%C3%A1i%2C_S%C6%A1n_Tr%C3%A0%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg"
+    },
+    {
+      "id": "g3-station-1-15",
+      "title": "Phạm Văn Đồng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/bien-dong-p4.webp",
+      "caption": "Ảnh liên hệ: Công viên Biển Đông, khu vực Phạm Văn Đồng; ảnh công viên ven biển, không phải toàn cảnh bãi tắm.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AC%C3%B4ng_vi%C3%AAn_Bi%E1%BB%83n_%C4%90%C3%B4ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpg"
+    },
+    {
+      "id": "g3-station-1-16",
+      "title": "Bắc Mỹ An",
+      "kind": "context",
+      "src": "/learning/discovery/guided/son-tra-panorama-p4.webp",
+      "caption": "Ảnh liên hệ: Dải biển nhìn từ Sơn Trà (ảnh Mỹ Khê); không xác nhận riêng Bắc Mỹ An.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMy_Khe_Beach_seen_from_the_Son_Tra_Mountain.jpg"
+    },
+    {
+      "id": "g3-station-1-17",
+      "title": "Mỹ An",
+      "kind": "context",
+      "src": "/learning/discovery/guided/my-khe-panorama.webp",
+      "caption": "Ảnh liên hệ: Bãi biển Mỹ Khê, dải biển gần khu Mỹ An; không phải ảnh riêng Mỹ An.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Coastline.jpg"
+    },
+    {
+      "id": "g3-station-1-19",
+      "title": "Hà My",
+      "kind": "context",
+      "src": "/learning/discovery/reviewed/an-bang.webp",
+      "caption": "Ảnh liên hệ: Bãi An Bàng ở Hội An — cảnh quan ven biển lân cận, không phải Hà My.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg"
+    },
+    {
+      "id": "g3-station-1-22",
+      "title": "Bình Minh",
+      "kind": "context",
+      "src": "/learning/discovery/reviewed/tam-thanh.webp",
+      "caption": "Ảnh liên hệ: Bãi biển Tam Thanh — cảnh quan ven biển phía nam, không phải Bình Minh.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg"
+    },
+    {
+      "id": "g3-station-1-24",
+      "title": "Tam Tiến",
+      "kind": "context",
+      "src": "/learning/discovery/guided/tam-tien-p4.webp",
+      "caption": "Ảnh liên hệ: Vùng nuôi tôm trên cát ở Tam Tiến; ảnh cảnh quan sinh kế, không phải bãi tắm.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AV%C3%B9ng_nu%C3%B4i_t%C3%B4m_tr%C3%AAn_c%C3%A1t_x%C3%A3_Tam_Ti%E1%BA%BFn_-_N%C3%BAi_Th%C3%A0nh_-_Qu%E1%BA%A3ng_Nam_-_panoramio.jpg"
+    },
+    {
+      "id": "g3-station-1-25",
+      "title": "Biển Rạng (vùng Núi Thành)",
+      "kind": "context",
+      "src": "/learning/grade3/photos/ban-than.webp",
+      "caption": "Ảnh liên hệ: Bàn Than, vùng ven biển Núi Thành; không phải biển Rạng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ban_Than_cliff%2C_Nui_Thanh%2C_Quang_Nam%2C_Viet_Nam.jpg"
+    },
+    {
+      "id": "g3-station-4-2",
+      "title": "Cá cơm và muối",
+      "kind": "context",
+      "src": "/learning/discovery/guided/ca-com-p4.webp",
+      "caption": "Ảnh liên hệ: Cá cơm ướp muối dùng sản xuất nước mắm ở Phú Quốc; ảnh liên hệ cách chế biến.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnchovies_for_the_production_of_Fish_sauce.jpg"
+    },
+    {
+      "id": "g3-station-4-3",
+      "title": "Chum mắm và người thợ",
+      "kind": "context",
+      "src": "/learning/discovery/guided/nuoc-mam-p4.webp",
+      "caption": "Ảnh liên hệ: Thùng ướp cá làm nước mắm ở Phú Quốc; minh họa công đoạn, không phải làng nghề Đà Nẵng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFish_sauce_factory%2C_Phu_Quoc.jpg"
+    },
+    {
+      "id": "g3-station-4-4",
+      "title": "Cửa Khe",
+      "kind": "context",
+      "src": "/learning/discovery/guided/nuoc-mam-p4.webp",
+      "caption": "Ảnh liên hệ: Thùng ướp cá làm nước mắm tại Phú Quốc; minh họa nghề cùng loại, không phải Cửa Khe.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFish_sauce_factory%2C_Phu_Quoc.jpg"
+    },
+    {
+      "id": "g3-station-4-5",
+      "title": "Tam Thanh và An Hòa",
+      "kind": "context",
+      "src": "/learning/discovery/guided/ca-com-p4.webp",
+      "caption": "Ảnh liên hệ: Cá cơm ướp muối làm nước mắm tại Phú Quốc; không phải ảnh cơ sở Tam Thanh hoặc An Hòa.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnchovies_for_the_production_of_Fish_sauce.jpg"
+    },
+    {
+      "id": "g3-station-5-3",
+      "title": "Tre và bàn tay người thợ",
+      "kind": "context",
+      "src": "/learning/discovery/guided/thung-chai-p4.webp",
+      "caption": "Ảnh liên hệ: Thuyền thúng tre Việt Nam tại bảo tàng Douarnenez; quan sát cấu tạo thân thúng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABasket_boat.JPG"
+    },
+    {
+      "id": "g3-station-5-4",
+      "title": "Trà Nhiêu",
+      "kind": "context",
+      "src": "/learning/discovery/guided/tra-nhieu-p4.webp",
+      "caption": "Ảnh liên hệ: Cầu trong rừng dừa nước Trà Nhiêu; ảnh cảnh quan, không phải xưởng đan thúng.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATra_Nhieu_Nipa_Palm_Forest_5.jpg"
+    },
+    {
+      "id": "g4-station-1-6",
+      "title": "Vùng núi Ngọc Linh",
+      "kind": "context",
+      "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+      "caption": "Ảnh liên hệ: Cây sâm Ngọc Linh — minh họa loài cây gắn với vùng núi; không phải toàn cảnh dãy núi.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg"
+    },
+    {
+      "id": "g4-station-3-3",
+      "title": "Cảng Tiên Sa",
+      "kind": "context",
+      "src": "/learning/discovery/guided/cang-song-han-p4.webp",
+      "caption": "Ảnh liên hệ: Cổng bến Sông Hàn thuộc cảng Đà Nẵng; minh họa bến cảng, không phải cảng Tiên Sa.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASong_Han_Port_DN.JPG"
+    },
+    {
+      "id": "g4-station-3-4",
+      "title": "Cảng Chu Lai",
+      "kind": "context",
+      "src": "/learning/discovery/guided/cang-song-han-p4.webp",
+      "caption": "Ảnh liên hệ: Cổng bến Sông Hàn thuộc cảng Đà Nẵng; minh họa hoạt động cảng, không phải cảng Chu Lai.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASong_Han_Port_DN.JPG"
+    },
+    {
+      "id": "g4-station-3-5",
+      "title": "Nông nghiệp quê hương",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+      "caption": "Ruộng lúa trên đảo Cẩm Kim, Hội An; ảnh cảnh quan.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg"
+    },
+    {
+      "id": "g4-station-2-6",
+      "title": "Gìn giữ di sản",
+      "kind": "photo",
+      "src": "/learning/discovery/reviewed/my-son.jpg",
+      "caption": "Tháp gạch tại Khu đền tháp Mỹ Sơn (ảnh 03/04/2024).",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-04-03-My_Son-3824.jpg"
+    },
+    {
+      "id": "g4-thu-bon-hon-kem-3",
+      "title": "Bãi bồi và làng ven sông",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/ruong-cam-kim-p4.webp",
+      "caption": "Ruộng lúa trên đảo Cẩm Kim, Hội An; ảnh cảnh quan.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APaddy_fields_on_Cam_Kim_Island.jpg"
+    },
+    {
+      "id": "g4-thu-bon-hon-kem-5",
+      "title": "Di sản bên dòng sông",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/chua-cau-2024-hd.webp",
+      "caption": "Chùa Cầu tại phố cổ Hội An — một công trình di sản trong không gian văn hóa vùng Thu Bồn.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_%28Ch%C3%B9a_C%E1%BA%A7u%29_after_renovation_-_img_03.jpg"
+    },
+    {
+      "id": "g4-station-4-2",
+      "title": "Chuông đồng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/chuong-dong-p4.webp",
+      "caption": "Ảnh liên hệ: Đại hồng chung ở chùa Pháp Vân; minh họa chuông đồng, không phải ảnh sản phẩm Phước Kiều.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a_Ph%C3%A1p_V%C3%A2n_th10n2022_%28%C4%90%E1%BA%A1i_h%E1%BB%93ng_chung%29.jpg"
+    },
+    {
+      "id": "g4-station-4-3",
+      "title": "Cồng chiêng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/cong-chieng-p4.webp",
+      "caption": "Ảnh liên hệ: Bộ cồng chiêng Tây Nguyên trưng bày tại bảo tàng ở Buôn Ma Thuột; minh họa nhạc cụ, không xác nhận nơi sản xuất Phước Kiều.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATay_Nguyen_gongs.JPG"
+    },
+    {
+      "id": "g4-station-4-4",
+      "title": "Hoa văn trên sản phẩm",
+      "kind": "context",
+      "src": "/learning/discovery/guided/chuong-dong-p4.webp",
+      "caption": "Ảnh liên hệ: Hoa văn trên chuông ở chùa Pháp Vân; minh họa hoa văn trên sản phẩm đồng, không phải Phước Kiều.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACh%C3%B9a_Ph%C3%A1p_V%C3%A2n_th10n2022_%28%C4%90%E1%BA%A1i_h%E1%BB%93ng_chung%29.jpg"
+    },
+    {
+      "id": "g4-station-4-5",
+      "title": "Giữ nghề đúc đồng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/phuoc-kieu.webp",
+      "caption": "Ảnh liên hệ: Cổng làng nghề đúc đồng Phước Kiều; ảnh địa danh, không phải xưởng đúc.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A0ng_%C4%90%C3%BAc_%C4%91%E1%BB%93ng_Ph%C6%B0%E1%BB%9Bc_Ki%E1%BB%81u%2C_%C4%90i%E1%BB%87n_B%C3%A0n%2C_Qu%E1%BA%A3ng_Nam.jpeg"
+    },
+    {
+      "id": "g5-ky-anh-me-nhu-1",
+      "title": "Địa đạo Kỳ Anh",
+      "kind": "context",
+      "src": "/learning/grade1/media/dien-hai-gate.webp",
+      "caption": "Ảnh liên hệ: Thành Điện Hải — một di tích lịch sử quê hương cần gìn giữ; không phải địa đạo Kỳ Anh.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg"
+    },
+    {
+      "id": "g5-ky-anh-me-nhu-2",
+      "title": "Đình Thạch Tân",
+      "kind": "context",
+      "src": "/learning/discovery/guided/man-thai-p4.webp",
+      "caption": "Ảnh liên hệ: Đình Tân Thái, Mân Thái — ví dụ kiến trúc đình làng; không phải đình Thạch Tân.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%C4%90%C3%ACnh_l%C3%A0ng_T%C3%A2n_Th%C3%A1i%2C_M%C3%A2n_Th%C3%A1i%2C_S%C6%A1n_Tr%C3%A0%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg"
+    },
+    {
+      "id": "g5-ky-anh-me-nhu-3",
+      "title": "Mẹ Nhu",
+      "kind": "context",
+      "src": "/learning/grade1/media/dien-hai-gate.webp",
+      "caption": "Ảnh liên hệ: Thành Điện Hải — di tích lịch sử ở Đà Nẵng; không phải ảnh Mẹ Nhu.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg"
+    },
+    {
+      "id": "g5-ky-anh-me-nhu-4",
+      "title": "Khu lưu niệm Mẹ Nhu",
+      "kind": "context",
+      "src": "/learning/grade1/media/dien-hai-gate.webp",
+      "caption": "Ảnh liên hệ: Thành Điện Hải — ví dụ về bảo tồn di tích; không phải khu lưu niệm Mẹ Nhu.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg"
+    },
+    {
+      "id": "g5-station-3-2",
+      "title": "Rừng Núi Chúa",
+      "kind": "context",
+      "src": "/learning/grade45/photos/bana.webp",
+      "caption": "Ảnh liên hệ: Cảnh khu vực Bà Nà; không xác nhận riêng khu rừng Núi Chúa.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_20190920.jpg"
+    },
+    {
+      "id": "g5-station-4-4",
+      "title": "Hoa Nghiêm",
+      "kind": "context",
+      "src": "/learning/discovery/guided/hoa-nghiem-p4.webp",
+      "caption": "Ảnh liên hệ: Tượng Quan Âm trong hang tại Ngũ Hành Sơn; trang nguồn chưa xác định chắc động Hoa Nghiêm.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AQuan_Am_Montagne_de_Marbre%2C_Danang.jpg"
+    },
+    {
+      "id": "g5-station-4-5",
+      "title": "Vân Thông",
+      "kind": "context",
+      "src": "/learning/discovery/guided/hang-da-p4.webp",
+      "caption": "Ảnh liên hệ: Điện thờ trong hang tại Ngũ Hành Sơn; ảnh cùng danh thắng, không xác nhận tên động Vân Thông.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACave_Temple%2C_Marble_Mountains%2C_Danang%2C_Vietnam_%282560416896%29.jpg"
+    },
+    {
+      "id": "g5-station-4-6",
+      "title": "Linh Nham",
+      "kind": "context",
+      "src": "/learning/discovery/guided/hang-da-p4.webp",
+      "caption": "Ảnh liên hệ: Điện thờ trong hang tại Ngũ Hành Sơn; ảnh cùng danh thắng, không xác nhận tên động Linh Nham.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACave_Temple%2C_Marble_Mountains%2C_Danang%2C_Vietnam_%282560416896%29.jpg"
+    },
+    {
+      "id": "g5-station-4-7",
+      "title": "Tàng Chơn",
+      "kind": "context",
+      "src": "/learning/discovery/guided/hang-da-p4.webp",
+      "caption": "Ảnh liên hệ: Điện thờ trong hang tại Ngũ Hành Sơn; ảnh cùng danh thắng, không xác nhận tên động Tàng Chơn.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACave_Temple%2C_Marble_Mountains%2C_Danang%2C_Vietnam_%282560416896%29.jpg"
+    },
+    {
+      "id": "g5-station-4-8",
+      "title": "Ma nhai",
+      "kind": "context",
+      "src": "/learning/discovery/reviewed/huyen-khong.jpg",
+      "caption": "Ảnh liên hệ: Động Huyền Không, Ngũ Hành Sơn; ảnh không gian hang, không phải ảnh cận cảnh chữ ma nhai.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Nang_-_%C3%90%E1%BB%99ng_Huy%E1%BB%81n_Kh%C3%B4ng_(2024)_-_img_07.jpg"
+    },
+    {
+      "id": "g5-station-4-9",
+      "title": "Đá mỹ nghệ Non Nước",
+      "kind": "context",
+      "src": "/learning/discovery/guided/tuong-da-p4.webp",
+      "caption": "Ảnh liên hệ: Tác phẩm đá tại khu vực Ngũ Hành Sơn; không xác nhận xưởng chế tác Non Nước.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStone_sculpture%2C_Ngu_Hanh_Son%2C_Da_Nang_%2849357080567%29.jpg"
+    },
+    {
+      "id": "g5-lua-ma-chau-2",
+      "title": "Cây dâu và con tằm",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/tam-hoi-an-p4.webp",
+      "caption": "Tằm nuôi tại một cơ sở thủ công ở Hội An; ảnh tư liệu.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASilk_worms.jpg"
+    },
+    {
+      "id": "g5-lua-ma-chau-3",
+      "title": "Tơ và hoa văn",
+      "kind": "context",
+      "src": "/learning/discovery/guided/lua-hoi-an-p4.webp",
+      "caption": "Ảnh liên hệ: Cửa hàng lụa và tranh ở Hội An; minh họa sản phẩm lụa, không phải ảnh sợi tơ Mã Châu.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_silk_and_painting_shop_in_Hoi_An.jpg"
+    },
+    {
+      "id": "g5-lua-ma-chau-4",
+      "title": "Đông Yên và Thi Lai",
+      "kind": "context",
+      "src": "/learning/discovery/guided/lua-ma-chau-hd.webp",
+      "caption": "Ảnh liên hệ: Sản phẩm lụa Mã Châu; liên hệ lịch sử nghề tơ lụa xứ Quảng, không phải ảnh riêng Đông Yên hay Thi Lai.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_m%C3%A3_ch%C3%A2u_2.jpg"
+    },
+    {
+      "id": "g5-lua-ma-chau-5",
+      "title": "Lụa và thương cảng Hội An",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/lua-hoi-an-p4.webp",
+      "caption": "Cửa hàng lụa và tranh ở Hội An; ảnh tư liệu.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AA_silk_and_painting_shop_in_Hoi_An.jpg"
+    },
+    {
+      "id": "g5-station-5-2",
+      "title": "Vùng núi và tán rừng",
+      "kind": "context",
+      "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+      "caption": "Ảnh liên hệ: Sâm Ngọc Linh; minh họa loài cây gắn với rừng, không phải toàn cảnh vùng núi.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg"
+    },
+    {
+      "id": "g5-station-5-3",
+      "title": "Vườn bảo tồn Trà Linh",
+      "kind": "context",
+      "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+      "caption": "Ảnh liên hệ: Sâm Ngọc Linh; minh họa loài cây được bảo tồn, không phải ảnh vườn Trà Linh.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg"
+    },
+    {
+      "id": "g5-station-5-4",
+      "title": "Người trồng sâm",
+      "kind": "context",
+      "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+      "caption": "Ảnh liên hệ: Sâm Ngọc Linh; minh họa cây trồng, không phải ảnh người chăm sóc.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg"
+    },
+    {
+      "id": "g5-station-5-5",
+      "title": "Gìn giữ dược liệu",
+      "kind": "photo",
+      "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
+      "caption": "Cây sâm Ngọc Linh tại Măng Ri theo nguồn ảnh; ảnh tham khảo ngoài Đà Nẵng, không dùng xác thực cây/sản phẩm thật giả.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg"
+    }
+  ],
+  "inventory": {
+    "stations": 25,
+    "cards": 159,
+    "cardsWithPhoto": 82,
+    "cardsWithoutPhoto": 77,
+    "reviewOnlyCards": 41,
+    "cardsWithAnyPreviewPhoto": 159,
+    "cardsWithoutAnyPreviewPhoto": 0,
+    "stationsWithPhoto": 23,
+    "stationsWithAnyPreviewPhoto": 25,
+    "uniquePhotoPaths": 133,
+    "newPhotoFiles": 29,
+    "sourceLinks": 58,
+    "stationBreakdown": {
+      "g1-station-1": {
+        "title": "Quê hương em",
+        "cards": 5,
+        "withPhoto": 5,
+        "withReviewPhoto": 0,
+        "featured": "Cầu Rồng",
+        "withContextPhoto": 0,
+        "withoutVisiblePhoto": 0
+      },
+      "g1-station-4": {
+        "title": "Thành Điện Hải",
+        "cards": 5,
+        "withPhoto": 5,
+        "withReviewPhoto": 0,
+        "featured": "Tường thành và hào nước",
+        "withContextPhoto": 0,
+        "withoutVisiblePhoto": 0
+      },
+      "g1-station-2": {
+        "title": "Trò chơi dân gian",
+        "cards": 5,
+        "withPhoto": 3,
+        "withReviewPhoto": 1,
+        "featured": "Kéo co",
+        "withContextPhoto": 2,
+        "withoutVisiblePhoto": 0
+      },
+      "g1-station-3": {
+        "title": "Những dòng suối ở thành phố Đà Nẵng",
+        "cards": 12,
+        "withPhoto": 3,
+        "withReviewPhoto": 7,
+        "featured": "Thác Tiên",
+        "withContextPhoto": 9,
+        "withoutVisiblePhoto": 0
+      },
+      "g1-station-5": {
+        "title": "Món ăn truyền thống",
+        "cards": 6,
+        "withPhoto": 3,
+        "withReviewPhoto": 3,
+        "featured": "Cao lầu Hội An",
+        "withContextPhoto": 3,
+        "withoutVisiblePhoto": 0
+      },
+      "g2-station-4": {
+        "title": "Di sản văn hóa thế giới Hội An",
+        "cards": 6,
+        "withPhoto": 6,
+        "withReviewPhoto": 0,
+        "featured": "Làng mộc Kim Bồng",
+        "withContextPhoto": 0,
+        "withoutVisiblePhoto": 0
+      },
+      "g2-station-3": {
+        "title": "Nhà thờ Nguyễn Văn Thoại – Nhà lưu niệm Huỳnh Thúc Kháng",
+        "cards": 4,
+        "withPhoto": 3,
+        "withReviewPhoto": 1,
+        "featured": "Kênh Thoại Hà",
+        "withContextPhoto": 1,
+        "withoutVisiblePhoto": 0
+      },
+      "g2-station-5": {
+        "title": "Lễ hội truyền thống ở thành phố Đà Nẵng",
+        "cards": 7,
+        "withPhoto": 1,
+        "withReviewPhoto": 5,
+        "featured": "Cầu ngư",
+        "withContextPhoto": 6,
+        "withoutVisiblePhoto": 0
+      },
+      "g2-station-2": {
+        "title": "Cù Lao Chàm – Khu bảo tồn thiên nhiên Sơn Trà",
+        "cards": 6,
+        "withPhoto": 3,
+        "withReviewPhoto": 1,
+        "featured": "Sơn Trà và voọc chà vá chân nâu",
+        "withContextPhoto": 3,
+        "withoutVisiblePhoto": 0
+      },
+      "g2-station-1": {
+        "title": "Chiếu Cẩm Nê – Chiếu Bàn Thạch",
+        "cards": 5,
+        "withPhoto": 0,
+        "withReviewPhoto": 4,
+        "featured": "Khung dệt chiếu",
+        "withContextPhoto": 5,
+        "withoutVisiblePhoto": 0
+      },
+      "g3-station-2": {
+        "title": "Hoàng Diệu – Phan Châu Trinh",
+        "cards": 4,
+        "withPhoto": 4,
+        "withReviewPhoto": 0,
+        "featured": "Trần Quý Cáp",
+        "withContextPhoto": 0,
+        "withoutVisiblePhoto": 0
+      },
+      "g3-station-3": {
+        "title": "Cộng đồng các dân tộc ở thành phố Đà Nẵng",
+        "cards": 5,
+        "withPhoto": 3,
+        "withReviewPhoto": 2,
+        "featured": "Nhà Gươl",
+        "withContextPhoto": 2,
+        "withoutVisiblePhoto": 0
+      },
+      "g3-station-1": {
+        "title": "Bãi biển Mỹ Khê – Bãi biển Bàn Than",
+        "cards": 25,
+        "withPhoto": 8,
+        "withReviewPhoto": 1,
+        "featured": "An Bàng",
+        "withContextPhoto": 17,
+        "withoutVisiblePhoto": 0
+      },
+      "g3-station-4": {
+        "title": "Nước mắm Nam Ô",
+        "cards": 5,
+        "withPhoto": 1,
+        "withReviewPhoto": 2,
+        "featured": "Cá cơm và muối",
+        "withContextPhoto": 4,
+        "withoutVisiblePhoto": 0
+      },
+      "g3-station-5": {
+        "title": "Nghề đan thuyền thúng ở Sơn Trà",
+        "cards": 4,
+        "withPhoto": 2,
+        "withReviewPhoto": 0,
+        "featured": "Thuyền thúng trên biển Non Nước",
+        "withContextPhoto": 2,
+        "withoutVisiblePhoto": 0
+      },
+      "g4-station-1": {
+        "title": "Thiên nhiên và con người Đà Nẵng",
+        "cards": 6,
+        "withPhoto": 5,
+        "withReviewPhoto": 1,
+        "featured": "Sông Cổ Cò",
+        "withContextPhoto": 1,
+        "withoutVisiblePhoto": 0
+      },
+      "g4-station-3": {
+        "title": "Tìm hiểu một số hoạt động kinh tế Đà Nẵng",
+        "cards": 6,
+        "withPhoto": 4,
+        "withReviewPhoto": 1,
+        "featured": "Chợ Cồn",
+        "withContextPhoto": 2,
+        "withoutVisiblePhoto": 0
+      },
+      "g4-station-2": {
+        "title": "Khu đền tháp Mỹ Sơn – Bảo tàng Điêu khắc Chăm Đà Nẵng",
+        "cards": 6,
+        "withPhoto": 6,
+        "withReviewPhoto": 0,
+        "featured": "Tháp Chiên Đàn",
+        "withContextPhoto": 0,
+        "withoutVisiblePhoto": 0
+      },
+      "g4-thu-bon-hon-kem": {
+        "title": "Sông Thu Bồn – Hòn Kẽm Đá Dừng",
+        "cards": 5,
+        "withPhoto": 5,
+        "withReviewPhoto": 0,
+        "featured": "Cửa Đại",
+        "withContextPhoto": 0,
+        "withoutVisiblePhoto": 0
+      },
+      "g4-station-4": {
+        "title": "Nghề đúc đồng ở Phước Kiều",
+        "cards": 5,
+        "withPhoto": 1,
+        "withReviewPhoto": 1,
+        "featured": "Giữ nghề đúc đồng",
+        "withContextPhoto": 4,
+        "withoutVisiblePhoto": 0
+      },
+      "g5-ky-anh-me-nhu": {
+        "title": "Địa đạo Kỳ Anh – Khu lưu niệm Mẹ Nhu và 07 Dũng sĩ Thanh Khê",
+        "cards": 4,
+        "withPhoto": 0,
+        "withReviewPhoto": 4,
+        "featured": "Đình Thạch Tân",
+        "withContextPhoto": 4,
+        "withoutVisiblePhoto": 0
+      },
+      "g5-station-3": {
+        "title": "Bà Nà – Hải Vân Quan",
+        "cards": 4,
+        "withPhoto": 3,
+        "withReviewPhoto": 1,
+        "featured": "Đèo Hải Vân",
+        "withContextPhoto": 1,
+        "withoutVisiblePhoto": 0
+      },
+      "g5-station-4": {
+        "title": "Danh thắng Ngũ Hành Sơn",
+        "cards": 9,
+        "withPhoto": 3,
+        "withReviewPhoto": 2,
+        "featured": "Huyền Không",
+        "withContextPhoto": 6,
+        "withoutVisiblePhoto": 0
+      },
+      "g5-lua-ma-chau": {
+        "title": "Lụa Mã Châu",
+        "cards": 5,
+        "withPhoto": 3,
+        "withReviewPhoto": 1,
+        "featured": "Tơ và hoa văn",
+        "withContextPhoto": 2,
+        "withoutVisiblePhoto": 0
+      },
+      "g5-station-5": {
+        "title": "Sâm Ngọc Linh",
+        "cards": 5,
+        "withPhoto": 2,
+        "withReviewPhoto": 3,
+        "featured": "Vườn bảo tồn Trà Linh",
+        "withContextPhoto": 3,
+        "withoutVisiblePhoto": 0
+      }
+    },
+    "cardsWithContextPhoto": 77,
+    "cardsWithAnyReleasePhoto": 159,
+    "cardsWithoutAnyReleasePhoto": 0,
+    "stationsWithAnyReleasePhoto": 25,
+    "phase4NewPhotoFiles": 34
+  }
+}

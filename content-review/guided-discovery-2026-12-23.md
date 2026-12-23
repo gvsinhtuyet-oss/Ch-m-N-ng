@@ -29,3 +29,9 @@ Các số liệu ở phần trên là mốc lần đầu. Số liệu mới nh�
 ### Chốt nội dung ưu tiên
 
 Bổ sung 2 ảnh gốc nữa: biển Xuân Thiều (tư liệu 2006, không đại diện hiện trạng) và bản rõ hơn của cầu/sông Cổ Cò. Tổng mới nhất: 12 ảnh mới hoặc nâng chất lượng; 68 mục có hồ sơ sử dụng, 44 mục tư liệu chỉ nghiệm thu, 112 mục có ảnh trong bản nội bộ, 47 còn thiếu. Mỗi trạm có một mục mở rộng ưu tiên đề xuất, ưu tiên ảnh đủ quyền hiển thị theo cấu hình, không bắt học sinh đọc tất cả. Mở ngay nội dung gợi ý phù hợp nếu có ảnh; nếu chưa thì dùng nội dung có ảnh được phép khác.
+
+## Bổ sung ảnh bắt buộc (lần 4, 23/12/2026)
+- 159/159 nội dung, 25/25 trạm có ảnh cục bộ ở cả hai chế độ; 82 mục có ảnh được duyệt hồ sơ, 77 mục dùng ảnh liên hệ có giấy phép mở nếu không có ảnh chính đã duyệt. Chế độ nội bộ ưu tiên 41 ảnh tư liệu cũ chưa xác nhận quyền sử dụng, 36 mục còn lại dùng ảnh liên hệ.
+- Bổ sung 34 ảnh thật từ Wikimedia Commons, tối ưu WebP, giữ tỷ lệ, cạnh dài tối đa 1600px. Hồ sơ từng ảnh và từng mục: guided-discovery-phase4-2026-12-23.json.
+- Ảnh liên hệ không được trình bày như ảnh riêng của địa danh trong tiêu đề; các mục lịch sử và bãi nhỏ cần tiếp tục thay ảnh chính xác. Chưa đủ cơ sở tuyên bố 100% ảnh riêng đúng địa danh.
+- Không ghi dữ liệu học sinh/Firestore, không thay đổi luồng nhiệm vụ, không phát hành chính thức. Các ảnh nguồn đang dùng chỉ có trong cấu hình thử nghiệm hoặc được cấp phép tái sử dụng; không đưa ảnh mới chưa xác minh vào GitHub.

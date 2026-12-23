@@ -18,8 +18,9 @@ test('25 stations, curated cards and no duplicate or empty text',()=>{
 test('Only local, credited media and source records, every byte matches approved inventory',()=>{
  let tested=0;
  for(const c of all){
-  if(!c.photo)continue;
-  const p=c.photo;assert.ok(p.src.startsWith('/learning/')||p.src.startsWith('/images/real-photos/'));
+  if(!c.photo&&!c.contextPhoto)continue;
+  const p=c.photo||c.contextPhoto;
+  if(c.contextPhoto){assert.ok(!c.photo);assert.ok(p.caption.startsWith("Ảnh liên hệ: "));}assert.ok(p.src.startsWith('/learning/')||p.src.startsWith('/images/real-photos/'));
   assert.ok(p.caption&&p.author&&p.license&&p.sourceUrl.startsWith('https://')&&p.licenseUrl.startsWith('https://'));
   assert.ok(p.review&&p.changes&&/^[0-9a-f]{64}$/.test(p.sha256));
   const rel=p.src.slice(1);
@@ -27,7 +28,7 @@ test('Only local, credited media and source records, every byte matches approved
   assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'),p.sha256,p.src);
   tested++;
  }
- assert.ok(tested>=50);
+ assert.equal(tested,159);
 });
 test('Real stage uses one compact discovery trigger, no voice controls or student writes',()=>{
  const stage=readFileSync('src/components/station/HoiAnStage1Exploration.tsx','utf8');
@@ -56,12 +57,21 @@ test('Review-only references remain separate; complete 25-station teaching previ
    assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'),p.sha256);
  }
  assert.equal(open,report.cardsWithPhoto);assert.equal(refs,report.reviewOnlyCards);
- assert.equal(open+refs,report.cardsWithAnyPreviewPhoto);
- assert.ok(Object.values(data).every(s=>s.cards.some(c=>c.photo||c.referencePhoto)));
- assert.ok(Object.values(data).every(s=>s.cards.some(c=>c.id===s.featuredCardId&&(c.photo||c.referencePhoto))));
+ assert.equal(all.filter(c=>c.photo||c.referencePhoto||c.contextPhoto).length,159);
+ assert.equal(report.cardsWithAnyPreviewPhoto,159);
+ assert.equal(report.cardsWithoutAnyPreviewPhoto,0);
+ assert.equal(report.cardsWithAnyReleasePhoto,159);
+ assert.equal(report.cardsWithContextPhoto,all.filter(c=>c.contextPhoto).length);
+ assert.ok(Object.values(data).every(s=>s.cards.some(c=>c.photo||c.referencePhoto||c.contextPhoto)));
+ assert.ok(Object.values(data).every(s=>s.cards.some(c=>c.id===s.featuredCardId&&(c.photo||c.referencePhoto||c.contextPhoto))));
  assert.equal(report.stationsWithAnyPreviewPhoto,25);
  const ui=readFileSync('src/components/station/GuidedDiscovery.tsx','utf8');
  assert.ok(ui.includes("import.meta.env.VITE_GUIDED_REVIEW_IMAGES==='1'"));
  assert.ok(ui.includes('referenceMode?card.referencePhoto:null'));
  assert.ok(ui.includes('Ảnh tư liệu — đang xác nhận quyền sử dụng'));
+});
+
+test('Every item in both launch modes requires an image; contextual photos stay clearly marked',()=>{
+ for(const c of all){assert.ok(c.photo||c.contextPhoto,c.id);assert.ok(c.photo||c.referencePhoto||c.contextPhoto,c.id);}
+ assert.ok(readFileSync('src/components/station/GuidedDiscovery.tsx','utf8').includes('Ảnh liên hệ · đọc chú thích'));
 });

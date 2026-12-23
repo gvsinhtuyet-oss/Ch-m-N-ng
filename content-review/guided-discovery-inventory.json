@@ -1,191 +1,246 @@
 {
   "stations": 25,
   "cards": 159,
-  "cardsWithPhoto": 68,
-  "cardsWithoutPhoto": 91,
-  "reviewOnlyCards": 44,
-  "cardsWithAnyPreviewPhoto": 112,
-  "cardsWithoutAnyPreviewPhoto": 47,
+  "cardsWithPhoto": 82,
+  "cardsWithoutPhoto": 77,
+  "reviewOnlyCards": 41,
+  "cardsWithAnyPreviewPhoto": 159,
+  "cardsWithoutAnyPreviewPhoto": 0,
   "stationsWithPhoto": 23,
   "stationsWithAnyPreviewPhoto": 25,
-  "uniquePhotoPaths": 59,
+  "uniquePhotoPaths": 133,
   "newPhotoFiles": 29,
   "sourceLinks": 58,
   "stationBreakdown": {
     "g1-station-1": {
       "title": "Quê hương em",
       "cards": 5,
-      "withPhoto": 3,
+      "withPhoto": 5,
       "withReviewPhoto": 0,
-      "featured": "Cầu Rồng"
+      "featured": "Cầu Rồng",
+      "withContextPhoto": 0,
+      "withoutVisiblePhoto": 0
     },
     "g1-station-4": {
       "title": "Thành Điện Hải",
       "cards": 5,
-      "withPhoto": 3,
+      "withPhoto": 5,
       "withReviewPhoto": 0,
-      "featured": "Tường thành và hào nước"
+      "featured": "Tường thành và hào nước",
+      "withContextPhoto": 0,
+      "withoutVisiblePhoto": 0
     },
     "g1-station-2": {
       "title": "Trò chơi dân gian",
       "cards": 5,
-      "withPhoto": 2,
+      "withPhoto": 3,
       "withReviewPhoto": 1,
-      "featured": "Kéo co"
+      "featured": "Kéo co",
+      "withContextPhoto": 2,
+      "withoutVisiblePhoto": 0
     },
     "g1-station-3": {
       "title": "Những dòng suối ở thành phố Đà Nẵng",
       "cards": 12,
       "withPhoto": 3,
       "withReviewPhoto": 7,
-      "featured": "Thác Tiên"
+      "featured": "Thác Tiên",
+      "withContextPhoto": 9,
+      "withoutVisiblePhoto": 0
     },
     "g1-station-5": {
       "title": "Món ăn truyền thống",
       "cards": 6,
       "withPhoto": 3,
       "withReviewPhoto": 3,
-      "featured": "Cao lầu Hội An"
+      "featured": "Cao lầu Hội An",
+      "withContextPhoto": 3,
+      "withoutVisiblePhoto": 0
     },
     "g2-station-4": {
       "title": "Di sản văn hóa thế giới Hội An",
       "cards": 6,
       "withPhoto": 6,
       "withReviewPhoto": 0,
-      "featured": "Làng mộc Kim Bồng"
+      "featured": "Làng mộc Kim Bồng",
+      "withContextPhoto": 0,
+      "withoutVisiblePhoto": 0
     },
     "g2-station-3": {
       "title": "Nhà thờ Nguyễn Văn Thoại – Nhà lưu niệm Huỳnh Thúc Kháng",
       "cards": 4,
-      "withPhoto": 2,
-      "withReviewPhoto": 2,
-      "featured": "Kênh Thoại Hà"
+      "withPhoto": 3,
+      "withReviewPhoto": 1,
+      "featured": "Kênh Thoại Hà",
+      "withContextPhoto": 1,
+      "withoutVisiblePhoto": 0
     },
     "g2-station-5": {
       "title": "Lễ hội truyền thống ở thành phố Đà Nẵng",
       "cards": 7,
       "withPhoto": 1,
       "withReviewPhoto": 5,
-      "featured": "Cầu ngư"
+      "featured": "Cầu ngư",
+      "withContextPhoto": 6,
+      "withoutVisiblePhoto": 0
     },
     "g2-station-2": {
       "title": "Cù Lao Chàm – Khu bảo tồn thiên nhiên Sơn Trà",
       "cards": 6,
-      "withPhoto": 2,
+      "withPhoto": 3,
       "withReviewPhoto": 1,
-      "featured": "Sơn Trà và voọc chà vá chân nâu"
+      "featured": "Sơn Trà và voọc chà vá chân nâu",
+      "withContextPhoto": 3,
+      "withoutVisiblePhoto": 0
     },
     "g2-station-1": {
       "title": "Chiếu Cẩm Nê – Chiếu Bàn Thạch",
       "cards": 5,
       "withPhoto": 0,
       "withReviewPhoto": 4,
-      "featured": "Khung dệt chiếu"
+      "featured": "Khung dệt chiếu",
+      "withContextPhoto": 5,
+      "withoutVisiblePhoto": 0
     },
     "g3-station-2": {
       "title": "Hoàng Diệu – Phan Châu Trinh",
       "cards": 4,
       "withPhoto": 4,
       "withReviewPhoto": 0,
-      "featured": "Trần Quý Cáp"
+      "featured": "Trần Quý Cáp",
+      "withContextPhoto": 0,
+      "withoutVisiblePhoto": 0
     },
     "g3-station-3": {
       "title": "Cộng đồng các dân tộc ở thành phố Đà Nẵng",
       "cards": 5,
       "withPhoto": 3,
       "withReviewPhoto": 2,
-      "featured": "Nhà Gươl"
+      "featured": "Nhà Gươl",
+      "withContextPhoto": 2,
+      "withoutVisiblePhoto": 0
     },
     "g3-station-1": {
       "title": "Bãi biển Mỹ Khê – Bãi biển Bàn Than",
       "cards": 25,
       "withPhoto": 8,
       "withReviewPhoto": 1,
-      "featured": "An Bàng"
+      "featured": "An Bàng",
+      "withContextPhoto": 17,
+      "withoutVisiblePhoto": 0
     },
     "g3-station-4": {
       "title": "Nước mắm Nam Ô",
       "cards": 5,
       "withPhoto": 1,
       "withReviewPhoto": 2,
-      "featured": "Cá cơm và muối"
+      "featured": "Cá cơm và muối",
+      "withContextPhoto": 4,
+      "withoutVisiblePhoto": 0
     },
     "g3-station-5": {
       "title": "Nghề đan thuyền thúng ở Sơn Trà",
       "cards": 4,
       "withPhoto": 2,
       "withReviewPhoto": 0,
-      "featured": "Thuyền thúng trên biển Non Nước"
+      "featured": "Thuyền thúng trên biển Non Nước",
+      "withContextPhoto": 2,
+      "withoutVisiblePhoto": 0
     },
     "g4-station-1": {
       "title": "Thiên nhiên và con người Đà Nẵng",
       "cards": 6,
       "withPhoto": 5,
       "withReviewPhoto": 1,
-      "featured": "Sông Cổ Cò"
+      "featured": "Sông Cổ Cò",
+      "withContextPhoto": 1,
+      "withoutVisiblePhoto": 0
     },
     "g4-station-3": {
       "title": "Tìm hiểu một số hoạt động kinh tế Đà Nẵng",
       "cards": 6,
-      "withPhoto": 3,
-      "withReviewPhoto": 2,
-      "featured": "Chợ Cồn"
+      "withPhoto": 4,
+      "withReviewPhoto": 1,
+      "featured": "Chợ Cồn",
+      "withContextPhoto": 2,
+      "withoutVisiblePhoto": 0
     },
     "g4-station-2": {
       "title": "Khu đền tháp Mỹ Sơn – Bảo tàng Điêu khắc Chăm Đà Nẵng",
       "cards": 6,
-      "withPhoto": 5,
+      "withPhoto": 6,
       "withReviewPhoto": 0,
-      "featured": "Tháp Chiên Đàn"
+      "featured": "Tháp Chiên Đàn",
+      "withContextPhoto": 0,
+      "withoutVisiblePhoto": 0
     },
     "g4-thu-bon-hon-kem": {
       "title": "Sông Thu Bồn – Hòn Kẽm Đá Dừng",
       "cards": 5,
-      "withPhoto": 3,
+      "withPhoto": 5,
       "withReviewPhoto": 0,
-      "featured": "Cửa Đại"
+      "featured": "Cửa Đại",
+      "withContextPhoto": 0,
+      "withoutVisiblePhoto": 0
     },
     "g4-station-4": {
       "title": "Nghề đúc đồng ở Phước Kiều",
       "cards": 5,
       "withPhoto": 1,
       "withReviewPhoto": 1,
-      "featured": "Giữ nghề đúc đồng"
+      "featured": "Giữ nghề đúc đồng",
+      "withContextPhoto": 4,
+      "withoutVisiblePhoto": 0
     },
     "g5-ky-anh-me-nhu": {
       "title": "Địa đạo Kỳ Anh – Khu lưu niệm Mẹ Nhu và 07 Dũng sĩ Thanh Khê",
       "cards": 4,
       "withPhoto": 0,
       "withReviewPhoto": 4,
-      "featured": "Đình Thạch Tân"
+      "featured": "Đình Thạch Tân",
+      "withContextPhoto": 4,
+      "withoutVisiblePhoto": 0
     },
     "g5-station-3": {
       "title": "Bà Nà – Hải Vân Quan",
       "cards": 4,
       "withPhoto": 3,
       "withReviewPhoto": 1,
-      "featured": "Đèo Hải Vân"
+      "featured": "Đèo Hải Vân",
+      "withContextPhoto": 1,
+      "withoutVisiblePhoto": 0
     },
     "g5-station-4": {
       "title": "Danh thắng Ngũ Hành Sơn",
       "cards": 9,
       "withPhoto": 3,
       "withReviewPhoto": 2,
-      "featured": "Huyền Không"
+      "featured": "Huyền Không",
+      "withContextPhoto": 6,
+      "withoutVisiblePhoto": 0
     },
     "g5-lua-ma-chau": {
       "title": "Lụa Mã Châu",
       "cards": 5,
-      "withPhoto": 1,
-      "withReviewPhoto": 2,
-      "featured": "Tơ và hoa văn"
+      "withPhoto": 3,
+      "withReviewPhoto": 1,
+      "featured": "Tơ và hoa văn",
+      "withContextPhoto": 2,
+      "withoutVisiblePhoto": 0
     },
     "g5-station-5": {
       "title": "Sâm Ngọc Linh",
       "cards": 5,
-      "withPhoto": 1,
+      "withPhoto": 2,
       "withReviewPhoto": 3,
-      "featured": "Vườn bảo tồn Trà Linh"
+      "featured": "Vườn bảo tồn Trà Linh",
+      "withContextPhoto": 3,
+      "withoutVisiblePhoto": 0
     }
-  }
+  },
+  "cardsWithContextPhoto": 77,
+  "cardsWithAnyReleasePhoto": 159,
+  "cardsWithoutAnyReleasePhoto": 0,
+  "stationsWithAnyReleasePhoto": 25,
+  "phase4NewPhotoFiles": 34
 }

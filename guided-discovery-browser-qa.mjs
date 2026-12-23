@@ -5,7 +5,7 @@ import {resolve,join} from 'node:path';
 import puppeteer from 'puppeteer-core';
 const data=JSON.parse(readFileSync('src/components/station/guidedDiscoveryData.json','utf8'));
 const reviewMode=process.env.GUIDED_REVIEW_IMAGES==='1';
-const visiblePhoto=c=>c.photo||(reviewMode?c.referencePhoto:null)||null;
+const visiblePhoto=c=>c.photo||(reviewMode?c.referencePhoto:null)||c.contextPhoto||null;
 const css=readFileSync('src/components/station/GuidedDiscovery.css','utf8');
 const js=await build({stdin:{contents:`import React from 'react';import {createRoot} from 'react-dom/client';import {GuidedDiscovery} from './src/components/station/GuidedDiscovery';createRoot(document.querySelector('main')).render(<GuidedDiscovery id={new URLSearchParams(location.search).get('id')!}/>);`,resolveDir:process.cwd(),loader:'tsx'},bundle:true,write:false,define:{'process.env.NODE_ENV':'"production"','import.meta.env.VITE_GUIDED_REVIEW_IMAGES':JSON.stringify(reviewMode?'1':'0')},loader:{'.css':'empty'},plugins:[{name:'no-audio-no-network',setup(b){b.onResolve({filter:/AudioService$/},()=>({path:'mock',namespace:'audio'}));b.onLoad({filter:/.*/,namespace:'audio'},()=>({contents:'export const audioService={stopNarration(){}}',loader:'js'}));}}]});
 const browser=await puppeteer.launch({executablePath:process.env.CHROME_BIN||'/usr/bin/chromium',headless:true,args:['--no-sandbox','--disable-setuid-sandbox']});
@@ -55,6 +55,7 @@ try{
       await page.keyboard.press('Escape');await page.waitForSelector('.guided-dialog:not(.guided-zoom)');
     }else assert.ok(await page.$('.guided-no-photo'));
     assert.equal(!!await page.$('.guided-review-notice'),!!(reviewMode&&s.cards[initial].referencePhoto&&!s.cards[initial].photo));
+    assert.equal(!!await page.$('.guided-context-notice'),!!(s.cards[initial].contextPhoto&&visiblePhoto(s.cards[initial])===s.cards[initial].contextPhoto));
     if(width===1366){
       await page.screenshot({path:`guided-evidence/${reviewMode?'preview':'release'}-${id}-${width}.png`});
       for(let i=0;i<s.cards.length;i++){
@@ -62,6 +63,8 @@ try{
         await page.select('.guided-select select',String(i));
         await page.waitForFunction(name=>document.querySelector('.guided-copy h3')?.textContent===name,{},c.title);
         assert.equal(!!await page.$('.guided-review-notice'),!!(reviewMode&&c.referencePhoto&&!c.photo));
+        assert.ok(visiblePhoto(c),c.id);
+        assert.equal(!!await page.$('.guided-context-notice'),!!(c.contextPhoto&&visiblePhoto(c)===c.contextPhoto));
         if(visiblePhoto(c)) {
           await page.waitForFunction(src=>{const img=document.querySelector('.guided-photo img');return img?.getAttribute('src')===src&&img.naturalWidth>0;},{timeout:8000},visiblePhoto(c).src);
         }else{

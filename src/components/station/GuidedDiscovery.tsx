@@ -7,13 +7,13 @@ import catalog from './guidedDiscoveryData.json';
 import './GuidedDiscovery.css';
 
 export type GuidePhoto = {src:string; caption:string; author:string; license:string; licenseUrl:string|null; sourceUrl:string|null;changes:string;review:string;sha256:string};
-export type GuideCard = {id:string;title:string;lead:string;prompt:string;photo:GuidePhoto|null;referencePhoto?:GuidePhoto|null;sourceUrl:string|null;sourceNote:string};
+export type GuideCard = {id:string;title:string;lead:string;prompt:string;photo:GuidePhoto|null;referencePhoto?:GuidePhoto|null;contextPhoto?:GuidePhoto|null;sourceUrl:string|null;sourceNote:string};
 export type GuideStation = {title:string;grade:number;cards:GuideCard[];featuredCardId?:string};
 export const guidedCatalog: Record<string,GuideStation> = catalog;
 // Review images exist in the legacy app but have not passed reuse-rights review.
 // Default production builds must never opt into this internal QA mode.
 const referenceMode=import.meta.env.VITE_GUIDED_REVIEW_IMAGES==='1';
-const visiblePhoto=(card:GuideCard)=>card.photo||(referenceMode?card.referencePhoto:null)||null;
+const visiblePhoto=(card:GuideCard)=>card.photo||(referenceMode?card.referencePhoto:null)||card.contextPhoto||null;
 const firstPhotoIndex=(station:GuideStation)=>{
   const cards=station.cards;
   const featured=cards.findIndex(c=>c.id===station.featuredCardId&&visiblePhoto(c));
@@ -44,7 +44,8 @@ export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
   const body=useRef<HTMLDivElement>(null);
   const card=cards[index];
   const photo=visiblePhoto(card);
-  const reviewOnly=!!photo&&!card.photo;
+  const reviewOnly=!!photo&&photo===card.referencePhoto;
+  const contextOnly=!!photo&&photo===card.contextPhoto;
   const choose=(i:number)=>{
     const next=Math.max(0,Math.min(cards.length-1,i));
     if(next!==index){setIndex(next); if(!visiblePhoto(cards[next]))setZoom(false);}
@@ -100,6 +101,7 @@ export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
         </button>
         <figcaption>
           <span>{photo.caption}</span>
+          {contextOnly&&<span className="guided-context-notice">Ảnh liên hệ · đọc chú thích để nhận biết đúng địa danh</span>}
           {reviewOnly&&<span className="guided-review-notice">Ảnh tư liệu — đang xác nhận quyền sử dụng</span>}
           <span className="guided-credit">{photo.author}{photo.sourceUrl&&<> · <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">{reviewOnly?'Nguồn tư liệu':'Ảnh gốc'}</a></>}{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">{photo.license}</a> · <span title={photo.changes}>Bản ảnh tối ưu cho học liệu</span></>}</span>
         </figcaption>

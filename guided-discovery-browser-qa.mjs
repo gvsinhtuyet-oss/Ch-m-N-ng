@@ -4,8 +4,10 @@ import assert from 'node:assert/strict';
 import {resolve,join} from 'node:path';
 import puppeteer from 'puppeteer-core';
 const data=JSON.parse(readFileSync('src/components/station/guidedDiscoveryData.json','utf8'));
+const reviewMode=process.env.GUIDED_REVIEW_IMAGES==='1';
+const visiblePhoto=c=>c.photo||(reviewMode?c.referencePhoto:null)||null;
 const css=readFileSync('src/components/station/GuidedDiscovery.css','utf8');
-const js=await build({stdin:{contents:`import React from 'react';import {createRoot} from 'react-dom/client';import {GuidedDiscovery} from './src/components/station/GuidedDiscovery';createRoot(document.querySelector('main')).render(<GuidedDiscovery id={new URLSearchParams(location.search).get('id')!}/>);`,resolveDir:process.cwd(),loader:'tsx'},bundle:true,write:false,define:{'process.env.NODE_ENV':'"production"'},loader:{'.css':'empty'},plugins:[{name:'no-audio-no-network',setup(b){b.onResolve({filter:/AudioService$/},()=>({path:'mock',namespace:'audio'}));b.onLoad({filter:/.*/,namespace:'audio'},()=>({contents:'export const audioService={stopNarration(){}}',loader:'js'}));}}]});
+const js=await build({stdin:{contents:`import React from 'react';import {createRoot} from 'react-dom/client';import {GuidedDiscovery} from './src/components/station/GuidedDiscovery';createRoot(document.querySelector('main')).render(<GuidedDiscovery id={new URLSearchParams(location.search).get('id')!}/>);`,resolveDir:process.cwd(),loader:'tsx'},bundle:true,write:false,define:{'process.env.NODE_ENV':'"production"','import.meta.env.VITE_GUIDED_REVIEW_IMAGES':JSON.stringify(reviewMode?'1':'0')},loader:{'.css':'empty'},plugins:[{name:'no-audio-no-network',setup(b){b.onResolve({filter:/AudioService$/},()=>({path:'mock',namespace:'audio'}));b.onLoad({filter:/.*/,namespace:'audio'},()=>({contents:'export const audioService={stopNarration(){}}',loader:'js'}));}}]});
 const browser=await puppeteer.launch({executablePath:process.env.CHROME_BIN||'/usr/bin/chromium',headless:true,args:['--no-sandbox','--disable-setuid-sandbox']});
 mkdirSync('guided-evidence',{recursive:true});
 try{
@@ -29,7 +31,7 @@ try{
     }
     return req.abort();
    });
-   const ids=width===1366?Object.keys(data):['g1-station-4','g3-station-1','g5-ky-anh-me-nhu'];
+   const ids=width===1366?Object.keys(data):['g1-station-4','g2-station-1','g3-station-1','g5-ky-anh-me-nhu'];
    for(const id of ids){
     await page.goto('http://local.invalid/?id='+id);
     await page.addStyleTag({content:css});
@@ -40,10 +42,10 @@ try{
     assert.equal(await page.$$eval('dialog[open]',d=>d.length),1);
     assert.equal(await page.$$eval('dialog nav',d=>d.length),0);
     assert.equal(await page.$$eval('dialog button',b=>b.some(el=>/Nghe nội dung|Thuyết minh/.test(el.textContent))),false);
-    const s=data[id];const initial=Math.max(0,s.cards.findIndex(c=>c.photo));
+    const s=data[id];const initial=Math.max(0,s.cards.some(c=>c.photo)?s.cards.findIndex(c=>c.photo):s.cards.findIndex(c=>visiblePhoto(c)));
     assert.equal(await page.$eval('.guided-copy h3',h=>h.textContent),s.cards[initial].title);
     assert.ok(await page.$eval('dialog',d=>d.getBoundingClientRect().right<=innerWidth+1&&d.getBoundingClientRect().bottom<=innerHeight+1&&d.scrollWidth<=d.clientWidth+1));
-    if(s.cards[initial].photo){
+    if(visiblePhoto(s.cards[initial])){
       await page.waitForFunction(()=>document.querySelector('.guided-photo img')?.naturalWidth>0,{timeout:8000});
       const before=await page.$eval('.guided-photo',p=>p.getBoundingClientRect().height);
       await page.click('.guided-photo');
@@ -52,13 +54,16 @@ try{
       assert.equal(await page.$('.guided-copy'),null);
       await page.keyboard.press('Escape');await page.waitForSelector('.guided-dialog:not(.guided-zoom)');
     }else assert.ok(await page.$('.guided-no-photo'));
+    assert.equal(!!await page.$('.guided-review-notice'),!!(reviewMode&&s.cards[initial].referencePhoto&&!s.cards[initial].photo));
     if(width===1366){
+      await page.screenshot({path:`guided-evidence/${reviewMode?'preview':'release'}-${id}-${width}.png`});
       for(let i=0;i<s.cards.length;i++){
         const c=s.cards[i];
         await page.select('.guided-select select',String(i));
         await page.waitForFunction(name=>document.querySelector('.guided-copy h3')?.textContent===name,{},c.title);
-        if(c.photo) {
-          await page.waitForFunction(src=>{const img=document.querySelector('.guided-photo img');return img?.getAttribute('src')===src&&img.naturalWidth>0;},{timeout:8000},c.photo.src);
+        assert.equal(!!await page.$('.guided-review-notice'),!!(reviewMode&&c.referencePhoto&&!c.photo));
+        if(visiblePhoto(c)) {
+          await page.waitForFunction(src=>{const img=document.querySelector('.guided-photo img');return img?.getAttribute('src')===src&&img.naturalWidth>0;},{timeout:8000},visiblePhoto(c).src);
         }else{
           assert.equal(await page.$('.guided-photo img'),null);
           assert.ok(await page.$('.guided-no-photo'));
@@ -68,10 +73,10 @@ try{
     await page.select('.guided-select select',String(s.cards.length-1));
     await page.waitForFunction(name=>document.querySelector('.guided-copy h3')?.textContent===name,{},s.cards.at(-1).title);
     assert.equal(await page.$eval('.guided-next',b=>b.disabled),true);
-    if(id==='g3-station-1'||id==='g1-station-4'){
+    if(width!==1366){
       await page.select('.guided-select select','0');
-      if(s.cards[0].photo)await page.waitForFunction(()=>document.querySelector('.guided-photo img')?.naturalWidth>0,{timeout:8000});
-      await page.screenshot({path:`guided-evidence/${id}-${width}.png`});
+      if(visiblePhoto(s.cards[0]))await page.waitForFunction(()=>document.querySelector('.guided-photo img')?.naturalWidth>0,{timeout:8000});
+      await page.screenshot({path:`guided-evidence/${reviewMode?'preview':'release'}-${id}-${width}.png`});
     }
     await page.click('.guided-close');
     await page.waitForSelector('dialog',{hidden:true});

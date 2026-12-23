@@ -6,10 +6,15 @@ import {audioService} from '../../services/AudioService';
 import catalog from './guidedDiscoveryData.json';
 import './GuidedDiscovery.css';
 
-export type GuidePhoto = {src:string; caption:string; author:string; license:string; licenseUrl:string; sourceUrl:string;changes:string;review:string;sha256:string};
-export type GuideCard = {id:string;title:string;lead:string;prompt:string;photo:GuidePhoto|null;sourceUrl:string|null;sourceNote:string};
+export type GuidePhoto = {src:string; caption:string; author:string; license:string; licenseUrl:string|null; sourceUrl:string|null;changes:string;review:string;sha256:string};
+export type GuideCard = {id:string;title:string;lead:string;prompt:string;photo:GuidePhoto|null;referencePhoto?:GuidePhoto|null;sourceUrl:string|null;sourceNote:string};
 export type GuideStation = {title:string;grade:number;cards:GuideCard[]};
 export const guidedCatalog: Record<string,GuideStation> = catalog;
+// Review images exist in the legacy app but have not passed reuse-rights review.
+// Default production builds must never opt into this internal QA mode.
+const referenceMode=import.meta.env.VITE_GUIDED_REVIEW_IMAGES==='1';
+const visiblePhoto=(card:GuideCard)=>card.photo||(referenceMode?card.referencePhoto:null)||null;
+const firstPhotoIndex=(cards:GuideCard[])=>Math.max(0,cards.some(c=>c.photo)?cards.findIndex(c=>c.photo):cards.findIndex(c=>visiblePhoto(c)));
 
 export function GuidedDiscovery({id}:{id:string}) {
   const [open,setOpen]=useState(false);
@@ -25,7 +30,7 @@ export function GuidedDiscovery({id}:{id:string}) {
 export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
   const station=guidedCatalog[id];
   const cards=station.cards;
-  const [index,setIndex]=useState(()=>Math.max(0,cards.findIndex(c=>c.photo)));
+  const [index,setIndex]=useState(()=>firstPhotoIndex(cards));
   const [zoom,setZoom]=useState(false);
   const dialog=useRef<HTMLDialogElement>(null);
   const firstButton=useRef<HTMLButtonElement>(null);
@@ -34,10 +39,11 @@ export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
   const zoomWasOpen=useRef(false);
   const body=useRef<HTMLDivElement>(null);
   const card=cards[index];
-  const photo=card.photo;
+  const photo=visiblePhoto(card);
+  const reviewOnly=!!photo&&!card.photo;
   const choose=(i:number)=>{
     const next=Math.max(0,Math.min(cards.length-1,i));
-    if(next!==index){setIndex(next); if(!cards[next].photo)setZoom(false);}
+    if(next!==index){setIndex(next); if(!visiblePhoto(cards[next]))setZoom(false);}
     body.current?.scrollTo({top:0,behavior:'auto'});
   };
   const dismiss=()=>{if(zoom)setZoom(false);else close();};
@@ -78,7 +84,7 @@ export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
       {zoom&&<button ref={exitZoomButton} type="button" className="guided-control" onClick={()=>setZoom(false)}><Minimize2 size={18}/> Thu nhỏ</button>}
       <label className="guided-select">Chọn nội dung
         <select value={index} onChange={e=>choose(Number(e.target.value))} aria-label="Chọn nội dung khám phá thêm">
-          {cards.map((item,k)=><option value={k} key={item.id}>{item.title}{!item.photo?' (chưa có ảnh)':''}</option>)}
+          {cards.map((item,k)=><option value={k} key={item.id}>{item.title}{!visiblePhoto(item)?' (chưa có ảnh)':''}</option>)}
         </select>
       </label>
     </div>
@@ -90,13 +96,14 @@ export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
         </button>
         <figcaption>
           <span>{photo.caption}</span>
-          <span className="guided-credit">{photo.author} · <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">Ảnh gốc</a> · <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">{photo.license}</a> · <span title={photo.changes}>Bản ảnh tối ưu cho học liệu</span></span>
+          {reviewOnly&&<span className="guided-review-notice">Ảnh tư liệu — đang xác nhận quyền sử dụng</span>}
+          <span className="guided-credit">{photo.author}{photo.sourceUrl&&<> · <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">{reviewOnly?'Nguồn tư liệu':'Ảnh gốc'}</a></>}{photo.licenseUrl&&<> · <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">{photo.license}</a> · <span title={photo.changes}>Bản ảnh tối ưu cho học liệu</span></>}</span>
         </figcaption>
       </figure>:null}
       {!zoom&&<article className={'guided-copy'+(!photo?' guided-copy-wide':'')} aria-live="polite" aria-atomic="true">
         <h3>{card.title}</h3>
         <p className="guided-lead">{card.lead}</p>
-        <div className="guided-prompt"><strong>Cùng khám phá</strong><p>{card.prompt}</p></div>
+        <div className="guided-prompt"><strong>Câu hỏi gợi mở</strong><p>{card.prompt}</p></div>
         {!photo&&<p className="guided-no-photo"><ImageOff size={19} aria-hidden="true"/> Chưa có ảnh riêng đủ hồ sơ sử dụng.</p>}
         {card.sourceUrl&&<a className="guided-source" href={card.sourceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">Nguồn tìm hiểu ↗</a>}
       </article>}

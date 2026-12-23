@@ -39,3 +39,28 @@ test('Real stage uses one compact discovery trigger, no voice controls or studen
  assert.equal((ui.match(/<dialog /g)||[]).length,1);
  assert.ok(ui.includes('Chưa có ảnh riêng đủ hồ sơ sử dụng'));
 });
+test('Review-only references remain separate; complete 25-station teaching preview',()=>{
+ const report=JSON.parse(readFileSync('content-review/guided-discovery-inventory.json','utf8'));
+ let refs=0,open=0;
+ for(const c of all){
+   if(c.photo)open++;
+   if(!c.referencePhoto)continue;
+   refs++; const p=c.referencePhoto;
+   assert.equal(c.photo,null);
+   assert.equal(p.licenseUrl,null);
+   assert.ok(p.review.includes('Chưa xác nhận')&&p.license.includes('Chưa xác nhận'));
+   assert.ok(p.src.startsWith('/learning/')||p.src.startsWith('/images/real-photos/'));
+   assert.ok(!p.src.startsWith('/learning/discovery/guided/'));
+   const rel=p.src.slice(1);
+   const file=existsSync(join('public',rel))?join('public',rel):join(process.env.GUIDED_BASE_PUBLIC||'public',rel);
+   assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'),p.sha256);
+ }
+ assert.equal(open,report.cardsWithPhoto);assert.equal(refs,report.reviewOnlyCards);
+ assert.equal(open+refs,report.cardsWithAnyPreviewPhoto);
+ assert.ok(Object.values(data).every(s=>s.cards.some(c=>c.photo||c.referencePhoto)));
+ assert.equal(report.stationsWithAnyPreviewPhoto,25);
+ const ui=readFileSync('src/components/station/GuidedDiscovery.tsx','utf8');
+ assert.ok(ui.includes("import.meta.env.VITE_GUIDED_REVIEW_IMAGES==='1'"));
+ assert.ok(ui.includes('referenceMode?card.referencePhoto:null'));
+ assert.ok(ui.includes('Ảnh tư liệu — đang xác nhận quyền sử dụng'));
+});

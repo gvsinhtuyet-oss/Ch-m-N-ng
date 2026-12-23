@@ -16,3 +16,12 @@ Nền: commit Production 6caeab5eeb0b14e2f87521e5b422bc2263be77d9. Không phát 
 ## Kiểm thử
 - Ba kiểm thử Node về 25 mã trạm, tính đầy đủ, SHA-256 ảnh, dữ liệu nguồn và tích hợp đã chạy đạt với ảnh của bản nền đối chiếu Git blob.
 - Không thể chạy Chromium cục bộ: môi trường thiếu binary. Workflow mới thực hiện lint/build/kiểm tra trình duyệt trên nhánh thử nghiệm, không triển khai website; cần nghiệm thu trên trình duyệt máy chiếu/điện thoại thật và xác nhận ghi nhận đủ nguồn trước công bố.
+
+## Bổ sung đợt 3 — ảnh rõ và khai thác tiết dạy
+
+Các số liệu ở phần trên là mốc lần đầu. Số liệu mới nhất: 25 trạm, 159 mục; 67 mục có ảnh với hồ sơ quyền sử dụng (23 trạm), 44 mục tham chiếu ảnh đã có trong ứng dụng nhưng chưa xác nhận quyền tái sử dụng, 111 mục có ảnh trong bản nghiệm thu nội bộ (25/25 trạm), 48 mục còn thiếu cả ảnh tham chiếu. 10 ảnh mới/thay bản rõ hơn lấy từ Wikimedia Commons, đối chiếu trực quan với ảnh gốc và hồ sơ ghi công. Không làm ảnh giả hay gán ảnh từ địa danh khác cho địa danh thật. Kéo co minh họa trò chơi chung, có ghi rõ không chụp tại Đà Nẵng; kênh Thoại Hà là tư liệu An Giang liên hệ nhân vật lịch sử. Chỉ có 8/10 ảnh làm tăng số mục có ảnh; 2 ảnh thay bản cũ.
+
+- Cấu hình mặc định không hiện các ảnh đang rà soát quyền. Để nghiệm thu nội bộ: đặt `VITE_GUIDED_REVIEW_IMAGES=1` khi build thử hoặc `GUIDED_REVIEW_IMAGES=1` khi chạy QA trình duyệt. Không bật cờ này trong phát hành. Chỉ tham chiếu lại tệp cũ đã có trên nhánh (đối chiếu Git blob), không sao chép 44 ảnh tư liệu sang bộ ảnh mới.
+- Lời dẫn và câu hỏi gợi mở trọng tâm cho từng trạm, xem `guided-teaching-guide-2026-12-23.md` (25 nội dung gợi ý), số liệu và nguồn mới chi tiết trong `guided-discovery-phase3-2026-12-23.json`.
+- Dữ liệu chạy thực tế `guidedDiscoveryData.json` đã được chỉnh tay sau bước sinh bản đầu; không chạy lại script sinh bản cũ rồi ghi đè.
+- Không thay đổi Firebase, API, kết quả học tập, hộ chiếu hoặc phần chính của tiết học. Bản thử nghiệm không đồng nghĩa phát hành chính thức.

@@ -1,0 +1,1314 @@
+{
+  "reviewedOn": "2026-12-23",
+  "scope": "Ảnh mở mới tải bản gốc, kiểm tra trực quan; ảnh tư liệu tham chiếu đúng tệp cũ trên nhánh, chưa xác nhận quyền, chỉ cấu hình nghiệm thu.",
+  "openPhotos": [
+    {
+      "key": "tan-ky-hd",
+      "title": "Nhà cổ Tấn Ký",
+      "filename": "DSC1054 -Vecchia casa di Tan Ky.jpg",
+      "caption": "Không gian bên trong nhà cổ Tấn Ký ở Hội An.",
+      "description": "Italiano: Vecchia casa di Tan Ky ad Hoi An",
+      "author": "YukioSanjo",
+      "date": "31 July 2025, 09:46:31",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADSC1054_-Vecchia_casa_di_Tan_Ky.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/DSC1054_-Vecchia_casa_di_Tan_Ky.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        3264,
+        4928
+      ],
+      "webpPixels": [
+        1272,
+        1920
+      ],
+      "bytes": 303150,
+      "src": "/learning/discovery/guided/tan-ky-hd.webp",
+      "sha256": "a060f9827abaa334abf5158cb5d3def055360131c221da665a189d6a661b1ce8",
+      "action": "new",
+      "changedCards": 1
+    },
+    {
+      "key": "chien-dan-hd",
+      "title": "Tháp Chiên Đàn",
+      "filename": "Tháp Chiên Đàn, Quảng Nam.JPG",
+      "caption": "Tháp Chăm Chiên Đàn.",
+      "description": "English: Cham tower Chien Dan in Quang Nam Province, Vietnam",
+      "author": "Nguyễn Đông Sơn at Vietnamese Wikipedia",
+      "date": "11 June 2010 (original upload date)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A1p_Chi%C3%AAn_%C4%90%C3%A0n%2C_Qu%E1%BA%A3ng_Nam.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Th%C3%A1p_Chi%C3%AAn_%C4%90%C3%A0n%2C_Qu%E1%BA%A3ng_Nam.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        3264,
+        2448
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 350590,
+      "src": "/learning/discovery/guided/chien-dan-hd.webp",
+      "sha256": "a65e02ff96c1998f37d34f6784316aaa84c957b95c73e2fe0e642ce44d2f36ca",
+      "action": "new",
+      "changedCards": 1
+    },
+    {
+      "key": "khuong-my-hd",
+      "title": "Tháp Khương Mỹ",
+      "filename": "Tháp Khương Mỹ, Quảng Nam.JPG",
+      "caption": "Tháp Chăm Khương Mỹ.",
+      "description": "English: Cham tower Khuong My in Quang Nam Province, Vietnam Tiếng Việt: Tháp Khương Mỹ, Quảng Nam 한국어: 꽝남성 크엉미 탑",
+      "author": "Original uploader was Nguyễn Đông Sơn at vi.wikipedia",
+      "date": "11 June 2010 (original upload date)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A1p_Kh%C6%B0%C6%A1ng_M%E1%BB%B9%2C_Qu%E1%BA%A3ng_Nam.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Th%C3%A1p_Kh%C6%B0%C6%A1ng_M%E1%BB%B9%2C_Qu%E1%BA%A3ng_Nam.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        3264,
+        2448
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 481168,
+      "src": "/learning/discovery/guided/khuong-my-hd.webp",
+      "sha256": "da143c7a937ab60f7fdf7957db94187b3dc64298a44683700898accff1fb2d8d",
+      "action": "new",
+      "changedCards": 1
+    },
+    {
+      "key": "bang-an-hd",
+      "title": "Tháp Bằng An",
+      "filename": "Tháp Bằng An, Điện Bàn, Quảng Nam.JPG",
+      "caption": "Tháp Chăm Bằng An.",
+      "description": "English: Tháp Bằng An (Bang An Tower) in Dien Ban district, Quang Nam province, Vietnam",
+      "author": "Dongson*vmvn at Vietnamese Wikipedia",
+      "date": "18 April 2010 (original upload date)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATh%C3%A1p_B%E1%BA%B1ng_An%2C_%C4%90i%E1%BB%87n_B%C3%A0n%2C_Qu%E1%BA%A3ng_Nam.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Th%C3%A1p_B%E1%BA%B1ng_An%2C_%C4%90i%E1%BB%87n_B%C3%A0n%2C_Qu%E1%BA%A3ng_Nam.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        2448,
+        3264
+      ],
+      "webpPixels": [
+        1440,
+        1920
+      ],
+      "bytes": 599406,
+      "src": "/learning/discovery/guided/bang-an-hd.webp",
+      "sha256": "2cd8edc52f4876676550abdd0755aa6a8f33575581326f617f4c15ef969c5678",
+      "action": "new",
+      "changedCards": 1
+    },
+    {
+      "key": "kenh-thoai-ha-hd",
+      "title": "Kênh Thoại Hà",
+      "filename": "Kênh Thoại Hà ở Vọng Đông.jpg",
+      "caption": "Kênh Thoại Hà ở Vọng Đông, An Giang, ảnh năm 2013; liên hệ công lao Nguyễn Văn Thoại.",
+      "description": "Tiếng Việt: Kênh Thoại Hà, đoạn chảy qua xã Vọng Đông, thuộc huyện Thoại Sơn, An Giang, Việt Nam.",
+      "author": "Bùi Thụy Đào Nguyên",
+      "date": "29 November 2013, 12:15:44",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AK%C3%AAnh_Tho%E1%BA%A1i_H%C3%A0_%E1%BB%9F_V%E1%BB%8Dng_%C4%90%C3%B4ng.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/K%C3%AAnh_Tho%E1%BA%A1i_H%C3%A0_%E1%BB%9F_V%E1%BB%8Dng_%C4%90%C3%B4ng.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        4560,
+        3000
+      ],
+      "webpPixels": [
+        1920,
+        1263
+      ],
+      "bytes": 147334,
+      "src": "/learning/discovery/guided/kenh-thoai-ha-hd.webp",
+      "sha256": "13e57e990ccb2aefd9513cc482328f152f99a2a15a3d5de6acb7b622e330c621",
+      "action": "new",
+      "changedCards": 1
+    },
+    {
+      "key": "cao-lau-hd",
+      "title": "Cao lầu Hội An",
+      "filename": "Cao Lau Hoi An.JPG",
+      "caption": "Một tô cao lầu Hội An.",
+      "description": "English: A bowl of cao lầu, a traditional dish of Hoi An.",
+      "author": "Dragfyre",
+      "date": "25 April 2009",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACao_Lau_Hoi_An.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cao_Lau_Hoi_An.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        3072,
+        2304
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 217414,
+      "src": "/learning/discovery/guided/cao-lau-hd.webp",
+      "sha256": "74183617408058d50af67be775c8cb59df27dfb8eb9bb72597fd6a0e7d2dc52a",
+      "action": "new",
+      "changedCards": 1
+    },
+    {
+      "key": "kim-bong-hd",
+      "title": "Làng mộc Kim Bồng",
+      "filename": "Wood Carver Kim Bong.JPG",
+      "caption": "Người thợ mộc ở làng Kim Bồng.",
+      "description": "English: A woodworker (possibly Huynh Suong, son of master carver Huynh Ri) carves designs into a wooden pot, which he holds between his feet. Kim Bong village, Hoi An, Vietnam.",
+      "author": "Dragfyre",
+      "date": "8 March 2010",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWood_Carver_Kim_Bong.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Wood_Carver_Kim_Bong.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        2048,
+        1536
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 358414,
+      "src": "/learning/discovery/guided/kim-bong-hd.webp",
+      "sha256": "6286b46c6b500e52d8643e8ac49069e2a352f05b14fb6e46eea3a1972c3b71ae",
+      "action": "new",
+      "changedCards": 1
+    },
+    {
+      "key": "chua-cau-2024-hd",
+      "title": "Chùa Cầu",
+      "filename": "2024 Hội An - Japanese Covered Bridge (Chùa Cầu) after renovation - img 03.jpg",
+      "caption": "Chùa Cầu Hội An sau trùng tu, ngày 1/8/2024.",
+      "description": "English: Japanese covered bridge \"Chua Cau\" after a major renovation in 2024",
+      "author": "Chainwit.",
+      "date": "1 August 2024, 17:37:39",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_%28Ch%C3%B9a_C%E1%BA%A7u%29_after_renovation_-_img_03.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_%28Ch%C3%B9a_C%E1%BA%A7u%29_after_renovation_-_img_03.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "originalPixels": [
+        4032,
+        3024
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 585638,
+      "src": "/learning/discovery/guided/chua-cau-2024-hd.webp",
+      "sha256": "c95eabe097a88ebed6b354ee1f11eea63dc5337ee4f6291617480b63f653ffd7",
+      "action": "upgrade",
+      "changedCards": 1
+    },
+    {
+      "key": "non-nuoc-hd",
+      "title": "Non Nước",
+      "filename": "Palm trees beach Da Nang.jpg",
+      "caption": "Hàng dừa ven bãi biển Non Nước, ảnh 24/4/2009.",
+      "description": "English: Palm trees along Non Nuoc beach in Da Nang.",
+      "author": "Dragfyre",
+      "date": "24 April 2009",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APalm_trees_beach_Da_Nang.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Palm_trees_beach_Da_Nang.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalPixels": [
+        3072,
+        2304
+      ],
+      "webpPixels": [
+        1920,
+        1440
+      ],
+      "bytes": 265696,
+      "src": "/learning/discovery/guided/non-nuoc-hd.webp",
+      "sha256": "7cfc7b44c0e731cdaa911b5b78e50557e2793458d6022ff40be571da984baf07",
+      "action": "upgrade",
+      "changedCards": 2
+    },
+    {
+      "key": "keo-co-hd",
+      "title": "Kéo co",
+      "filename": "Kéo co Nam.jpg",
+      "caption": "Minh họa trò kéo co tại lễ hội Kẻ Rị – Kẻ Chè năm 2017 (không phải ảnh Đà Nẵng).",
+      "description": "Tiếng Việt: Kéo co Nam tại Lễ hội Kẻ Rị - Kẻ Chè năm 2017",
+      "author": "Nguyenxuanvan",
+      "date": "8 March 2017",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AK%C3%A9o_co_Nam.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/K%C3%A9o_co_Nam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalPixels": [
+        4272,
+        2848
+      ],
+      "webpPixels": [
+        1920,
+        1280
+      ],
+      "bytes": 447896,
+      "src": "/learning/discovery/guided/keo-co-hd.webp",
+      "sha256": "085cf7a24bda9f957e234d15248b6e817461f4e320f1c400ba35ae7095e05549",
+      "action": "new",
+      "changedCards": 1
+    }
+  ],
+  "reviewOnlyReferences": [
+    {
+      "title": "Bánh tráng Túy Loan",
+      "src": "/learning/discovery/3-src4_image3.webp",
+      "caption": "Làng nghề bánh tráng Túy Loan · Hình 5.3 · GDĐP Đà Nẵng lớp 3",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "4b45a0b3e6d3ad087ecfc0d70f737858ae1c8913aa06801e77856428402af06a",
+      "dimensions": [
+        876,
+        618
+      ],
+      "gitBlob": "a73c3fbf773a181b98716b8ec42110e156e423d9",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Cơm gà Hội An",
+      "src": "/learning/discovery/1-image148.webp",
+      "caption": "Cơm gà trong tài liệu GDĐP; không xác định nơi chụp.",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "ec4cc5f5c35c72ca9bc10a158c2086607fa126f4d856d12cee520103e3502564",
+      "dimensions": [
+        828,
+        635
+      ],
+      "gitBlob": "3b7b60336388e79d99b19e42e719690523ba6b51",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Bánh đập",
+      "src": "/learning/discovery/1-image147.webp",
+      "caption": "Bánh đập · GDĐP Đà Nẵng lớp 1",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "fd44081c6af204e106600255cb4101cee27801923933d362ab79dd803e7fe557",
+      "dimensions": [
+        829,
+        582
+      ],
+      "gitBlob": "22c9c77084391a9a09429b8f416c9d75e7e6857d",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Bắc Mỹ An",
+      "src": "/learning/discovery/3-src2_image2.webp",
+      "caption": "Bãi biển Bắc Mỹ An · Hình 3.2 · GDĐP Đà Nẵng lớp 3",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "8a20307ba05b0d6fab0bb3095f6b3e47fe35553455e210a1661a03d36953e544",
+      "dimensions": [
+        880,
+        516
+      ],
+      "gitBlob": "19595395f656827a6235130b20cdd6a955dc55d8",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Nhảy bao bố",
+      "src": "/learning/discovery/1-image61.webp",
+      "caption": "Nhảy bao bố · GDĐP Đà Nẵng lớp 1",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "ee5bdeb67538b81688c6dc6df93693e496af185326031c205676df5bb0458ead",
+      "dimensions": [
+        773,
+        680
+      ],
+      "gitBlob": "806a16db55fd30471cb4d5d2182a9df3a796569b",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Cầu ngư",
+      "src": "/learning/discovery/2-src2_image3.webp",
+      "caption": "Lễ hội Cầu ngư · Hình 1 · GDĐP Đà Nẵng lớp 2",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "6ea065d0ac448c89cc8e0acdda244bc5832f08a839052613a99e8ed8416ddae2",
+      "dimensions": [
+        880,
+        587
+      ],
+      "gitBlob": "3dc779b568961bb41800ddd2fe0f3cbd35c030e2",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Mục Đồng",
+      "src": "/learning/discovery/2-src2_image10.webp",
+      "caption": "Lễ hội Mục Đồng · Hình 3 · GDĐP Đà Nẵng lớp 2",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "2f8eff8e61e830d8169814e2210231e8798406f155746047b729a23b96513e0e",
+      "dimensions": [
+        861,
+        680
+      ],
+      "gitBlob": "3a81d43bcdafe2f758c65bba348154898ffc1c9a",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Cầu Bông",
+      "src": "/learning/discovery/2-src2_image12.webp",
+      "caption": "Lễ hội Cầu bông · Hình 5 · GDĐP Đà Nẵng lớp 2",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "9d1bb6ec5440445a6cdc004788d5469ffc9474c83d1065c8d068aa26a20e2a68",
+      "dimensions": [
+        879,
+        627
+      ],
+      "gitBlob": "733ac55b01b51392b05bf98b67f27f8e2a777499",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Mừng lúa mới",
+      "src": "/learning/discovery/2-src2_image9.webp",
+      "caption": "Lễ hội Mừng lúa mới · Hình 4 · GDĐP Đà Nẵng lớp 2",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "04376a81c628342454fd45f87ea28f9474f925a36e46047aff050f2d54e70e32",
+      "dimensions": [
+        876,
+        618
+      ],
+      "gitBlob": "6a6f273b88ebf367fd2100147b2a05029c1fba68",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Lễ hội đình làng Túy Loan",
+      "src": "/learning/discovery/2-src2_image11.webp",
+      "caption": "Đình làng Túy Loan trong ngày hội · Hình 2 · GDĐP Đà Nẵng lớp 2",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "591e1dc32da3afa72e21bf8928f6bf4e61a2bcd52adb75c208eeca7c425514e3",
+      "dimensions": [
+        876,
+        672
+      ],
+      "gitBlob": "8ebfe857a24ab4c39d73fc419f705ad542ac5e75",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Suối Tiên",
+      "src": "/images/real-photos/suoi-tien-official-1.webp",
+      "caption": "Suối Tiên, Quế Sơn: cảnh dòng suối giữa rừng",
+      "author": "Trung tâm Thông tin du lịch – Cục Du lịch Quốc gia Việt Nam",
+      "sourceUrl": "https://vietnamtourism.vn/index.php/tourism/items/1056/5",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "6384008438e0118d1c61e51e35f0b2b84d62cedb02ee6e78fbef1825faae81e6",
+      "dimensions": [
+        1000,
+        667
+      ],
+      "gitBlob": "b11f96432c490d6cd368336817c55c8ad3a79fff",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Suối Lương",
+      "src": "/learning/discovery/1-image100.webp",
+      "caption": "Suối Lương, phường Hải Vân · GDĐP Đà Nẵng lớp 1",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "73ea177a9a2499dd345e0d62d8c17d09f13b0e95a537d8dd78f5df342c9bf7d1",
+      "dimensions": [
+        656,
+        500
+      ],
+      "gitBlob": "354d6d92eb33039754f44a408a1f9446978591dc",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Suối Mơ – Hà Nha",
+      "src": "/learning/discovery/1-image93.webp",
+      "caption": "Suối Mơ, xã Hà Nha · GDĐP Đà Nẵng lớp 1",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "985bedfdf5ff637d6c76cd19e0ca016c3c6c01d964fc9b58f43887095f2b480e",
+      "dimensions": [
+        880,
+        680
+      ],
+      "gitBlob": "5df775ba2192bb2f1c360c9c0be889f56d4da5d0",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Suối Mơ – Bà Nà",
+      "src": "/learning/discovery/1-image101.webp",
+      "caption": "Suối Mơ, xã Bà Nà · GDĐP Đà Nẵng lớp 1",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "3d6f920e45af193496a78d5756da037604f129caf6c0f8cd5ee1d2f48c557415",
+      "dimensions": [
+        880,
+        525
+      ],
+      "gitBlob": "f8b49579be226898418d34917983b30ff93992d8",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Thác Ồ Ồ",
+      "src": "/learning/discovery/1-image96.webp",
+      "caption": "Thác Ồ Ồ, xã Sơn Cẩm Hà · GDĐP Đà Nẵng lớp 1",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "400301b97a9197a6f7edab03ce43a0f1dded05fcda8e168dbdbf8d5d644008bf",
+      "dimensions": [
+        880,
+        674
+      ],
+      "gitBlob": "2e9892370fa8e5b82c6e4abce45987f8bd1db039",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Thác Grăng",
+      "src": "/learning/discovery/1-image110.webp",
+      "caption": "Thác Grăng, xã Bến Giằng · GDĐP Đà Nẵng lớp 1",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "3b03f137e3d047f8688b27e6ad991c750060668a7315ef55fbffa5ed54fe3933",
+      "dimensions": [
+        880,
+        587
+      ],
+      "gitBlob": "97ad3794116840b3c7f6c7fe50aa8b478b91e796",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Hố Giang Thơm",
+      "src": "/learning/discovery/1-image97.webp",
+      "caption": "Thác ở Hố Giang Thơm, xã Tam Mỹ · GDĐP Đà Nẵng lớp 1",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "60d429e82bea0d67e1d2bbf0729ee1310a22d2a27f51ff890f08ae33c60adb29",
+      "dimensions": [
+        880,
+        678
+      ],
+      "gitBlob": "4b11e7461f1f0466239009c60e5bd80c543ec330",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Địa đạo Kỳ Anh",
+      "src": "/images/real-photos/ky-anh-loi-vao.webp",
+      "caption": "Ảnh tư liệu khu di tích địa đạo Kỳ Anh.",
+      "author": "Nguyễn Cường / SGGP",
+      "sourceUrl": "https://www.sggp.org.vn/doc-dao-phao-dai-trong-cat-hon-32km-post805662.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "31d2af57b7ea4729a52a55d1c091191f4e35776509f98596da9c9506ff70212c",
+      "dimensions": [
+        1000,
+        750
+      ],
+      "gitBlob": "1acbe5bc0ac3fe96a606d6fc42245c1ded06030c",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Đình Thạch Tân",
+      "src": "/images/real-photos/ky-anh-dinh.webp",
+      "caption": "Đình Thạch Tân",
+      "author": "Nguyễn Cường / SGGP",
+      "sourceUrl": "https://www.sggp.org.vn/doc-dao-phao-dai-trong-cat-hon-32km-post805662.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "6cf7b6e5b2eacb7ded91853bb2a02b17ce02d0e4d7662dc5208bc2b0ec7280e2",
+      "dimensions": [
+        1000,
+        562
+      ],
+      "gitBlob": "02d79f7dd32d9769dc1c820982e489c9d05f6387",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Mẹ Nhu",
+      "src": "/images/real-photos/me-nhu-tuong.webp",
+      "caption": "Tượng đài Mẹ Dũng sĩ Thanh Khê; không phải chân dung.",
+      "author": "Thục Nhân / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/uy-nghiem-tuong-dai-me-dung-si-thanh-khe-3196042.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "9dd128aa692aa51d99fe1b8d17ef8995ce87d782be43fb12ff57a84190684855",
+      "dimensions": [
+        980,
+        657
+      ],
+      "gitBlob": "96c90101311ab477d775eaf82e5858e05bce9044",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Khu lưu niệm Mẹ Nhu",
+      "src": "/images/real-photos/me-nhu-luu-niem.webp",
+      "caption": "Khu lưu niệm nhà Mẹ Nhu và 7 dũng sĩ",
+      "author": "Thục Nhân / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/uy-nghiem-tuong-dai-me-dung-si-thanh-khe-3196042.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "f2ed60bf05aa0b2dd209bc441e055f98b560491c9ff4c1f8883386cdbb748d55",
+      "dimensions": [
+        980,
+        735
+      ],
+      "gitBlob": "0f02ccfe40c154f4204545c057f6ce25bf72dbf5",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Nguyễn Văn Thoại",
+      "src": "/learning/grade2/media/g2s3-thoai.webp",
+      "caption": "Tượng danh tướng Nguyễn Văn Thoại",
+      "author": "Tư liệu GDĐP do giáo viên cung cấp",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "a6b851cf2c8613d3a681c223a079777704ebcf9ce911d826f991d40d025f5b1e",
+      "dimensions": [
+        977,
+        1156
+      ],
+      "gitBlob": "f4a06a3899770ce40e90344e6ef1dfc6980c81aa",
+      "document": "LỚP 2-CHỦ ĐỀ 1-NHÀ THỜ NVT-GDĐP TPĐN.docx",
+      "credit": "Nguồn: Tài liệu GDĐP lớp 2 do giáo viên cung cấp, hình 2.1. Ảnh tư liệu trong tài liệu gốc.",
+      "changedCards": 1
+    },
+    {
+      "title": "Nhà lưu niệm",
+      "src": "/learning/grade2/media/g2s3-luu-niem.webp",
+      "caption": "Nhà lưu niệm Huỳnh Thúc Kháng",
+      "author": "Tư liệu GDĐP do giáo viên cung cấp",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "c5bb9387e5c5d52480aacf9d7e88e64291c6d766fb33934d9da73a5075c8f0fb",
+      "dimensions": [
+        888,
+        722
+      ],
+      "gitBlob": "72719b89ab7be9aac76a3fe3c8b709011c92b106",
+      "document": "LỚP 2-CHỦ ĐỀ 1-NHÀ THỜ NVT-GDĐP TPĐN.docx",
+      "credit": "Nguồn: Tài liệu GDĐP lớp 2 do giáo viên cung cấp, hình 2.9. Ảnh tư liệu trong tài liệu gốc.",
+      "changedCards": 1
+    },
+    {
+      "title": "Cẩm Nê",
+      "src": "/learning/grade2/media/g2s1-lang-chieu.webp",
+      "caption": "Cổng làng Cẩm Nê",
+      "author": "Tư liệu GDĐP do giáo viên cung cấp",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "d51d0dd91c24e9dfa4296c59b48690040e9ba301394d2e39bfb243eac8fc8496",
+      "dimensions": [
+        893,
+        733
+      ],
+      "gitBlob": "46e4af55a06e796e102046dcfd0b0461084493db",
+      "document": "LỚP 2-CHỦ ĐỀ 5-CHIẾU CẨM NÊ-CHIẾU BÀN THẠCH- GDĐP TPĐN.docx",
+      "credit": "Nguồn: Tài liệu GDĐP lớp 2 do giáo viên cung cấp, hình 5.1. Ảnh tư liệu trong tài liệu gốc.",
+      "changedCards": 1
+    },
+    {
+      "title": "Bàn Thạch",
+      "src": "/learning/discovery/2-src4_image9.webp",
+      "caption": "Chợ chiếu Bàn Thạch · Hình 5.3 · GDĐP Đà Nẵng lớp 2",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "9a49bbd1c8fd518b575e9a35ee091b44269da4592c177e827092d2869e0a4d07",
+      "dimensions": [
+        880,
+        544
+      ],
+      "gitBlob": "3f06f8321c853141c4bee049f59d9a23b6b95103",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Sợi cói và màu sắc",
+      "src": "/learning/grade2/media/g2s1-cac-buoc.webp",
+      "caption": "Chuẩn bị sợi cói màu để dệt chiếu",
+      "author": "Tư liệu GDĐP do giáo viên cung cấp",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "25db3e4be2d5dc426f26dd2a558a3893861a7b6deb363f79308e516448290d4c",
+      "dimensions": [
+        863,
+        552
+      ],
+      "gitBlob": "c4f620a4879c6de7468e95b612aa44765665860e",
+      "document": "LỚP 2-CHỦ ĐỀ 5-CHIẾU CẨM NÊ-CHIẾU BÀN THẠCH- GDĐP TPĐN.docx",
+      "credit": "Nguồn: Tài liệu GDĐP lớp 2 do giáo viên cung cấp, hình 5.9. Ảnh tư liệu trong tài liệu gốc.",
+      "changedCards": 1
+    },
+    {
+      "title": "Khung dệt chiếu",
+      "src": "/learning/grade2/media/g2s1-gian-det.webp",
+      "caption": "Người thợ và giàn dệt chiếu trong tài liệu",
+      "author": "Tư liệu GDĐP do giáo viên cung cấp",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "01995df3731184464101319f2c07457e3f61f6a88a7493eb6c311bd58258ba9d",
+      "dimensions": [
+        640,
+        376
+      ],
+      "gitBlob": "8b689ce2d724eb5f4ffff147d5697b6ba21471be",
+      "document": "LỚP 2-CHỦ ĐỀ 5-CHIẾU CẨM NÊ-CHIẾU BÀN THẠCH- GDĐP TPĐN.docx",
+      "credit": "Nguồn: Tài liệu GDĐP lớp 2 do giáo viên cung cấp, hình Thực hành. Ảnh tư liệu trong tài liệu gốc.",
+      "changedCards": 1
+    },
+    {
+      "title": "San hô Cù Lao Chàm",
+      "src": "/learning/grade2/media/g2s2-cu-lao.webp",
+      "caption": "San hô ở biển Cù Lao Chàm theo tài liệu",
+      "author": "Tư liệu GDĐP do giáo viên cung cấp",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "45bac6c7f92f65631fa23d9c82c115b13cc31c12b0ce622a21a5ce2137fe9518",
+      "dimensions": [
+        376,
+        246
+      ],
+      "gitBlob": "7c76cfb15bcbd725fc80fac9c1e3536b28e6d70e",
+      "document": "LỚP 2-CHỦ ĐỀ 4-CÙ LAO CHÀM - KHU BẢO TỒN THIÊN NHIÊN SƠN TRÀ-GDĐP TPĐN.docx",
+      "credit": "Nguồn: Tài liệu GDĐP lớp 2 do giáo viên cung cấp, hình 4.6. Ảnh tư liệu trong tài liệu gốc.",
+      "changedCards": 1
+    },
+    {
+      "title": "Cây nêu người Co",
+      "src": "/images/real-photos/co-cay-neu.webp",
+      "caption": "Nghệ thuật trang trí cây nêu của người Co ở Bắc Trà My",
+      "author": "Lê Trọng Khang / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/nghe-thuat-tao-hinh-tren-cot-le-cua-nguoi-co-3305716.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "de306c123ee9094b26c87f4623927f9e162eb8780b5422c906b432fb68440c05",
+      "dimensions": [
+        960,
+        1440
+      ],
+      "gitBlob": "876459a8cc61b7d22b02e810dfe485bab54d3e71",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Điệu múa Tung tung – da dá",
+      "src": "/learning/discovery/3-src1_image9.webp",
+      "caption": "Múa Tung tung – da dá · Hình 2.7 · GDĐP Đà Nẵng lớp 3",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "9a05afb291e0478408bea9778de199276cc2aaa7dd432de050141e495a6826fb",
+      "dimensions": [
+        880,
+        662
+      ],
+      "gitBlob": "a7da733cc17672913d5c035f31b4327c0b556fb1",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Cảng Tiên Sa",
+      "src": "/images/real-photos/tien-sa-9.webp",
+      "caption": "Hoạt động bốc dỡ container tại cảng Tiên Sa",
+      "author": "Cảng Đà Nẵng",
+      "sourceUrl": "https://danangport.com/cau-ben/",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "113431cbaab42083cddd3ec7b0521de159e1763cea255597c8360af134c416b0",
+      "dimensions": [
+        1440,
+        874
+      ],
+      "gitBlob": "615282595415efcd327765e7aa34a768a76bd578",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Nông nghiệp quê hương",
+      "src": "/images/real-photos/tra-que-rau.webp",
+      "caption": "Làng rau Trà Quế",
+      "author": "Cổng thông tin du lịch Đà Nẵng",
+      "sourceUrl": "https://danangfantasticity.com/en/lang-rau-tra-que",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "790dd4316a24b77cfcee1dfc3092367145b8bb458867382e40fda1055a99f3ef",
+      "dimensions": [
+        1024,
+        576
+      ],
+      "gitBlob": "83814bca416132147fb60d4c31e12040a5ea3165",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Cá cơm và muối",
+      "src": "/images/real-photos/nam-o-ca.webp",
+      "caption": "Cá cơm được rửa sạch bằng nước biển tại Nam Ô.",
+      "author": "Diệp Trần / VietTimes",
+      "sourceUrl": "https://viettimes.vn/anh-ngam-quy-trinh-che-bien-ca-com-thanh-nuoc-mam-nam-o-tru-danh-post164376.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "87c97c625d894e1d5ac7fc220557aa8a03f09d8a23c58d83eeb3e3b10125290f",
+      "dimensions": [
+        1440,
+        937
+      ],
+      "gitBlob": "b83f151e732db52052800779b00865f752e7e482",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Chum mắm và người thợ",
+      "src": "/images/real-photos/nam-o-dao.webp",
+      "caption": "Đảo mắm",
+      "author": "Diệp Trần / VietTimes",
+      "sourceUrl": "https://viettimes.vn/anh-ngam-quy-trinh-che-bien-ca-com-thanh-nuoc-mam-nam-o-tru-danh-post164376.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "da868635aa9047b8b1522c5e5f38bfd01fdaf53a4e988f9ed7c8625a59212754",
+      "dimensions": [
+        1440,
+        916
+      ],
+      "gitBlob": "cfd8edd0d896a7e871924ecbaa492e6c693b1a89",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Rừng Núi Chúa",
+      "src": "/images/real-photos/bana-nature-19.webp",
+      "caption": "Tán rừng Bà Nà nhìn từ tuyến cáp treo",
+      "author": "Cổng thông tin du lịch Đà Nẵng",
+      "sourceUrl": "https://danangfantasticity.com/ba-na-hills-khai-truong-tuyen-cap-treo-so-8-gia-tang-trai-nghiem-moi-cho-du-khach",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "a67f041444506d94af0b3324b0ae886bbd3f748cf40aef97d918445cc6a91833",
+      "dimensions": [
+        1440,
+        961
+      ],
+      "gitBlob": "92c71d03980c51824f76387586db248dc6b59dbe",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Ma nhai",
+      "src": "/images/real-photos/ma-nhai-2.webp",
+      "caption": "Văn khắc ma nhai Ngũ Hành Sơn",
+      "author": "Cổng thông tin du lịch Đà Nẵng",
+      "sourceUrl": "https://danangfantasticity.com/en/di-san-unesco-vi/bia-ma-nhai-tai-danh-thang-ngu-hanh-son",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "ff0b466abf31fb21c1ce4b6924a7ea260b938b0804d1d0aa1b6c18e779e96925",
+      "dimensions": [
+        349,
+        450
+      ],
+      "gitBlob": "d185dfb62bc4514d2e4d0b7433233fbc5673c2c5",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Đá mỹ nghệ Non Nước",
+      "src": "/images/real-photos/non-nuoc-1.webp",
+      "caption": "Sản phẩm đá mỹ nghệ Non Nước",
+      "author": "Cổng thông tin du lịch Đà Nẵng",
+      "sourceUrl": "https://danangfantasticity.com/en/lang-da-my-nghe-non-nuoc",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "b0d4369520191bfa69d1bf3e8bf0a0419df0ffbe777b39b89494d6d07c46558d",
+      "dimensions": [
+        512,
+        911
+      ],
+      "gitBlob": "3ec673a7d8d0a9386cd32e54c729dd6149a22b55",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Cây dâu và con tằm",
+      "src": "/images/real-photos/ma-chau-tam.webp",
+      "caption": "Tằm ăn lá dâu",
+      "author": "Thông Thiện – Hoàng Giáp / Báo ảnh Việt Nam – TTXVN",
+      "sourceUrl": "https://vietnam.vnanet.vn/english/english/english/tin-tuc/tam-tangs-silk-36803.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "70dbc2f344f99429e61132db45e0dd8e94d992f359d0d62989ccfb3bfa31b882",
+      "dimensions": [
+        650,
+        348
+      ],
+      "gitBlob": "7d90edace87adc8793271acb4138e37ba853a1e1",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Tơ và hoa văn",
+      "src": "/images/real-photos/ma-chau-lang.webp",
+      "caption": "Sợi tơ màu tại Mã Châu; chưa phải vải đã dệt hoa văn.",
+      "author": "Thông Thiện – Hoàng Giáp / Báo ảnh Việt Nam – TTXVN",
+      "sourceUrl": "https://vietnam.vnanet.vn/english/english/english/tin-tuc/tam-tangs-silk-36803.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "774378021818e300692b264830568c41e158710547b02927fa741bd271a4089e",
+      "dimensions": [
+        650,
+        433
+      ],
+      "gitBlob": "6a00e2b8f392cf5432562309c8fa3bd2d2794f57",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Vườn bảo tồn Trà Linh",
+      "src": "/images/real-photos/sam-vuon.webp",
+      "caption": "Khảo sát vườn sâm Ngọc Linh tại Trà Linh",
+      "author": "Trung tâm Phát triển Sâm Ngọc Linh và Dược liệu",
+      "sourceUrl": "https://samngoclinh.danang.gov.vn/bi-thu-thanh-uy-le-ngoc-quang-tham-khao-sat-vung-trong-sam-ngoc-linh-tai-xa-tra-linh-188.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "1d3fdd6d3444f6ff1b175b84ad17433a952c39302910ceb254ed797b8d23fd95",
+      "dimensions": [
+        1440,
+        972
+      ],
+      "gitBlob": "06ac448c7b44fe354b7780472b58dbce1c62a35d",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Người trồng sâm",
+      "src": "/images/real-photos/sam-uom.webp",
+      "caption": "Nhân viên Trạm Dược liệu Trà Linh gieo ươm hạt sâm",
+      "author": "Hoài An / Trung tâm Phát triển Sâm Ngọc Linh và Dược liệu",
+      "sourceUrl": "https://samngoclinh.danang.gov.vn/gieo-uom-cay-giong-sam-ngoc-linh-101.html",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "bde7ba7c219f2f0358e50f2baee799595b0f6c5f586a2930c1513f52d6acebd6",
+      "dimensions": [
+        1440,
+        960
+      ],
+      "gitBlob": "afe24cd4ad8e593fe0fdde9a1accb41387b28c94",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Vùng núi Ngọc Linh",
+      "src": "/learning/discovery/5-src4_image7.webp",
+      "caption": "Khối núi Ngọc Linh tại Trà Linh · Hình 1.5 · GDĐP Đà Nẵng lớp 5",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "93166311c0938e00827f0be4387cde9047e2cee28afddbe0d13a17343586074e",
+      "dimensions": [
+        731,
+        450
+      ],
+      "gitBlob": "27082236817a33706d14cbd6d226cbeef350196b",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Vùng núi và tán rừng",
+      "src": "/learning/discovery/5-src4_image7.webp",
+      "caption": "Khối núi Ngọc Linh tại Trà Linh · Hình 1.5 · GDĐP Đà Nẵng lớp 5",
+      "author": "Tư liệu GDĐP đã có trong app",
+      "sourceUrl": null,
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "93166311c0938e00827f0be4387cde9047e2cee28afddbe0d13a17343586074e",
+      "dimensions": [
+        731,
+        450
+      ],
+      "gitBlob": "27082236817a33706d14cbd6d226cbeef350196b",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    },
+    {
+      "title": "Giữ nghề đúc đồng",
+      "src": "/images/real-photos/phuoc-kieu-san-pham.webp",
+      "caption": "Thành phẩm đồng",
+      "author": "Lâm Quang Bình / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/channel/5433/202310/lang-duc-dong-phuoc-kieu-3958937/",
+      "license": "Chưa xác nhận quyền tái sử dụng",
+      "licenseUrl": null,
+      "changes": "Tham chiếu tệp sẵn có trong app; không sao chép thêm; chỉ bật trong kiểm thử nội bộ.",
+      "review": "Chưa xác nhận quyền tái sử dụng; không hiển thị ở cấu hình phát hành mặc định.",
+      "sha256": "bb46b6fc3110ab79b9ef02f74d5a549d3436c943a95f172f780682f7c670d272",
+      "dimensions": [
+        980,
+        680
+      ],
+      "gitBlob": "77b70835a4aa8c4dc91ec6eb94347dbf6c5b7b69",
+      "document": null,
+      "credit": null,
+      "changedCards": 1
+    }
+  ],
+  "counts": {
+    "stations": 25,
+    "cards": 159,
+    "cardsWithPhoto": 67,
+    "cardsWithoutPhoto": 92,
+    "reviewOnlyCards": 44,
+    "cardsWithAnyPreviewPhoto": 111,
+    "cardsWithoutAnyPreviewPhoto": 48,
+    "stationsWithPhoto": 23,
+    "stationsWithAnyPreviewPhoto": 25,
+    "uniquePhotoPaths": 58,
+    "newPhotoFiles": 27,
+    "sourceLinks": 58,
+    "stationBreakdown": {
+      "g1-station-1": {
+        "title": "Quê hương em",
+        "cards": 5,
+        "withPhoto": 3,
+        "withReviewPhoto": 0
+      },
+      "g1-station-4": {
+        "title": "Thành Điện Hải",
+        "cards": 5,
+        "withPhoto": 3,
+        "withReviewPhoto": 0
+      },
+      "g1-station-2": {
+        "title": "Trò chơi dân gian",
+        "cards": 5,
+        "withPhoto": 2,
+        "withReviewPhoto": 1
+      },
+      "g1-station-3": {
+        "title": "Những dòng suối ở thành phố Đà Nẵng",
+        "cards": 12,
+        "withPhoto": 3,
+        "withReviewPhoto": 7
+      },
+      "g1-station-5": {
+        "title": "Món ăn truyền thống",
+        "cards": 6,
+        "withPhoto": 3,
+        "withReviewPhoto": 3
+      },
+      "g2-station-4": {
+        "title": "Di sản văn hóa thế giới Hội An",
+        "cards": 6,
+        "withPhoto": 6,
+        "withReviewPhoto": 0
+      },
+      "g2-station-3": {
+        "title": "Nhà thờ Nguyễn Văn Thoại – Nhà lưu niệm Huỳnh Thúc Kháng",
+        "cards": 4,
+        "withPhoto": 2,
+        "withReviewPhoto": 2
+      },
+      "g2-station-5": {
+        "title": "Lễ hội truyền thống ở thành phố Đà Nẵng",
+        "cards": 7,
+        "withPhoto": 1,
+        "withReviewPhoto": 5
+      },
+      "g2-station-2": {
+        "title": "Cù Lao Chàm – Khu bảo tồn thiên nhiên Sơn Trà",
+        "cards": 6,
+        "withPhoto": 2,
+        "withReviewPhoto": 1
+      },
+      "g2-station-1": {
+        "title": "Chiếu Cẩm Nê – Chiếu Bàn Thạch",
+        "cards": 5,
+        "withPhoto": 0,
+        "withReviewPhoto": 4
+      },
+      "g3-station-2": {
+        "title": "Hoàng Diệu – Phan Châu Trinh",
+        "cards": 4,
+        "withPhoto": 4,
+        "withReviewPhoto": 0
+      },
+      "g3-station-3": {
+        "title": "Cộng đồng các dân tộc ở thành phố Đà Nẵng",
+        "cards": 5,
+        "withPhoto": 3,
+        "withReviewPhoto": 2
+      },
+      "g3-station-1": {
+        "title": "Bãi biển Mỹ Khê – Bãi biển Bàn Than",
+        "cards": 25,
+        "withPhoto": 7,
+        "withReviewPhoto": 1
+      },
+      "g3-station-4": {
+        "title": "Nước mắm Nam Ô",
+        "cards": 5,
+        "withPhoto": 1,
+        "withReviewPhoto": 2
+      },
+      "g3-station-5": {
+        "title": "Nghề đan thuyền thúng ở Sơn Trà",
+        "cards": 4,
+        "withPhoto": 2,
+        "withReviewPhoto": 0
+      },
+      "g4-station-1": {
+        "title": "Thiên nhiên và con người Đà Nẵng",
+        "cards": 6,
+        "withPhoto": 5,
+        "withReviewPhoto": 1
+      },
+      "g4-station-3": {
+        "title": "Tìm hiểu một số hoạt động kinh tế Đà Nẵng",
+        "cards": 6,
+        "withPhoto": 3,
+        "withReviewPhoto": 2
+      },
+      "g4-station-2": {
+        "title": "Khu đền tháp Mỹ Sơn – Bảo tàng Điêu khắc Chăm Đà Nẵng",
+        "cards": 6,
+        "withPhoto": 5,
+        "withReviewPhoto": 0
+      },
+      "g4-thu-bon-hon-kem": {
+        "title": "Sông Thu Bồn – Hòn Kẽm Đá Dừng",
+        "cards": 5,
+        "withPhoto": 3,
+        "withReviewPhoto": 0
+      },
+      "g4-station-4": {
+        "title": "Nghề đúc đồng ở Phước Kiều",
+        "cards": 5,
+        "withPhoto": 1,
+        "withReviewPhoto": 1
+      },
+      "g5-ky-anh-me-nhu": {
+        "title": "Địa đạo Kỳ Anh – Khu lưu niệm Mẹ Nhu và 07 Dũng sĩ Thanh Khê",
+        "cards": 4,
+        "withPhoto": 0,
+        "withReviewPhoto": 4
+      },
+      "g5-station-3": {
+        "title": "Bà Nà – Hải Vân Quan",
+        "cards": 4,
+        "withPhoto": 3,
+        "withReviewPhoto": 1
+      },
+      "g5-station-4": {
+        "title": "Danh thắng Ngũ Hành Sơn",
+        "cards": 9,
+        "withPhoto": 3,
+        "withReviewPhoto": 2
+      },
+      "g5-lua-ma-chau": {
+        "title": "Lụa Mã Châu",
+        "cards": 5,
+        "withPhoto": 1,
+        "withReviewPhoto": 2
+      },
+      "g5-station-5": {
+        "title": "Sâm Ngọc Linh",
+        "cards": 5,
+        "withPhoto": 1,
+        "withReviewPhoto": 3
+      }
+    }
+  }
+}

@@ -23,7 +23,7 @@ try{
    page.on('pageerror',e=>errors.push(e.message));
    await page.setViewport({width:w,height:h,isMobile:w<=640,hasTouch:w<=640,deviceScaleFactor:1});
    await page.setBypassServiceWorker(true);await page.setRequestInterception(true);
-   page.on('request',req=>{const url=req.url();if(url.startsWith(origin+'/api/')){if(/^(POST|PUT|PATCH|DELETE)$/.test(req.method()))writes.push(req.method()+' '+url);return req.abort('blockedbyclient');}if(/^https?:/.test(url)&&!url.startsWith(origin+'/'))return req.abort('blockedbyclient');return req.continue();});
+   page.on('request',req=>{const url=req.url();if(url.startsWith(origin+'/api/')){if(/^(POST|PUT|PATCH|DELETE)$/.test(req.method()))writes.push(req.method()+' '+url);if(url===origin+'/api/effectiveness'&&req.method()==='POST')return req.respond({status:204,body:''});return req.abort('blockedbyclient');}if(/^https?:/.test(url)&&!url.startsWith(origin+'/'))return req.abort('blockedbyclient');return req.continue();});
    await page.goto(origin+'/?qa=journey-extension-'+name,{waitUntil:'domcontentloaded',timeout:50000});
    await clickText(page,'button','CHẠM ĐỂ KHÁM PHÁ');
    await page.waitForSelector('.cham-access-role-card.student',{visible:true});await page.click('.cham-access-role-card.student');
@@ -34,6 +34,10 @@ try{
    await page.waitForSelector('.extension-launcher button');
    assert.equal(await page.$$eval('.journey-station-grid article[data-station-id]',a=>a.length),5);
    assert.ok(!await page.$(dialog),'Optional material starts closed');
+   // Production analytics has a 1.5s debounce after entering the journey.
+   // Settle only the EXISTING visit with our intercepted 204; never contact the live server.
+   await new Promise(resolve=>setTimeout(resolve,2100));
+   assert.ok(writes.every(x=>x==='POST '+origin+'/api/effectiveness'),'Unexpected setup write: '+JSON.stringify(writes));
    const progressState=await page.evaluate(()=>localStorage.getItem('cham_danang_progress_v2'));
    const writesBefore=writes.length;
    if(w>=1000){
@@ -85,7 +89,8 @@ try{
    await page.waitForFunction(s=>!document.querySelector(s),{},dialog);
    assert.equal(await page.$$eval('.journey-station-grid article[data-station-id]',a=>a.length),5);
    assert.equal(await page.evaluate(()=>localStorage.getItem('cham_danang_progress_v2')),progressState,'Extension must not change progress');
-   assert.equal(writes.length,writesBefore,'Optional lesson must not write API');assert.deepEqual(errors,[]);
+   await new Promise(resolve=>setTimeout(resolve,1750));
+   assert.equal(writes.length,writesBefore,'Optional lesson must not write API: '+JSON.stringify(writes.slice(writesBefore)));assert.deepEqual(errors,[]);
    console.log('PASS extension '+name+' '+JSON.stringify(overview));
   }finally{await context.close();}
  }

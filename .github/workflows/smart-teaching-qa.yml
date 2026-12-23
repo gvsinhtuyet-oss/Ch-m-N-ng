@@ -30,7 +30,7 @@ jobs:
       - run: npm run lint
       - name: Smart classroom and station preservation
         run: |
-          node --import tsx --test smart-teaching-test.ts stage2-mobile-hud-test.mjs student-experience-catalog-test.ts audio-narration-test.ts
+          node --import tsx --test smart-teaching-test.ts grade4-review-test.ts stage2-mobile-hud-test.mjs student-experience-catalog-test.ts audio-narration-test.ts
           node --test production-staff-ui-test.mjs mobile-layout-regression-test.mjs auth-test.mjs student-access-test.mjs teacher-workspace-test.mjs
       - run: npm run build
       - name: Chromium on local preview with intercepted APIs only
@@ -42,6 +42,7 @@ jobs:
             sleep 1
           done
           node smart-teaching-browser-qa.mjs
+          node journey-extension-browser-qa.mjs
       - name: Browser evidence
         if: always()
         uses: actions/upload-artifact@v4

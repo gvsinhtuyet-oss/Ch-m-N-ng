@@ -202,3 +202,43 @@ Object.assign(photoNotes,{
   "Huyền Không": "Động Huyền Không trên ngọn Thủy Sơn · GDĐP Đà Nẵng lớp 5",
   "Trà Linh": "Khối núi Ngọc Linh tại Trà Linh · Hình 1.5 · GDĐP Đà Nẵng lớp 5"
 });
+
+// Review 23/12: prefer existing real assets with documented reuse rights.
+// Preserve the old asset files in the repository; do not present them under
+// a misleading label. New photos are stored locally with exact captions and open-license records.
+Object.assign(pictures,{
+  'Thúng chai Thọ Quang':'/learning/grade3/photos/tho-quang-2024.webp',
+  'Nam Ô':'/learning/grade3/photos/nam-o.webp',
+  'Lụa Mã Châu':'/learning/grade45/photos/ma-chau.webp',
+  'Hải Vân Quan':'/learning/grade5/photos/hai-van-2024.webp',
+  'Cơ Tu':'/learning/grade3/photos/co-tu-costumes.webp',
+  'Huyền Không':'/learning/discovery/reviewed/huyen-khong.jpg',
+  'Âm Phủ':'/learning/discovery/reviewed/am-phu.jpg',
+  'Mỹ Sơn':'/learning/discovery/reviewed/my-son.jpg',
+  'Chùa Cầu':'/learning/discovery/reviewed/chua-cau.jpg'
+});
+
+// Cache inspected Wikimedia images to avoid dependence on external image hosts.
+Object.assign(pictures,{
+  "Tam Thanh": "/learning/discovery/reviewed/tam-thanh.webp",
+  "Cầu Trần Thị Lý": "/learning/discovery/reviewed/cau-tran-thi-ly.webp",
+  "Bánh tét": "/learning/discovery/reviewed/banh-tet.webp",
+  "An Bàng": "/learning/discovery/reviewed/an-bang.webp",
+  "Bài chòi": "/learning/discovery/reviewed/bai-choi.webp",
+  "Thác Tiên": "/learning/discovery/reviewed/thac-tien.webp",
+  "Thác Trứng Rồng": "/learning/discovery/reviewed/thac-trung-rong.webp",
+  "Non Nước": "/learning/discovery/reviewed/non-nuoc.webp",
+  "Đèo Hải Vân": "/learning/discovery/reviewed/deo-hai-van.webp",
+  "Sông Hàn": "/learning/discovery/reviewed/song-han.webp",
+  "Sông Cổ Cò": "/learning/discovery/reviewed/song-co-co.webp"
+});
+
+// Final six formerly remote entries: five downloaded and one already shipped.
+Object.assign(pictures,{
+  "Cầu Rồng": "/learning/discovery/reviewed/cau-rong.webp",
+  "Chợ Hàn": "/learning/discovery/reviewed/cho-han.webp",
+  "Suối khoáng nóng Núi Thần Tài": "/learning/discovery/reviewed/nui-than-tai.webp",
+  "Cửa Đại": "/learning/discovery/reviewed/cua-dai.webp",
+  "Chợ Cồn": "/learning/discovery/reviewed/cho-con.webp",
+  "Bảo tàng Đà Nẵng": "/learning/grade45/photos/museum-old.webp"
+});

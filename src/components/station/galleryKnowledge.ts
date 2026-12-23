@@ -547,3 +547,53 @@ Object.assign(galleryPhotoCredits,{
     "manifest": "content-review/discovery-gallery-2026-12-23.md"
   }
 });
+
+Object.assign(galleryPhotoCredits,{
+  "/learning/discovery/reviewed/cau-rong.webp": {
+    "caption": "Đầu rồng trên cầu Rồng ở Đà Nẵng, ảnh 29/07/2018.",
+    "author": "Christophe95",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge_Da_Nang_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 720 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/cho-han.webp": {
+    "caption": "Không gian bên trong chợ Hàn, Đà Nẵng, ảnh 03/05/2009.",
+    "author": "Dragfyre",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHan_Market_Da_Nang.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 720 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/nui-than-tai.webp": {
+    "caption": "Một góc công viên suối khoáng nóng Núi Thần Tài, 16/03/2017.",
+    "author": "Linhvvn",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 960 × 640 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/cua-dai.webp": {
+    "caption": "Bãi biển Cửa Đại, Hội An, ảnh 09/05/2009; ảnh tư liệu, không phản ánh hiện trạng bờ biển.",
+    "author": "Dragfyre",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACua_Dai_Beach_01.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 1280 × 960 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  },
+  "/learning/discovery/reviewed/cho-con.webp": {
+    "caption": "Các quầy hàng trong chợ Cồn, Đà Nẵng, ảnh 29/07/2018.",
+    "author": "Christophe95",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACon_Market_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Tệp Wikimedia đã đối chiếu; xoay theo EXIF nếu cần, thu nhỏ cạnh dài tối đa 1440 px, chuyển WebP; không cắt ghép. Kích thước lưu 1280 × 960 px.",
+    "manifest": "content-review/discovery-gallery-2026-12-23.md"
+  }
+});
+const oldMuseum=grade45MediaBySrc('/learning/grade45/photos/museum-old.webp');
+if(oldMuseum)galleryPhotoCredits[oldMuseum.src]={caption:oldMuseum.caption,author:oldMuseum.author,sourceUrl:oldMuseum.sourceUrl,license:oldMuseum.license,licenseUrl:oldMuseum.licenseUrl,changes:oldMuseum.changes,manifest:'src/data/grade45Media.ts'};

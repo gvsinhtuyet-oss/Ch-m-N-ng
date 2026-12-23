@@ -179,48 +179,8 @@ function SourceLink({href,children}:{href:string;children:React.ReactNode}) {
   </a>;
 }
 
-export const online:Record<string,{url:string;source:string;author:string;license:string}>={
-  "Cầu Rồng": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Dragon_Bridge_Da_Nang_2.jpg/960px-Dragon_Bridge_Da_Nang_2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge_Da_Nang_2.jpg",
-    "author": "Christophe95",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "Chợ Hàn": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Han_Market_Da_Nang.JPG/960px-Han_Market_Da_Nang.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File%3AHan_Market_Da_Nang.JPG",
-    "author": "Dragfyre",
-    "license": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "Suối khoáng nóng Núi Thần Tài": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/CVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg/960px-CVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
-    "author": "Linhvvn",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "Cửa Đại": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Cua_Dai_Beach_01.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File%3ACua_Dai_Beach_01.jpg",
-    "author": "Dragfyre",
-    "license": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "Chợ Cồn": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Con_Market_1.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File%3ACon_Market_1.jpg",
-    "author": "Christophe95",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "Bảo tàng Đà Nẵng": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/B%E1%BA%A3o_t%C3%A0ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
-    "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
-    "author": "Linhcandng",
-    "license": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-};
-const onlineNotes:Record<string,string>={
-  "Bảo tàng Đà Nẵng": "Ảnh tư liệu Bảo tàng Đà Nẵng năm 2018, trước khi chuyển địa điểm",
-  "Suối khoáng nóng Núi Thần Tài": "Công viên suối khoáng nóng Núi Thần Tài",
-};
+export const online:Record<string,{url:string;source:string;author:string;license:string}>={};
+const onlineNotes:Record<string,string>={};
 export const sourcePages:Record<string,string>={
   "Kéo co": "https://baodanang.vn/240-van-dong-vien-du-giai-keo-co-dai-hoi-the-duc-the-thao-thanh-pho-da-nang-3335813.html",
   "Đập niêu đất": "https://commons.wikimedia.org/wiki/File%3AB%E1%BB%8Bt_m%E1%BA%AFt_%C4%91%E1%BA%ADp_ni%C3%AAu_-_H%E1%BB%99i_Lim%2C_B%E1%BA%AFc_Ninh.JPG",

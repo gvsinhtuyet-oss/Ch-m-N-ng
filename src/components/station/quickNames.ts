@@ -232,3 +232,13 @@ Object.assign(pictures,{
   "Sông Hàn": "/learning/discovery/reviewed/song-han.webp",
   "Sông Cổ Cò": "/learning/discovery/reviewed/song-co-co.webp"
 });
+
+// Final six formerly remote entries: five downloaded and one already shipped.
+Object.assign(pictures,{
+  "Cầu Rồng": "/learning/discovery/reviewed/cau-rong.webp",
+  "Chợ Hàn": "/learning/discovery/reviewed/cho-han.webp",
+  "Suối khoáng nóng Núi Thần Tài": "/learning/discovery/reviewed/nui-than-tai.webp",
+  "Cửa Đại": "/learning/discovery/reviewed/cua-dai.webp",
+  "Chợ Cồn": "/learning/discovery/reviewed/cho-con.webp",
+  "Bảo tàng Đà Nẵng": "/learning/grade45/photos/museum-old.webp"
+});

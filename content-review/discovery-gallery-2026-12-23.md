@@ -26,3 +26,9 @@ Phạm vi: 25 trạm, 140 tên trong Kho Khám phá thêm (không đồng nhất
 Đã kiểm tra 17 URL trực tuyến còn lại: tải được 11, 6 không tải được trong môi trường thử nghiệm (không kết luận lỗi vĩnh viễn). Đối chiếu nội dung ảnh thực tế và tác giả, giấy phép, chú thích Wikimedia cho 11 ảnh. Chuyển sang WebP tối đa 1440 px, không cắt ghép hoặc thêm chi tiết: Tam Thanh, cầu Trần Thị Lý, bánh tét (minh họa món ăn), An Bàng, bài chòi, thác Tiên, thác Trứng Rồng, Non Nước, đèo Hải Vân, sông Hàn, sông Cổ Cò (ảnh cầu). Ảnh cũ dưới 1280 px được giữ đúng độ phân giải, không phóng giả.
 
 **Tổng mới: 89 tên có ảnh cục bộ (34 tên có hồ sơ giấy phép mở), 6 URL trực tuyến chưa tải thành công, 45 tên chưa có ảnh trong app.** 55 tên có ảnh cục bộ vẫn cần kiểm tra nguồn/quyền sử dụng. Danh sách 6 URL cần bổ sung nguồn: Cầu Rồng, Chợ Hàn, Suối khoáng nóng Núi Thần Tài, Cửa Đại, Chợ Cồn, Bảo tàng Đà Nẵng.
+
+## Kết thúc rà soát các URL ảnh cũ
+
+5 ảnh còn lại đã tải được bằng bản kích thước phù hợp từ Wikimedia (Cầu Rồng, Chợ Hàn, Núi Thần Tài, Cửa Đại, Chợ Cồn); đã mở trực tiếp và đối chiếu tác giả, giấy phép. Ảnh Bảo tàng Đà Nẵng chính là tệp museum-old.webp có hồ sơ grade45Media, ghi rõ địa điểm cũ năm 2018. Không tự động tải ảnh từ máy chủ ngoài trong Kho Khám phá thêm nữa.
+
+**Tổng cuối: 95/140 tên có ảnh cục bộ; 0 URL ảnh trực tuyến; 45 tên còn thiếu ảnh riêng. Trong 95 tên có ảnh, 40 tên có hồ sơ giấy phép mở; 55 tên còn cần kiểm tra quyền/độ phù hợp.** Thêm 20 tệp ảnh mới đã kiểm tra + 6 ánh xạ tệp có sẵn. Không có nghĩa 140 ảnh đã đầy đủ hoặc 55 ảnh tư liệu đã được xác minh độc lập.

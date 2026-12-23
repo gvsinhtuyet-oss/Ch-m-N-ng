@@ -45,6 +45,7 @@ try{
     const s=data[id];const featured=s.cards.findIndex(c=>c.id===s.featuredCardId&&visiblePhoto(c));const initial=featured>=0?featured:Math.max(0,s.cards.some(c=>c.photo)?s.cards.findIndex(c=>c.photo):s.cards.findIndex(c=>visiblePhoto(c)));
     assert.equal(await page.$eval('.guided-copy h3',h=>h.textContent),s.cards[initial].title);
     assert.ok(await page.$eval('dialog',d=>d.getBoundingClientRect().right<=innerWidth+1&&d.getBoundingClientRect().bottom<=innerHeight+1&&d.scrollWidth<=d.clientWidth+1));
+    if(width>700)assert.ok(await page.$eval('.guided-body',el=>{const fig=el.querySelector('figure'),copy=el.querySelector('article');return fig&&copy&&fig.getBoundingClientRect().width/(fig.getBoundingClientRect().width+copy.getBoundingClientRect().width)>=.68;}));
     if(visiblePhoto(s.cards[initial])){
       await page.waitForFunction(()=>document.querySelector('.guided-photo img')?.naturalWidth>0,{timeout:8000});
       const before=await page.$eval('.guided-photo',p=>p.getBoundingClientRect().height);
@@ -57,6 +58,7 @@ try{
     assert.equal(!!await page.$('.guided-review-notice'),!!(reviewMode&&s.cards[initial].referencePhoto&&!s.cards[initial].photo));
     assert.equal(!!await page.$('.guided-context-notice'),!!(s.cards[initial].contextPhoto&&visiblePhoto(s.cards[initial])===s.cards[initial].contextPhoto));
     if(width===1366){
+      await page.$eval('.guided-photo img',async img=>{await img.decode();await new Promise(requestAnimationFrame);await new Promise(requestAnimationFrame);});
       await page.screenshot({path:`guided-evidence/${reviewMode?'preview':'release'}-${id}-${width}.png`});
       for(let i=0;i<s.cards.length;i++){
         const c=s.cards[i];
@@ -64,6 +66,8 @@ try{
         await page.waitForFunction(name=>document.querySelector('.guided-copy h3')?.textContent===name,{},c.title);
         assert.equal(!!await page.$('.guided-review-notice'),!!(reviewMode&&c.referencePhoto&&!c.photo));
         assert.ok(visiblePhoto(c),c.id);
+        assert.equal(await page.$eval('.guided-lead',el=>el.textContent),c.brief||c.lead);
+        assert.ok(await page.$eval('.guided-body',el=>el.scrollWidth<=el.clientWidth+1));
         assert.equal(!!await page.$('.guided-context-notice'),!!(c.contextPhoto&&visiblePhoto(c)===c.contextPhoto));
         if(visiblePhoto(c)) {
           await page.waitForFunction(src=>{const img=document.querySelector('.guided-photo img');return img?.getAttribute('src')===src&&img.naturalWidth>0;},{timeout:8000},visiblePhoto(c).src);
@@ -79,6 +83,7 @@ try{
     if(width!==1366){
       await page.select('.guided-select select','0');
       if(visiblePhoto(s.cards[0]))await page.waitForFunction(()=>document.querySelector('.guided-photo img')?.naturalWidth>0,{timeout:8000});
+      await page.$eval('.guided-photo img',async img=>{await img.decode();await new Promise(requestAnimationFrame);await new Promise(requestAnimationFrame);});
       await page.screenshot({path:`guided-evidence/${reviewMode?'preview':'release'}-${id}-${width}.png`});
     }
     await page.click('.guided-close');

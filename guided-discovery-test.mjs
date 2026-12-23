@@ -75,3 +75,14 @@ test('Every item in both launch modes requires an image; contextual photos stay 
  for(const c of all){assert.ok(c.photo||c.contextPhoto,c.id);assert.ok(c.photo||c.referencePhoto||c.contextPhoto,c.id);}
  assert.ok(readFileSync('src/components/station/GuidedDiscovery.tsx','utf8').includes('Ảnh liên hệ · đọc chú thích'));
 });
+
+test('Compact classroom text is at most 33 words without erasing the complete lead',()=>{
+  const items=Object.values(data).flatMap(s=>s.cards);
+  assert.equal(items.length,159);
+  for(const c of items){
+    assert.ok(c.lead.length>=45,c.id);
+    const brief=c.brief||c.lead;
+    assert.ok(brief.trim().split(/\s+/).length<=33,c.id);
+  }
+  assert.ok(items.filter(c=>c.brief).length>=60);
+});

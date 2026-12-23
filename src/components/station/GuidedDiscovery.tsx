@@ -7,7 +7,7 @@ import catalog from './guidedDiscoveryData.json';
 import './GuidedDiscovery.css';
 
 export type GuidePhoto = {src:string; caption:string; author:string; license:string; licenseUrl:string|null; sourceUrl:string|null;changes:string;review:string;sha256:string};
-export type GuideCard = {id:string;title:string;lead:string;prompt:string;photo:GuidePhoto|null;referencePhoto?:GuidePhoto|null;contextPhoto?:GuidePhoto|null;sourceUrl:string|null;sourceNote:string};
+export type GuideCard = {id:string;title:string;lead:string;brief?:string;prompt:string;photo:GuidePhoto|null;referencePhoto?:GuidePhoto|null;contextPhoto?:GuidePhoto|null;sourceUrl:string|null;sourceNote:string};
 export type GuideStation = {title:string;grade:number;cards:GuideCard[];featuredCardId?:string};
 export const guidedCatalog: Record<string,GuideStation> = catalog;
 // Review images exist in the legacy app but have not passed reuse-rights review.
@@ -108,7 +108,7 @@ export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
       </figure>:null}
       {!zoom&&<article className={'guided-copy'+(!photo?' guided-copy-wide':'')} aria-live="polite" aria-atomic="true">
         <h3>{card.title}</h3>
-        <p className="guided-lead">{card.lead}</p>
+        <p className="guided-lead">{card.brief||card.lead}</p>
         <div className="guided-prompt"><strong>Câu hỏi gợi mở</strong><p>{card.prompt}</p></div>
         {!photo&&<p className="guided-no-photo"><ImageOff size={19} aria-hidden="true"/> Chưa có ảnh riêng đủ hồ sơ sử dụng.</p>}
         {card.sourceUrl&&<a className="guided-source" href={card.sourceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">Nguồn tìm hiểu <ExternalLink size={13} aria-hidden="true"/></a>}

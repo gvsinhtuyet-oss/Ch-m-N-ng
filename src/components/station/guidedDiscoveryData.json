@@ -20,7 +20,8 @@
           "sha256": "367985161b1ee852680e2968ae0f5850bf8d5f0cb1ca7e56fdc5c28759e00912"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Nhìn dòng sông Hàn rộng lớn! Cây cầu nối hai bờ, giúp mọi người đi học, đi làm và gặp gỡ nhau."
       },
       {
         "id": "g1-station-1-2",
@@ -122,7 +123,8 @@
           "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
         },
         "sourceUrl": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/thanh-dien-hai-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Mời em nhìn những bức tường gạch cổ của Thành Điện Hải, dấu tích lịch sử quý của Đà Nẵng."
       },
       {
         "id": "g1-station-4-2",
@@ -141,7 +143,8 @@
           "sha256": "0d4840efcf7c52936b1ec3177ec792811a337266055acab95ffc2354c975a474"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Em nhìn kìa, hào nước bao quanh bức tường gạch! Hào góp phần bảo vệ ngôi thành xưa."
       },
       {
         "id": "g1-station-4-3",
@@ -160,7 +163,8 @@
           "sha256": "0d4840efcf7c52936b1ec3177ec792811a337266055acab95ffc2354c975a474"
         },
         "sourceUrl": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/thanh-dien-hai-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Tường và hào bảo vệ ngôi thành. Thành có mặt bằng gần vuông; hãy cùng cô hình dung toàn bộ công trình."
       },
       {
         "id": "g1-station-4-4",
@@ -179,7 +183,8 @@
           "sha256": "03fa2ac41c16ed74f64d20c5e7601dd360bbb5f5cb41a963c056299b9eb549a3"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Bức tượng Nguyễn Tri Phương nhắc ta nhớ danh tướng và câu chuyện giữ gìn quê hương."
       },
       {
         "id": "g1-station-4-5",
@@ -198,7 +203,8 @@
           "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Chúng ta cùng giữ di tích sạch đẹp để thế hệ sau còn được tìm hiểu: không trèo tường, không viết vẽ."
       }
     ],
     "featuredCardId": "g1-station-4-2"
@@ -243,7 +249,8 @@
           "sha256": "085cf7a24bda9f957e234d15248b6e817461f4e320f1c400ba35ae7095e05549"
         },
         "sourceUrl": "https://baodanang.vn/240-van-dong-vien-du-giai-keo-co-dai-hoi-the-duc-the-thao-thanh-pho-da-nang-3335813.html",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Cùng nhìn các đội nắm dây kéo về một phía! Kéo co cần sự phối hợp và nghe đúng hiệu lệnh."
       },
       {
         "id": "g1-station-2-3",
@@ -371,7 +378,8 @@
           "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
           "sha256": "769311c35a13d1e8d032ee9d3529fdae16359e509fd8f8da98c192fe316f0f64"
-        }
+        },
+        "brief": "Suối Hoa ở Hòa Vang có ghềnh nước và cây xanh. Hãy giữ sạch và đến nơi an toàn cùng người lớn."
       },
       {
         "id": "g1-station-3-3",
@@ -660,7 +668,8 @@
           "sha256": "531d834c2d6233d64329a1b64e180f6d12bc2c2f274b798637abaf19bc47614f"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Mời em thưởng thức hương vị quê mình qua tô mì Quảng có sợi mì, rau và các món ăn kèm."
       },
       {
         "id": "g1-station-5-2",
@@ -817,7 +826,8 @@
           "sha256": "c95eabe097a88ebed6b354ee1f11eea63dc5337ee4f6291617480b63f653ffd7"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Chùa Cầu Hội An nổi bật với mái che bên dòng nước. Hãy quan sát mái và lối qua cầu."
       },
       {
         "id": "g2-station-4-2",
@@ -836,7 +846,8 @@
           "sha256": "a060f9827abaa334abf5158cb5d3def055360131c221da665a189d6a661b1ce8"
         },
         "sourceUrl": "https://danangfantasticity.com/kien-truc/nha-co-tan-ky",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Bước vào nhà cổ Tấn Ký, em thấy các gian nhà nối nhau với nhiều chi tiết gỗ, biển chữ và trang trí."
       },
       {
         "id": "g2-station-4-3",
@@ -855,7 +866,8 @@
           "sha256": "41e3adbb75d1d8cb8ce9a77ba5481f9c728ccf9732aa75ef23ccac4fa16fa4f5"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Mời em quan sát mái ngói, hàng cột và hoa văn của Hội quán Phúc Kiến, dấu ấn kiến trúc người Hoa ở Hội An."
       },
       {
         "id": "g2-station-4-4",
@@ -893,7 +905,8 @@
           "sha256": "6286b46c6b500e52d8643e8ac49069e2a352f05b14fb6e46eea3a1972c3b71ae"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Từ khối gỗ, người thợ mộc Kim Bồng tạo nên những sản phẩm đẹp bằng đôi tay khéo léo."
       },
       {
         "id": "g2-station-4-6",
@@ -938,7 +951,8 @@
           "sha256": "f3494c48e23343c4411688d48fa04eed7424f05e7ea77898d3d891633a2a90de"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Cùng gặp cụ Huỳnh Thúc Kháng, người con xứ Quảng có tinh thần hiếu học, yêu quê hương và trách nhiệm."
       },
       {
         "id": "g2-station-3-2",
@@ -957,7 +971,8 @@
           "sha256": "a6c440803990bb1d247a89d620f0a40d596422f695221890de0ff36b69d01e15"
         },
         "sourceUrl": "https://anhai.danang.gov.vn/chi-tiet-tin/group/119/nid/2214/ky-niem-197-nam-ngay-mat-danh-than-thoai-ngoc-hau--nguyen-van-thoai-1829-2-26--phuong-an-hai-tu-bo-sua-chua-nha-tho-tien-hien-lang-an-hai-va-thoai-ngoc-hau",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Nguyễn Văn Thoại còn gọi là Thoại Ngọc Hầu. Câu chuyện đóng góp của ông ở Nam Bộ nhắc ta biết góp sức cho cộng đồng."
       },
       {
         "id": "g2-station-3-3",
@@ -976,7 +991,8 @@
           "sha256": "13e57e990ccb2aefd9513cc482328f152f99a2a15a3d5de6acb7b622e330c621"
         },
         "sourceUrl": "https://anhai.danang.gov.vn/chi-tiet-tin/group/119/nid/2214/ky-niem-197-nam-ngay-mat-danh-than-thoai-ngoc-hau--nguyen-van-thoai-1829-2-26--phuong-an-hai-tu-bo-sua-chua-nha-tho-tien-hien-lang-an-hai-va-thoai-ngoc-hau",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Theo dấu Nguyễn Văn Thoại đến kênh Thoại Hà ở An Giang. Em hãy quan sát ghe và hai bờ kênh trong ảnh tư liệu."
       },
       {
         "id": "g2-station-3-4",
@@ -1007,7 +1023,8 @@
           "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
           "review": "Hồ sơ giấy phép mở hiện có",
           "sha256": "f3494c48e23343c4411688d48fa04eed7424f05e7ea77898d3d891633a2a90de"
-        }
+        },
+        "brief": "Nhà lưu niệm Huỳnh Thúc Kháng lưu giữ những câu chuyện, hình ảnh và tài liệu về người con xứ Quảng."
       }
     ],
     "featuredCardId": "g2-station-3-3"
@@ -1045,7 +1062,8 @@
           "changes": "Chuyển WebP, giữ toàn khung, cạnh dài tối đa 1920 px; bỏ metadata kỹ thuật.",
           "review": "Đã đối chiếu trang nguồn và xem ảnh",
           "sha256": "d12b2b60e5da21b5ab9cfaf9dcc6ccf02cab217b5c2fdbc1e9954d65b29f3c6a"
-        }
+        },
+        "brief": "Lễ Cầu ngư thể hiện lòng biết ơn biển cả và mong ước bình an của các gia đình làm nghề biển."
       },
       {
         "id": "g2-station-5-2",
@@ -1064,7 +1082,8 @@
           "sha256": "d12b2b60e5da21b5ab9cfaf9dcc6ccf02cab217b5c2fdbc1e9954d65b29f3c6a"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Lăng thờ Cá Ông ở Nam Ô gắn với niềm tin và ước mong bình an của người dân làng biển."
       },
       {
         "id": "g2-station-5-3",
@@ -1095,7 +1114,8 @@
           "changes": "Chuyển WebP, thu nhỏ tối đa 1920 px; giữ tỷ lệ, không cắt ghép, không dùng AI.",
           "review": "Đối chiếu mô tả, tác giả và giấy phép trên Wikimedia Commons; kiểm tra trực quan ảnh tải từ bản gốc ngày 23/12/2026.",
           "sha256": "085cf7a24bda9f957e234d15248b6e817461f4e320f1c400ba35ae7095e05549"
-        }
+        },
+        "brief": "Lễ hội Mục Đồng là nét văn hóa làng quê. Những hoạt động ngày hội giúp cộng đồng thêm gắn bó."
       },
       {
         "id": "g2-station-5-4",
@@ -1157,7 +1177,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "9f4f0e57bb9cd132a823749c1ad811e4943a688192a793aa7d565b1adcadc194"
-        }
+        },
+        "brief": "Ngày mừng lúa mới nhắc ta trân trọng mùa màng và công sức lao động của người dân."
       },
       {
         "id": "g2-station-5-6",
@@ -1208,7 +1229,8 @@
           "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
           "review": "Hồ sơ giấy phép mở hiện có",
           "sha256": "b2fd20e013182a08fbf666eea58ec30c9620fd1dbbdbd0fcfdb3001102bbb80c"
-        }
+        },
+        "brief": "Lễ hội Bà Thu Bồn gắn với đời sống văn hóa ven sông. Dòng sông nuôi dưỡng cả sinh hoạt lẫn văn hóa cộng đồng."
       }
     ],
     "featuredCardId": "g2-station-5-1"
@@ -1381,7 +1403,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "54f3a8eead2df2015f12d972bcb1678ad03499f3d65c36dc1a4afc2a3f593a7d"
-        }
+        },
+        "brief": "Ở làng chiếu Cẩm Nê, người thợ chuẩn bị sợi, phối màu và dệt từng hàng để tạo nên tấm chiếu."
       },
       {
         "id": "g2-station-1-2",
@@ -1474,7 +1497,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "54f3a8eead2df2015f12d972bcb1678ad03499f3d65c36dc1a4afc2a3f593a7d"
-        }
+        },
+        "brief": "Em nhìn đôi tay người thợ nhé! Người thợ phối hợp tay và khung dệt để các sợi cói đan đều."
       },
       {
         "id": "g2-station-1-5",
@@ -1494,7 +1518,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "b1374eabc215b1bbdd0a1bb949efea9ceb450edd5dc9a99f2f8706f35dfb077a"
-        }
+        },
+        "brief": "Cẩm Kim bên dòng Thu Bồn gắn với nghề dệt chiếu. Cùng tìm hiểu đời sống làng nghề ven sông."
       }
     ],
     "featuredCardId": "g2-station-1-4"
@@ -1520,7 +1545,8 @@
           "sha256": "0a845043c13e15fc6887fed655561d7fb8704ae2d466609cdb622ea4e75b30fc"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Qua chân dung Tổng đốc Hoàng Diệu, chúng ta tìm hiểu lòng yêu nước và tinh thần trách nhiệm của người con xứ Quảng."
       },
       {
         "id": "g3-station-2-2",
@@ -1539,7 +1565,8 @@
           "sha256": "1be525ade8ee557774c066c604599bd1a7e25a1b7ea4e4625b9138bb9b906808"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Phan Châu Trinh đề cao việc học và tinh thần đổi mới, mong đất nước tiến bộ."
       },
       {
         "id": "g3-station-2-3",
@@ -1577,7 +1604,8 @@
           "sha256": "f3494c48e23343c4411688d48fa04eed7424f05e7ea77898d3d891633a2a90de"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Cụ Huỳnh Thúc Kháng là người con xứ Quảng gắn với tinh thần yêu nước và hiếu học."
       }
     ],
     "featuredCardId": "g3-station-2-3"
@@ -1603,7 +1631,8 @@
           "sha256": "aac01d5b91cddeef63da05540fbf05e82292757abd920e0d7c4e60a0de06a8b1"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Bộ trang phục bên phải thuộc người Cơ Tu, bên trái thuộc người Ê Đê. Mỗi dân tộc có bản sắc đáng trân trọng."
       },
       {
         "id": "g3-station-3-2",
@@ -1622,7 +1651,8 @@
           "sha256": "90d707f41cf26a2b6ab21aa20225b54611e22a8f3091ac9d0cdd6f2645db23ec"
         },
         "sourceUrl": "https://hoavang.danang.gov.vn/vi/web/hoavang/w/nha-guol-cua-dong-bao-cotu-25047",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Nhà Gươl gắn với sinh hoạt cộng đồng Cơ Tu. Đây là mô hình bảo tàng, không phải ảnh ngôi nhà tại một làng cụ thể."
       },
       {
         "id": "g3-station-3-3",
@@ -1729,7 +1759,8 @@
           "sha256": "e1678546ca54617d49a47000f31658b90b7cf8ea97e636b4edec50fecf6fa86a"
         },
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Từ trên cao, Mỹ Khê hiện ra với dải cát dài bên hàng cây. Hãy cùng giữ bãi biển sạch đẹp!"
       },
       {
         "id": "g3-station-1-2",
@@ -1786,7 +1817,8 @@
           "sha256": "cd4b5b327bf8482625a31ab9a52a7e58923596be57076bc346090513787272e5"
         },
         "sourceUrl": "https://visitdanang.travel/vi/bai-bien-xuan-thieu",
-        "sourceNote": "Cổng thông tin du lịch địa phương – tên Xuân Thiều, còn gọi biển Đỏ."
+        "sourceNote": "Cổng thông tin du lịch địa phương – tên Xuân Thiều, còn gọi biển Đỏ.",
+        "brief": "Ảnh Xuân Thiều năm 2006 gợi một góc biển phía tây thành phố. Cảnh quan thay đổi theo thời gian; hãy cùng giữ gìn bãi biển."
       },
       {
         "id": "g3-station-1-5",
@@ -2239,7 +2271,8 @@
           "sha256": "ce349930717c4502ad9ccb42e1bcef9ce436fdc3753746263da1302a92d6fe34"
         },
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Từ nguyên liệu biển, người dân Nam Ô gìn giữ nghề làm nước mắm qua nhiều thế hệ bằng kinh nghiệm và sự kiên nhẫn."
       },
       {
         "id": "g3-station-4-2",
@@ -2341,7 +2374,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "f7eb783668a5351f73cf69112659a13443a5c499564c4cfb2f65074afa6840fe"
-        }
+        },
+        "brief": "Tư liệu xứ Quảng nhắc đến nghề nước mắm tại Tam Thanh và An Hòa. Đây là những địa chỉ cùng nghề, khác Nam Ô."
       }
     ],
     "featuredCardId": "g3-station-4-2"
@@ -2367,7 +2401,8 @@
           "sha256": "8c785f4df8d002137ce46f90553875e723e022dad46795bf3e6aad683425b3d8"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Chiếc thuyền thúng tròn ở Thọ Quang gợi câu chuyện khéo léo của người làm nghề và người đi biển."
       },
       {
         "id": "g3-station-5-2",
@@ -2426,7 +2461,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "6605ec742b042423ca637440b9c4117937e9a8cd35808b43f8a915c36f29a918"
-        }
+        },
+        "brief": "Trà Nhiêu có hoạt động đan lát và sử dụng thuyền thúng. Hãy phân biệt nghề làm thúng với hoạt động tham quan."
       }
     ],
     "featuredCardId": "g3-station-5-2"
@@ -2452,7 +2488,8 @@
           "sha256": "67e5dcc92c557dcbdfe7fee661920a4d549d24cd72eab42f324a97f1f0c0318c"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Ảnh Ngũ Hành Sơn xưa cho thấy những khối núi giữa vùng đất bằng, một nét địa hình của Đà Nẵng."
       },
       {
         "id": "g4-station-1-2",
@@ -2585,7 +2622,8 @@
           "sha256": "b9c0f1e2cc70ad0b1d05b0645cea1dbae6761a9df174aecfbec80521c70b8091"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Chợ Hàn đưa hàng hóa từ nhiều nơi đến phục vụ người dân và du khách. Cùng quan sát các quầy hàng."
       },
       {
         "id": "g4-station-3-2",
@@ -2635,7 +2673,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "3da7e6f60cba794a7312814dd9cb6a091f4802eb6a4167ee91b4b66426bbcea6"
-        }
+        },
+        "brief": "Cảng biển kết nối tàu thuyền và hàng hóa với các tuyến vận chuyển. Hãy phân biệt dịch vụ vận tải với sản xuất."
       },
       {
         "id": "g4-station-3-4",
@@ -2719,7 +2758,8 @@
           "sha256": "89496f0f78a794d226211413a9b9a669c0cd13770b91df0776c14944e1d8307a"
         },
         "sourceUrl": "https://danangfantasticity.com/en/khu-den-thap-my-son",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Giữa thung lũng xanh, đền tháp gạch Mỹ Sơn lưu giữ dấu ấn kiến trúc của người Chăm xưa."
       },
       {
         "id": "g4-station-2-2",
@@ -2738,7 +2778,8 @@
           "sha256": "654cf0f119e88c1753c13c568c1288736213f1950310bf8b6c769f6118487e64"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Bảo tàng Điêu khắc Chăm kết nối di sản với việc học hôm nay. Ảnh công trình năm 2011; hiện vật cần tra hồ sơ riêng."
       },
       {
         "id": "g4-station-2-3",
@@ -2757,7 +2798,8 @@
           "sha256": "a65e02ff96c1998f37d34f6784316aaa84c957b95c73e2fe0e642ce44d2f36ca"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Nhìn những tháp gạch cổ giữa bãi cỏ! Đây là dấu ấn kiến trúc Chăm cần được trân trọng và gìn giữ."
       },
       {
         "id": "g4-station-2-4",
@@ -2776,7 +2818,8 @@
           "sha256": "da143c7a937ab60f7fdf7957db94187b3dc64298a44683700898accff1fb2d8d"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Cùng quan sát ba ngọn tháp gạch Khương Mỹ. Mỗi ngọn có hình dáng riêng, giúp ta so sánh kiến trúc Chăm."
       },
       {
         "id": "g4-station-2-5",
@@ -2795,7 +2838,8 @@
           "sha256": "2cd8edc52f4876676550abdd0755aa6a8f33575581326f617f4c15ef969c5678"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Tháp Bằng An có thân cao và hình dáng đặc biệt. Hãy quan sát thân tháp, mái và các lớp gạch."
       },
       {
         "id": "g4-station-2-6",
@@ -2814,7 +2858,8 @@
           "sha256": "89496f0f78a794d226211413a9b9a669c0cd13770b91df0776c14944e1d8307a"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Giữ gìn di sản cho thế hệ sau: tôn trọng nội quy tham quan, không tác động vào hiện vật."
       }
     ],
     "featuredCardId": "g4-station-2-3"
@@ -2840,7 +2885,8 @@
           "sha256": "b2fd20e013182a08fbf666eea58ec30c9620fd1dbbdbd0fcfdb3001102bbb80c"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Cùng theo dòng Thu Bồn qua những giàn lưới ven sông. Mỗi đoạn sông có cảnh quan và sinh kế riêng."
       },
       {
         "id": "g4-thu-bon-hon-kem-2",
@@ -2916,7 +2962,8 @@
           "sha256": "c95eabe097a88ebed6b354ee1f11eea63dc5337ee4f6291617480b63f653ffd7"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Dọc Thu Bồn, các làng nghề và sinh hoạt văn hóa kể câu chuyện của người dân và lịch sử vùng đất."
       }
     ],
     "featuredCardId": "g4-thu-bon-hon-kem-4"
@@ -2942,7 +2989,8 @@
           "sha256": "66eaef6018caea4364f64d29a13cd2439bdae1c26f3ba71cfe669c05fd7df220"
         },
         "sourceUrl": "https://dienban.danang.gov.vn/Portals/0/XUANDIENBAN2026sua.pdf#page=66",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "sourceNote": "Nguồn đọc tham khảo",
+        "brief": "Qua cổng làng Phước Kiều, cùng khám phá những công đoạn tỉ mỉ tạo nên sản phẩm đồng mang giá trị văn hóa."
       },
       {
         "id": "g4-station-4-2",
@@ -2982,7 +3030,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "02b86ec2188649e6cab8562f44007327fe950319325409e2c5b38529dee4b4a6"
-        }
+        },
+        "brief": "Nghệ nhân Phước Kiều tạo và kiểm tra âm cồng chiêng bằng kinh nghiệm được truyền qua nhiều thế hệ."
       },
       {
         "id": "g4-station-4-4",
@@ -3071,7 +3120,8 @@
           "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
           "review": "Hồ sơ giấy phép mở hiện có",
           "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
-        }
+        },
+        "brief": "Địa đạo Kỳ Anh lưu giữ ký ức đoàn kết, bền bỉ và lòng yêu nước. Cùng trân trọng hòa bình và gìn giữ di tích."
       },
       {
         "id": "g5-ky-anh-me-nhu-2",
@@ -3133,7 +3183,8 @@
           "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
           "review": "Hồ sơ giấy phép mở hiện có",
           "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
-        }
+        },
+        "brief": "Tấm gương Mẹ Nhu nhắc thế hệ hôm nay biết trân trọng người đi trước và bày tỏ lòng biết ơn."
       },
       {
         "id": "g5-ky-anh-me-nhu-4",
@@ -3164,7 +3215,8 @@
           "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
           "review": "Hồ sơ giấy phép mở hiện có",
           "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9"
-        }
+        },
+        "brief": "Khu lưu niệm Mẹ Nhu giúp ta tìm hiểu lịch sử quê hương qua tư liệu, ảnh và bia ghi nhớ."
       }
     ],
     "featuredCardId": "g5-ky-anh-me-nhu-2"
@@ -3190,7 +3242,8 @@
           "sha256": "fc3328183dd93ccc3e0b8f135cd67f7812095cb25a166c56d7531521b83dd3d6"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Kiến trúc giữa vùng núi Bà Nà gợi suy nghĩ về mối quan hệ giữa du lịch và thiên nhiên."
       },
       {
         "id": "g5-station-3-2",
@@ -3285,7 +3338,8 @@
           "sha256": "67e5dcc92c557dcbdfe7fee661920a4d549d24cd72eab42f324a97f1f0c0318c"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Ngũ Hành Sơn nổi bật giữa đồng bằng ven biển. Các tên núi gắn với ngũ hành; Hỏa Sơn có hai ngọn."
       },
       {
         "id": "g5-station-4-2",
@@ -3304,7 +3358,8 @@
           "sha256": "bb0fbee77b3ba0715dcaba0cdf48cdd9a1851b7623ef6a2282599a7dd148efc2"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Trong động Huyền Không, đá và ánh sáng tự nhiên hòa cùng công trình văn hóa, tạo nên cảnh quan cần bảo tồn."
       },
       {
         "id": "g5-station-4-3",
@@ -3323,7 +3378,8 @@
           "sha256": "605b1e57e0a33b085f4414aa3dd761f354c8cceb457d5cdb42d3c117fedc558d"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Ảnh là một pho tượng trong động Âm Phủ, không phải toàn cảnh. Hãy tôn trọng văn hóa và không chạm hiện vật."
       },
       {
         "id": "g5-station-4-4",
@@ -3465,7 +3521,8 @@
           "changes": "Tối ưu WebP, cạnh dài tối đa 1600px; giữ tỷ lệ và toàn bộ khung hình. Áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã xem ảnh, đối chiếu tên, tác giả và giấy phép mở 23/12/2026.",
           "sha256": "bcb7cfd0125ad733046fc731a255d3c51eb85531aa9f0927b36782ba9c2e352b"
-        }
+        },
+        "brief": "Người thợ tạo sản phẩm đá bằng đôi tay khéo léo. Cần phân biệt nguyên liệu sản xuất với núi đá được bảo vệ."
       }
     ],
     "featuredCardId": "g5-station-4-2"
@@ -3491,7 +3548,8 @@
           "sha256": "bdd8b0cdeb38afce93e0771e8997699dd62c5dc13f09de933b9abae63d631151"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Đằng sau sắc màu của lụa Mã Châu là công sức trồng dâu, nuôi tằm, kéo tơ và dệt vải."
       },
       {
         "id": "g5-lua-ma-chau-2",
@@ -3606,7 +3664,8 @@
           "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Cùng quan sát lá và thân sâm Ngọc Linh, loài cây quý gắn với việc bảo tồn nguồn gen. Ảnh tham khảo ngoài Đà Nẵng."
       },
       {
         "id": "g5-station-5-2",
@@ -3637,7 +3696,8 @@
           "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
           "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
-        }
+        },
+        "brief": "Tán rừng và độ ẩm giúp ta hiểu môi trường sống của cây sâm, vì vậy giữ rừng cũng là giữ nguồn gen."
       },
       {
         "id": "g5-station-5-3",
@@ -3668,7 +3728,8 @@
           "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
           "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
           "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
-        }
+        },
+        "brief": "Vườn bảo tồn Trà Linh gắn việc phát triển giống sâm với bảo vệ rừng, nghiên cứu và chăm sóc lâu dài."
       },
       {
         "id": "g5-station-5-4",
@@ -3718,7 +3779,8 @@
           "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
         },
         "sourceUrl": null,
-        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
+        "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành.",
+        "brief": "Kiến thức bản địa và nghiên cứu giúp tìm hiểu dược liệu. Hãy phân biệt chứng cứ khoa học với lời quảng cáo."
       }
     ],
     "featuredCardId": "g5-station-5-3"

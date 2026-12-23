@@ -48,3 +48,30 @@
 .guided-source{align-items:center;gap:4px}
 
 .guided-context-notice{font-size:12px;color:#85541a;font-weight:700}
+
+/* Picture-first classroom layout: reserve more space for the real photograph.
+   The image is always contained, never cropped, distorted or animated. */
+@media(min-width:701px){
+  .guided-dialog{width:min(1800px,calc(100vw - 14px));height:min(1050px,calc(100dvh - 14px));border-radius:14px}
+  .guided-header{padding:7px 15px;gap:8px}
+  .guided-titlebox h2{font-size:clamp(19px,1.6vw,25px)}
+  .guided-titlebox p{font-size:clamp(12px,1vw,15px);margin-top:1px}
+  .guided-close{min-height:38px}
+  .guided-toolbar{padding:6px 12px 0}
+  .guided-select select{min-height:35px;font-size:14px}
+  .guided-body{grid-template-columns:minmax(0,2.25fr) minmax(0,1fr);gap:12px;padding:8px 12px}
+  .guided-photo{min-height:180px}
+  .guided-copy{padding:14px}
+  .guided-copy h3{font-size:clamp(21px,2.1vw,31px);line-height:1.17;margin:0 0 10px}
+  .guided-lead{font-size:clamp(17px,1.4vw,21px);line-height:1.42;margin:0 0 12px}
+  .guided-prompt{padding:10px;font-size:clamp(15px,1.25vw,19px);line-height:1.35}
+  .guided-prompt p{margin-top:4px}
+  .guided-figure figcaption{gap:1px;font-size:12px;line-height:1.25}
+  .guided-footer{padding:5px 12px 7px}
+  .guided-control{min-height:36px;padding:5px 12px}
+  .guided-zoom .guided-body{padding:5px 10px}
+}
+@media(max-width:700px){
+  .guided-photo{height:clamp(190px,40dvh,340px)}
+  .guided-lead{margin-bottom:9px}
+}

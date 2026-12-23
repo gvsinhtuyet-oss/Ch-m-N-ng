@@ -1,166 +1,191 @@
 {
   "stations": 25,
   "cards": 159,
-  "cardsWithPhoto": 67,
-  "cardsWithoutPhoto": 92,
+  "cardsWithPhoto": 68,
+  "cardsWithoutPhoto": 91,
   "reviewOnlyCards": 44,
-  "cardsWithAnyPreviewPhoto": 111,
-  "cardsWithoutAnyPreviewPhoto": 48,
+  "cardsWithAnyPreviewPhoto": 112,
+  "cardsWithoutAnyPreviewPhoto": 47,
   "stationsWithPhoto": 23,
   "stationsWithAnyPreviewPhoto": 25,
-  "uniquePhotoPaths": 58,
-  "newPhotoFiles": 27,
+  "uniquePhotoPaths": 59,
+  "newPhotoFiles": 29,
   "sourceLinks": 58,
   "stationBreakdown": {
     "g1-station-1": {
       "title": "Quê hương em",
       "cards": 5,
       "withPhoto": 3,
-      "withReviewPhoto": 0
+      "withReviewPhoto": 0,
+      "featured": "Cầu Rồng"
     },
     "g1-station-4": {
       "title": "Thành Điện Hải",
       "cards": 5,
       "withPhoto": 3,
-      "withReviewPhoto": 0
+      "withReviewPhoto": 0,
+      "featured": "Tường thành và hào nước"
     },
     "g1-station-2": {
       "title": "Trò chơi dân gian",
       "cards": 5,
       "withPhoto": 2,
-      "withReviewPhoto": 1
+      "withReviewPhoto": 1,
+      "featured": "Kéo co"
     },
     "g1-station-3": {
       "title": "Những dòng suối ở thành phố Đà Nẵng",
       "cards": 12,
       "withPhoto": 3,
-      "withReviewPhoto": 7
+      "withReviewPhoto": 7,
+      "featured": "Thác Tiên"
     },
     "g1-station-5": {
       "title": "Món ăn truyền thống",
       "cards": 6,
       "withPhoto": 3,
-      "withReviewPhoto": 3
+      "withReviewPhoto": 3,
+      "featured": "Cao lầu Hội An"
     },
     "g2-station-4": {
       "title": "Di sản văn hóa thế giới Hội An",
       "cards": 6,
       "withPhoto": 6,
-      "withReviewPhoto": 0
+      "withReviewPhoto": 0,
+      "featured": "Làng mộc Kim Bồng"
     },
     "g2-station-3": {
       "title": "Nhà thờ Nguyễn Văn Thoại – Nhà lưu niệm Huỳnh Thúc Kháng",
       "cards": 4,
       "withPhoto": 2,
-      "withReviewPhoto": 2
+      "withReviewPhoto": 2,
+      "featured": "Kênh Thoại Hà"
     },
     "g2-station-5": {
       "title": "Lễ hội truyền thống ở thành phố Đà Nẵng",
       "cards": 7,
       "withPhoto": 1,
-      "withReviewPhoto": 5
+      "withReviewPhoto": 5,
+      "featured": "Cầu ngư"
     },
     "g2-station-2": {
       "title": "Cù Lao Chàm – Khu bảo tồn thiên nhiên Sơn Trà",
       "cards": 6,
       "withPhoto": 2,
-      "withReviewPhoto": 1
+      "withReviewPhoto": 1,
+      "featured": "Sơn Trà và voọc chà vá chân nâu"
     },
     "g2-station-1": {
       "title": "Chiếu Cẩm Nê – Chiếu Bàn Thạch",
       "cards": 5,
       "withPhoto": 0,
-      "withReviewPhoto": 4
+      "withReviewPhoto": 4,
+      "featured": "Khung dệt chiếu"
     },
     "g3-station-2": {
       "title": "Hoàng Diệu – Phan Châu Trinh",
       "cards": 4,
       "withPhoto": 4,
-      "withReviewPhoto": 0
+      "withReviewPhoto": 0,
+      "featured": "Trần Quý Cáp"
     },
     "g3-station-3": {
       "title": "Cộng đồng các dân tộc ở thành phố Đà Nẵng",
       "cards": 5,
       "withPhoto": 3,
-      "withReviewPhoto": 2
+      "withReviewPhoto": 2,
+      "featured": "Nhà Gươl"
     },
     "g3-station-1": {
       "title": "Bãi biển Mỹ Khê – Bãi biển Bàn Than",
       "cards": 25,
-      "withPhoto": 7,
-      "withReviewPhoto": 1
+      "withPhoto": 8,
+      "withReviewPhoto": 1,
+      "featured": "An Bàng"
     },
     "g3-station-4": {
       "title": "Nước mắm Nam Ô",
       "cards": 5,
       "withPhoto": 1,
-      "withReviewPhoto": 2
+      "withReviewPhoto": 2,
+      "featured": "Cá cơm và muối"
     },
     "g3-station-5": {
       "title": "Nghề đan thuyền thúng ở Sơn Trà",
       "cards": 4,
       "withPhoto": 2,
-      "withReviewPhoto": 0
+      "withReviewPhoto": 0,
+      "featured": "Thuyền thúng trên biển Non Nước"
     },
     "g4-station-1": {
       "title": "Thiên nhiên và con người Đà Nẵng",
       "cards": 6,
       "withPhoto": 5,
-      "withReviewPhoto": 1
+      "withReviewPhoto": 1,
+      "featured": "Sông Cổ Cò"
     },
     "g4-station-3": {
       "title": "Tìm hiểu một số hoạt động kinh tế Đà Nẵng",
       "cards": 6,
       "withPhoto": 3,
-      "withReviewPhoto": 2
+      "withReviewPhoto": 2,
+      "featured": "Chợ Cồn"
     },
     "g4-station-2": {
       "title": "Khu đền tháp Mỹ Sơn – Bảo tàng Điêu khắc Chăm Đà Nẵng",
       "cards": 6,
       "withPhoto": 5,
-      "withReviewPhoto": 0
+      "withReviewPhoto": 0,
+      "featured": "Tháp Chiên Đàn"
     },
     "g4-thu-bon-hon-kem": {
       "title": "Sông Thu Bồn – Hòn Kẽm Đá Dừng",
       "cards": 5,
       "withPhoto": 3,
-      "withReviewPhoto": 0
+      "withReviewPhoto": 0,
+      "featured": "Cửa Đại"
     },
     "g4-station-4": {
       "title": "Nghề đúc đồng ở Phước Kiều",
       "cards": 5,
       "withPhoto": 1,
-      "withReviewPhoto": 1
+      "withReviewPhoto": 1,
+      "featured": "Giữ nghề đúc đồng"
     },
     "g5-ky-anh-me-nhu": {
       "title": "Địa đạo Kỳ Anh – Khu lưu niệm Mẹ Nhu và 07 Dũng sĩ Thanh Khê",
       "cards": 4,
       "withPhoto": 0,
-      "withReviewPhoto": 4
+      "withReviewPhoto": 4,
+      "featured": "Đình Thạch Tân"
     },
     "g5-station-3": {
       "title": "Bà Nà – Hải Vân Quan",
       "cards": 4,
       "withPhoto": 3,
-      "withReviewPhoto": 1
+      "withReviewPhoto": 1,
+      "featured": "Đèo Hải Vân"
     },
     "g5-station-4": {
       "title": "Danh thắng Ngũ Hành Sơn",
       "cards": 9,
       "withPhoto": 3,
-      "withReviewPhoto": 2
+      "withReviewPhoto": 2,
+      "featured": "Huyền Không"
     },
     "g5-lua-ma-chau": {
       "title": "Lụa Mã Châu",
       "cards": 5,
       "withPhoto": 1,
-      "withReviewPhoto": 2
+      "withReviewPhoto": 2,
+      "featured": "Tơ và hoa văn"
     },
     "g5-station-5": {
       "title": "Sâm Ngọc Linh",
       "cards": 5,
       "withPhoto": 1,
-      "withReviewPhoto": 3
+      "withReviewPhoto": 3,
+      "featured": "Vườn bảo tồn Trà Linh"
     }
   }
 }

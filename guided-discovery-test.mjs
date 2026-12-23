@@ -58,6 +58,7 @@ test('Review-only references remain separate; complete 25-station teaching previ
  assert.equal(open,report.cardsWithPhoto);assert.equal(refs,report.reviewOnlyCards);
  assert.equal(open+refs,report.cardsWithAnyPreviewPhoto);
  assert.ok(Object.values(data).every(s=>s.cards.some(c=>c.photo||c.referencePhoto)));
+ assert.ok(Object.values(data).every(s=>s.cards.some(c=>c.id===s.featuredCardId&&(c.photo||c.referencePhoto))));
  assert.equal(report.stationsWithAnyPreviewPhoto,25);
  const ui=readFileSync('src/components/station/GuidedDiscovery.tsx','utf8');
  assert.ok(ui.includes("import.meta.env.VITE_GUIDED_REVIEW_IMAGES==='1'"));

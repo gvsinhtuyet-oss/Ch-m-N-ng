@@ -25,3 +25,7 @@ Các số liệu ở phần trên là mốc lần đầu. Số liệu mới nh�
 - Lời dẫn và câu hỏi gợi mở trọng tâm cho từng trạm, xem `guided-teaching-guide-2026-12-23.md` (25 nội dung gợi ý), số liệu và nguồn mới chi tiết trong `guided-discovery-phase3-2026-12-23.json`.
 - Dữ liệu chạy thực tế `guidedDiscoveryData.json` đã được chỉnh tay sau bước sinh bản đầu; không chạy lại script sinh bản cũ rồi ghi đè.
 - Không thay đổi Firebase, API, kết quả học tập, hộ chiếu hoặc phần chính của tiết học. Bản thử nghiệm không đồng nghĩa phát hành chính thức.
+
+### Chốt nội dung ưu tiên
+
+Bổ sung 2 ảnh gốc nữa: biển Xuân Thiều (tư liệu 2006, không đại diện hiện trạng) và bản rõ hơn của cầu/sông Cổ Cò. Tổng mới nhất: 12 ảnh mới hoặc nâng chất lượng; 68 mục có hồ sơ sử dụng, 44 mục tư liệu chỉ nghiệm thu, 112 mục có ảnh trong bản nội bộ, 47 còn thiếu. Mỗi trạm có một mục mở rộng ưu tiên đề xuất, ưu tiên ảnh đủ quyền hiển thị theo cấu hình, không bắt học sinh đọc tất cả. Mở ngay nội dung gợi ý phù hợp nếu có ảnh; nếu chưa thì dùng nội dung có ảnh được phép khác.

@@ -1,5 +1,5 @@
 import React, {useEffect, useRef, useState} from 'react';
-import {Lightbulb, ChevronLeft, ChevronRight, Maximize2, Minimize2, ImageOff, X} from 'lucide-react';
+import {Lightbulb, ChevronLeft, ChevronRight, Maximize2, Minimize2, ImageOff, X, ExternalLink} from 'lucide-react';
 import {LessonOverlay} from '../common/LessonOverlay';
 import {LearningImage} from '../LearningImage';
 import {audioService} from '../../services/AudioService';
@@ -8,13 +8,17 @@ import './GuidedDiscovery.css';
 
 export type GuidePhoto = {src:string; caption:string; author:string; license:string; licenseUrl:string|null; sourceUrl:string|null;changes:string;review:string;sha256:string};
 export type GuideCard = {id:string;title:string;lead:string;prompt:string;photo:GuidePhoto|null;referencePhoto?:GuidePhoto|null;sourceUrl:string|null;sourceNote:string};
-export type GuideStation = {title:string;grade:number;cards:GuideCard[]};
+export type GuideStation = {title:string;grade:number;cards:GuideCard[];featuredCardId?:string};
 export const guidedCatalog: Record<string,GuideStation> = catalog;
 // Review images exist in the legacy app but have not passed reuse-rights review.
 // Default production builds must never opt into this internal QA mode.
 const referenceMode=import.meta.env.VITE_GUIDED_REVIEW_IMAGES==='1';
 const visiblePhoto=(card:GuideCard)=>card.photo||(referenceMode?card.referencePhoto:null)||null;
-const firstPhotoIndex=(cards:GuideCard[])=>Math.max(0,cards.some(c=>c.photo)?cards.findIndex(c=>c.photo):cards.findIndex(c=>visiblePhoto(c)));
+const firstPhotoIndex=(station:GuideStation)=>{
+  const cards=station.cards;
+  const featured=cards.findIndex(c=>c.id===station.featuredCardId&&visiblePhoto(c));
+  return featured>=0?featured:Math.max(0,cards.some(c=>c.photo)?cards.findIndex(c=>c.photo):cards.findIndex(c=>visiblePhoto(c)));
+};
 
 export function GuidedDiscovery({id}:{id:string}) {
   const [open,setOpen]=useState(false);
@@ -30,7 +34,7 @@ export function GuidedDiscovery({id}:{id:string}) {
 export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
   const station=guidedCatalog[id];
   const cards=station.cards;
-  const [index,setIndex]=useState(()=>firstPhotoIndex(cards));
+  const [index,setIndex]=useState(()=>firstPhotoIndex(station));
   const [zoom,setZoom]=useState(false);
   const dialog=useRef<HTMLDialogElement>(null);
   const firstButton=useRef<HTMLButtonElement>(null);
@@ -105,7 +109,7 @@ export function GuidedPanel({id,close}:{id:string;close:()=>void}) {
         <p className="guided-lead">{card.lead}</p>
         <div className="guided-prompt"><strong>Câu hỏi gợi mở</strong><p>{card.prompt}</p></div>
         {!photo&&<p className="guided-no-photo"><ImageOff size={19} aria-hidden="true"/> Chưa có ảnh riêng đủ hồ sơ sử dụng.</p>}
-        {card.sourceUrl&&<a className="guided-source" href={card.sourceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">Nguồn tìm hiểu ↗</a>}
+        {card.sourceUrl&&<a className="guided-source" href={card.sourceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">Nguồn tìm hiểu <ExternalLink size={13} aria-hidden="true"/></a>}
       </article>}
     </div>
     <footer className="guided-footer">

@@ -78,7 +78,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g1-station-1-2"
   },
   "g1-station-4": {
     "title": "Thành Điện Hải",
@@ -159,7 +160,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g1-station-4-2"
   },
   "g1-station-2": {
     "title": "Trò chơi dân gian",
@@ -241,7 +243,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g1-station-2-2"
   },
   "g1-station-3": {
     "title": "Những dòng suối ở thành phố Đà Nẵng",
@@ -462,7 +465,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g1-station-3-11"
   },
   "g1-station-5": {
     "title": "Món ăn truyền thống",
@@ -494,7 +498,7 @@
         "prompt": "Em tìm một điểm giống và một điểm khác giữa cao lầu và mì Quảng.",
         "photo": {
           "src": "/learning/discovery/guided/cao-lau-hd.webp",
-          "caption": "Một tô cao lầu Hội An. (Ảnh tư liệu: 25 April 2009.)",
+          "caption": "Một tô cao lầu Hội An. (Ảnh tư liệu: 25/4/2009.)",
           "author": "Dragfyre",
           "license": "CC BY-SA 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -585,7 +589,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g1-station-5-2"
   },
   "g2-station-4": {
     "title": "Di sản văn hóa thế giới Hội An",
@@ -598,7 +603,7 @@
         "prompt": "Cầu có mái che khác cầu em đi hằng ngày ở điểm nào?",
         "photo": {
           "src": "/learning/discovery/guided/chua-cau-2024-hd.webp",
-          "caption": "Chùa Cầu Hội An sau trùng tu, ngày 1/8/2024. (Ảnh tư liệu: 1 August 2024, 17:37:39.)",
+          "caption": "Chùa Cầu Hội An sau trùng tu, ngày 1/8/2024. (Ảnh tư liệu: 1/8/2024, 17:37:39.)",
           "author": "Chainwit.",
           "license": "CC BY 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -617,7 +622,7 @@
         "prompt": "Em chỉ hai chi tiết khác với nhà ở hiện đại.",
         "photo": {
           "src": "/learning/discovery/guided/tan-ky-hd.webp",
-          "caption": "Không gian bên trong nhà cổ Tấn Ký ở Hội An. (Ảnh tư liệu: 31 July 2025, 09:46:31.)",
+          "caption": "Không gian bên trong nhà cổ Tấn Ký ở Hội An. (Ảnh tư liệu: 31/7/2025, 09:46:31.)",
           "author": "YukioSanjo",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -674,7 +679,7 @@
         "prompt": "Em quan sát bàn tay, dụng cụ và sản phẩm. Theo em người thợ cần rèn luyện điều gì?",
         "photo": {
           "src": "/learning/discovery/guided/kim-bong-hd.webp",
-          "caption": "Người thợ mộc ở làng Kim Bồng. (Ảnh tư liệu: 8 March 2010.)",
+          "caption": "Người thợ mộc ở làng Kim Bồng. (Ảnh tư liệu: 8/3/2010.)",
           "author": "Dragfyre",
           "license": "CC BY-SA 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -705,7 +710,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g2-station-4-5"
   },
   "g2-station-3": {
     "title": "Nhà thờ Nguyễn Văn Thoại – Nhà lưu niệm Huỳnh Thúc Kháng",
@@ -789,7 +795,8 @@
           "sha256": "c5bb9387e5c5d52480aacf9d7e88e64291c6d766fb33934d9da73a5075c8f0fb"
         }
       }
-    ]
+    ],
+    "featuredCardId": "g2-station-3-3"
   },
   "g2-station-5": {
     "title": "Lễ hội truyền thống ở thành phố Đà Nẵng",
@@ -923,7 +930,8 @@
         "sourceUrl": "https://danangfantasticity.com/en/le-hoi-truyen-thong/le-hoi-ba-thu-bon",
         "sourceNote": "Nguồn đọc tham khảo"
       }
-    ]
+    ],
+    "featuredCardId": "g2-station-5-1"
   },
   "g2-station-2": {
     "title": "Cù Lao Chàm – Khu bảo tồn thiên nhiên Sơn Trà",
@@ -1014,7 +1022,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g2-station-2-5"
   },
   "g2-station-1": {
     "title": "Chiếu Cẩm Nê – Chiếu Bàn Thạch",
@@ -1109,7 +1118,8 @@
         "sourceUrl": "https://danangfantasticity.com/nghe-thu-cong-truyen-thong-da-nang/lang-nghe-det-chieu-tai-da-nang",
         "sourceNote": "Nguồn đọc tham khảo"
       }
-    ]
+    ],
+    "featuredCardId": "g2-station-1-4"
   },
   "g3-station-2": {
     "title": "Hoàng Diệu – Phan Châu Trinh",
@@ -1191,7 +1201,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g3-station-2-3"
   },
   "g3-station-3": {
     "title": "Cộng đồng các dân tộc ở thành phố Đà Nẵng",
@@ -1294,7 +1305,8 @@
           "sha256": "9a05afb291e0478408bea9778de199276cc2aaa7dd432de050141e495a6826fb"
         }
       }
-    ]
+    ],
+    "featuredCardId": "g3-station-3-2"
   },
   "g3-station-1": {
     "title": "Bãi biển Mỹ Khê – Bãi biển Bàn Than",
@@ -1360,11 +1372,21 @@
       {
         "id": "g3-station-1-4",
         "title": "Xuân Thiều",
-        "lead": "Bãi biển Xuân Thiều là một cái tên ở vùng ven vịnh Đà Nẵng. Hãy định vị vùng biển trên bản đồ cùng cô và tìm hiểu cảnh quan từ tư liệu.",
-        "prompt": "Em chỉ vị trí vùng biển phía bắc trên sơ đồ.",
-        "photo": null,
-        "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/kham-pha-nhung-bai-bien-dep-nhat-the-gioi-o-da-nang-i",
-        "sourceNote": "Nguồn đọc tham khảo"
+        "lead": "Mời em ghé Xuân Thiều qua một bức ảnh tư liệu năm 2006. Dải cát và mặt nước yên bình gợi cho ta một góc biển phía tây thành phố. Cảnh quan thay đổi theo thời gian, vì vậy hãy cùng giữ gìn bãi biển bằng những việc nhỏ.",
+        "prompt": "Em tìm phần cát và phần nước. Nêu một việc giúp giữ bãi biển sạch đẹp.",
+        "photo": {
+          "src": "/learning/discovery/guided/xuan-thieu-hd.webp",
+          "caption": "Bãi biển Xuân Thiều (Red Beach), ảnh tư liệu ngày 30/10/2006; không phản ánh hiện trạng bãi biển hôm nay.",
+          "author": "Colin W",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ARed_Beach%2C_near_Da_Nang_-_panoramio.jpg",
+          "changes": "Chuyển WebP, thu nhỏ tối đa 1920 px; giữ tỷ lệ, không cắt ghép, không dùng AI.",
+          "review": "Đối chiếu mô tả, tác giả, giấy phép trên Wikimedia Commons và quan sát ảnh gốc ngày 23/12/2026.",
+          "sha256": "cd4b5b327bf8482625a31ab9a52a7e58923596be57076bc346090513787272e5"
+        },
+        "sourceUrl": "https://visitdanang.travel/vi/bai-bien-xuan-thieu",
+        "sourceNote": "Cổng thông tin du lịch địa phương – tên Xuân Thiều, còn gọi biển Đỏ."
       },
       {
         "id": "g3-station-1-5",
@@ -1606,7 +1628,8 @@
         "sourceUrl": "https://baodanang.vn/bai-bien-rang-nui-thanh-thien-duong-bien-hoang-so-phia-nam-quang-nam-3157087.html",
         "sourceNote": "Nguồn đọc tham khảo"
       }
-    ]
+    ],
+    "featuredCardId": "g3-station-1-20"
   },
   "g3-station-4": {
     "title": "Nước mắm Nam Ô",
@@ -1689,7 +1712,8 @@
         "sourceUrl": "https://baodanang.vn/san-xuat-nuoc-mam-truyen-thong-thua-tren-san-nha-3014134.html",
         "sourceNote": "Nguồn đọc tham khảo"
       }
-    ]
+    ],
+    "featuredCardId": "g3-station-4-2"
   },
   "g3-station-5": {
     "title": "Nghề đan thuyền thúng ở Sơn Trà",
@@ -1751,7 +1775,8 @@
         "sourceUrl": "https://namphuoc.danang.gov.vn/chi-tiet-tin/group/119/nid/4788/nam-phuoc-dua-du-lich-cong-dong-tra-nhieu-tiep-can-thi-truong-lu-hanh",
         "sourceNote": "Nguồn đọc tham khảo"
       }
-    ]
+    ],
+    "featuredCardId": "g3-station-5-2"
   },
   "g4-station-1": {
     "title": "Thiên nhiên và con người Đà Nẵng",
@@ -1820,15 +1845,15 @@
         "lead": "Quan sát ảnh cầu bắc qua sông Cổ Cò, em có thể nhận ra vai trò kết nối của các công trình qua sông.",
         "prompt": "Em giải thích vì sao cầu cần thiết.",
         "photo": {
-          "src": "/learning/discovery/reviewed/song-co-co.webp",
-          "caption": "Cầu Cổ Cò bắc qua sông Cổ Cò ở Hòa Hải, 06/05/2025; ảnh cầu và khu vực ven sông.",
+          "src": "/learning/discovery/guided/co-co-hd.webp",
+          "caption": "Cầu Cổ Cò bắc qua sông Cổ Cò ở Hòa Hải, tháng 5/2025.",
           "author": "Lê Huỳnh Bộ",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "700706bcdb44ece49e26aea8059fb651e09417060bbce9edd0d6c729aff929ab"
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AC%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
+          "changes": "Chuyển WebP, thu nhỏ tối đa 1920 px; giữ tỷ lệ, không cắt ghép, không dùng AI.",
+          "review": "Đối chiếu mô tả, tác giả, giấy phép trên Wikimedia Commons và quan sát ảnh gốc ngày 23/12/2026.",
+          "sha256": "12ead482d432e56ba8b81dc52a71a7c590a67f01dedc2e7a28d2449012abaacf"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -1872,7 +1897,8 @@
           "sha256": "93166311c0938e00827f0be4387cde9047e2cee28afddbe0d13a17343586074e"
         }
       }
-    ]
+    ],
+    "featuredCardId": "g4-station-1-4"
   },
   "g4-station-3": {
     "title": "Tìm hiểu một số hoạt động kinh tế Đà Nẵng",
@@ -1984,7 +2010,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g4-station-3-2"
   },
   "g4-station-2": {
     "title": "Khu đền tháp Mỹ Sơn – Bảo tàng Điêu khắc Chăm Đà Nẵng",
@@ -2035,7 +2062,7 @@
         "prompt": "Em mô tả hình dáng, màu gạch và các phần còn lại của tháp.",
         "photo": {
           "src": "/learning/discovery/guided/chien-dan-hd.webp",
-          "caption": "Tháp Chăm Chiên Đàn. (Ảnh tư liệu: 11 June 2010 (original upload date).)",
+          "caption": "Tháp Chăm Chiên Đàn. (Ảnh tư liệu: 11/6/2010 (original upload date).)",
           "author": "Nguyễn Đông Sơn at Vietnamese Wikipedia",
           "license": "CC BY-SA 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -2054,7 +2081,7 @@
         "prompt": "Em tìm điểm giống và khác giữa tháp Khương Mỹ và Chiên Đàn.",
         "photo": {
           "src": "/learning/discovery/guided/khuong-my-hd.webp",
-          "caption": "Tháp Chăm Khương Mỹ. (Ảnh tư liệu: 11 June 2010 (original upload date).)",
+          "caption": "Tháp Chăm Khương Mỹ. (Ảnh tư liệu: 11/6/2010 (original upload date).)",
           "author": "Original uploader was Nguyễn Đông Sơn at vi.wikipedia",
           "license": "CC BY-SA 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -2073,7 +2100,7 @@
         "prompt": "Em nhận ra hình dáng tháp có gì khác hai cụm tháp trước?",
         "photo": {
           "src": "/learning/discovery/guided/bang-an-hd.webp",
-          "caption": "Tháp Chăm Bằng An. (Ảnh tư liệu: 18 April 2010 (original upload date).)",
+          "caption": "Tháp Chăm Bằng An. (Ảnh tư liệu: 18/4/2010 (original upload date).)",
           "author": "Dongson*vmvn at Vietnamese Wikipedia",
           "license": "CC BY-SA 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -2094,7 +2121,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g4-station-2-3"
   },
   "g4-thu-bon-hon-kem": {
     "title": "Sông Thu Bồn – Hòn Kẽm Đá Dừng",
@@ -2175,7 +2203,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g4-thu-bon-hon-kem-4"
   },
   "g4-station-4": {
     "title": "Nghề đúc đồng ở Phước Kiều",
@@ -2247,7 +2276,8 @@
           "sha256": "bb46b6fc3110ab79b9ef02f74d5a549d3436c943a95f172f780682f7c670d272"
         }
       }
-    ]
+    ],
+    "featuredCardId": "g4-station-4-5"
   },
   "g5-ky-anh-me-nhu": {
     "title": "Địa đạo Kỳ Anh – Khu lưu niệm Mẹ Nhu và 07 Dũng sĩ Thanh Khê",
@@ -2333,7 +2363,8 @@
           "sha256": "f2ed60bf05aa0b2dd209bc441e055f98b560491c9ff4c1f8883386cdbb748d55"
         }
       }
-    ]
+    ],
+    "featuredCardId": "g5-ky-anh-me-nhu-2"
   },
   "g5-station-3": {
     "title": "Bà Nà – Hải Vân Quan",
@@ -2416,7 +2447,8 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g5-station-3-3"
   },
   "g5-station-4": {
     "title": "Danh thắng Ngũ Hành Sơn",
@@ -2555,7 +2587,8 @@
           "sha256": "b0d4369520191bfa69d1bf3e8bf0a0419df0ffbe777b39b89494d6d07c46558d"
         }
       }
-    ]
+    ],
+    "featuredCardId": "g5-station-4-2"
   },
   "g5-lua-ma-chau": {
     "title": "Lụa Mã Châu",
@@ -2638,7 +2671,8 @@
         "sourceUrl": "https://danang.gov.vn/vi/web/dng/w/lang-nghe-det-vai-to-lua-ma-chau-cham-vao-soi-to-ngan-nam-xu-quang",
         "sourceNote": "Nguồn đọc tham khảo"
       }
-    ]
+    ],
+    "featuredCardId": "g5-lua-ma-chau-3"
   },
   "g5-station-5": {
     "title": "Sâm Ngọc Linh",
@@ -2732,6 +2766,7 @@
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       }
-    ]
+    ],
+    "featuredCardId": "g5-station-5-3"
   }
 }

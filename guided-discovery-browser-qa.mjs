@@ -42,7 +42,7 @@ try{
     assert.equal(await page.$$eval('dialog[open]',d=>d.length),1);
     assert.equal(await page.$$eval('dialog nav',d=>d.length),0);
     assert.equal(await page.$$eval('dialog button',b=>b.some(el=>/Nghe nội dung|Thuyết minh/.test(el.textContent))),false);
-    const s=data[id];const initial=Math.max(0,s.cards.some(c=>c.photo)?s.cards.findIndex(c=>c.photo):s.cards.findIndex(c=>visiblePhoto(c)));
+    const s=data[id];const featured=s.cards.findIndex(c=>c.id===s.featuredCardId&&visiblePhoto(c));const initial=featured>=0?featured:Math.max(0,s.cards.some(c=>c.photo)?s.cards.findIndex(c=>c.photo):s.cards.findIndex(c=>visiblePhoto(c)));
     assert.equal(await page.$eval('.guided-copy h3',h=>h.textContent),s.cards[initial].title);
     assert.ok(await page.$eval('dialog',d=>d.getBoundingClientRect().right<=innerWidth+1&&d.getBoundingClientRect().bottom<=innerHeight+1&&d.scrollWidth<=d.clientWidth+1));
     if(visiblePhoto(s.cards[initial])){

@@ -82,3 +82,13 @@ test('Teacher integration renders in existing dashboard without backend or progr
  assert.doesNotMatch(ui,/fetch\(|progressService|authService|studentSyncService|Firestore/);
  assert.match(ui,/InteractiveGeoMap/);assert.match(ui,/playRecordedNarration/);assert.match(ui,/DẠY NGAY/);
 });
+
+test('Reviewed caves and heritage photos are available in the teacher gallery without changing originals',()=>{
+ for(const [id,files] of [['hoi-an-cong-trinh',['chua-cau']],['g4-station-2-textbook-point-1',['my-son']],['nghs-hang-dong-chua',['huyen-khong','am-phu']]] as const){
+  const s=catalog.find(s=>s.hotspots.some(h=>h.id===id))!;
+  const h=s.hotspots.find(h=>h.id===id)!;
+  const photos=teachingPhotoSet(s,h);
+  for(const file of files)assert.ok(photos.some(p=>p.src==='/learning/discovery/reviewed/'+file+'.jpg'),file);
+ }
+ assert.equal(JSON.stringify(catalog),original);
+});

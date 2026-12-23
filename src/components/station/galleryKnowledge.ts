@@ -406,3 +406,41 @@ export const galleryPhotoCredits: Record<string, GalleryPhotoCredit> = {
     "manifest": "content-review/real-photos-followup-2026-10-25.json"
   }
 };
+
+// Historical credit rows for retired bindings remain available for audit.
+import {grade3MediaBySrc} from '../../data/grade3Media';
+import {grade45MediaBySrc} from '../../data/grade45Media';
+import {grade5MediaBySrc} from '../../data/grade5Media';
+for(const [src,manifest] of [
+ ['/learning/grade3/photos/nam-o.webp','src/data/grade3Media.ts'],
+ ['/learning/grade3/photos/co-tu-costumes.webp','src/data/grade3Media.ts'],
+ ['/learning/grade45/photos/ma-chau.webp','src/data/grade45Media.ts'],
+ ['/learning/grade5/photos/hai-van-2024.webp','src/data/grade5Media.ts']
+]){
+ const m=grade3MediaBySrc(src)||grade45MediaBySrc(src)||grade5MediaBySrc(src);
+ if(m)galleryPhotoCredits[src]={caption:m.caption,author:m.author,sourceUrl:m.sourceUrl,license:m.license,licenseUrl:m.licenseUrl,changes:m.changes,manifest};
+}
+
+const reviewedPhotos:Record<string, GalleryPhotoCredit> = {
+  '/learning/discovery/reviewed/huyen-khong.jpg':{
+    caption:'Không gian trong động Huyền Không, Thủy Sơn, Ngũ Hành Sơn (ảnh 01/08/2024).',
+    author:'Chainwit.',sourceUrl:'https://commons.wikimedia.org/wiki/File:Da_Nang_-_%C3%90%E1%BB%99ng_Huy%E1%BB%81n_Kh%C3%B4ng_(2024)_-_img_07.jpg',
+    license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
+    manifest:'content-review/discovery-gallery-2026-12-23.md'},
+  '/learning/discovery/reviewed/am-phu.jpg':{
+    caption:'Một pho tượng trong động Âm Phủ, ngọn Thủy Sơn (ảnh 29/07/2018); không phải toàn cảnh hang động.',
+    author:'Christophe95',sourceUrl:'https://commons.wikimedia.org/wiki/File:Thuy_Son_Am_Phu_Cave_2.jpg',
+    license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',
+    manifest:'content-review/discovery-gallery-2026-12-23.md'},
+  '/learning/discovery/reviewed/my-son.jpg':{
+    caption:'Tháp gạch tại Khu đền tháp Mỹ Sơn (ảnh 03/04/2024).',
+    author:'© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)',sourceUrl:'https://commons.wikimedia.org/wiki/File:2024-04-03-My_Son-3824.jpg',
+    license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',
+    manifest:'content-review/discovery-gallery-2026-12-23.md'},
+  '/learning/discovery/reviewed/chua-cau.jpg':{
+    caption:'Chùa Cầu, Hội An sau đợt trùng tu (ảnh 01/08/2024).',
+    author:'Chainwit.',sourceUrl:'https://commons.wikimedia.org/wiki/File:2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_(Ch%C3%B9a_C%E1%BA%A7u)_after_renovation_-_img_03.jpg',
+    license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
+    manifest:'content-review/discovery-gallery-2026-12-23.md'}
+};
+for(const [src,credit] of Object.entries(reviewedPhotos))galleryPhotoCredits[src]={...credit,changes:'Bản JPEG cạnh dài 1280 px do Wikimedia cung cấp; giữ nguyên tệp tải, không cắt ghép.'};

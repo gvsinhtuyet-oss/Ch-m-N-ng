@@ -7,6 +7,7 @@ import {LearningImage} from '../LearningImage';
 import {LessonOverlay} from '../common/LessonOverlay';
 import {audioService} from '../../services/AudioService';
 import {connections, places, themes} from './discovery';
+import {ChevronLeft,ChevronRight,Maximize2,Minimize2,ImageOff,Volume2} from 'lucide-react';
 
 const topics:Record<string,string>={
  'g1-station-1':'Quê hương','g1-station-2':'Trò chơi','g1-station-3':'Suối và thác','g1-station-4':'Di tích','g1-station-5':'Món ngon',
@@ -75,8 +76,8 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
       if(last instanceof HTMLElement) last.focus();
     };
   },[]);
-  return <dialog ref={modal} tabIndex={-1} aria-label="Khám phá thêm" onCancel={close}
-    className="cdn-extra" style={{position:'fixed',inset:0,zIndex:99999,boxSizing:'border-box',margin:'auto',width:'92vw',maxWidth:540,maxHeight:'85vh',padding:0,border:0,borderRadius:20,color:'#123e54',background:'#f4fcff',overflow:'auto',overscrollBehavior:'contain'}}>
+  return <dialog ref={modal} tabIndex={-1} aria-label="Khám phá thêm" onCancel={event=>{event.preventDefault();close();}}
+    className={'cdn-extra'+(page===4?' cdn-gallery-mode':'')} style={{position:'fixed',inset:0,zIndex:99999,boxSizing:'border-box',margin:'auto',width:'92vw',maxWidth:540,maxHeight:'85vh',padding:0,border:0,borderRadius:20,color:'#123e54',background:'#f4fcff',overflow:'auto',overscrollBehavior:'contain'}}>
     <style>{`
       dialog.cdn-extra::backdrop{background:#11364440}
       dialog.cdn-extra{background:#fffbf1!important;box-shadow:0 8px 38px #102f4740;font-size:clamp(16px,1.4vw,22px)}
@@ -114,7 +115,7 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
         {reading?'■ Dừng đọc':'🔊 Nghe nội dung'}
       </button>
       {message && <p role="status">{message}</p>}
-      <section aria-live="polite" key={active}>
+      <section key={active}>
         {beach && <>
           <strong>{beach[0]}</strong><p>{beach[1]}</p>
           <div style={{background:'#fff2cc',padding:12,borderRadius:14,margin:'12px 0'}}>
@@ -124,7 +125,7 @@ export function DiscoveryPanel({id, close}:{id:string; close:()=>void}) {
         </>}
         {page===4 && <QuickGallery id={id} group={group} photo={photo}
           switchGroup={i=>{stop();setGroup(i);setPhoto('');}}
-          pick={name=>{setPhoto(name);read(name);}} speak={read}/>}
+          pick={name=>{stop();setPhoto(name);}} speak={read}/>}
         {page===3 && card && <QuestionCard card={card} index={index} total={deck.length} choose={next=>{
           audioService.stopNarration(); setReading(false); notify(''); choose(next);
         }}/>}
@@ -269,12 +270,6 @@ export const online:Record<string,{url:string;source:string;author:string;licens
     "author": "terence",
     "license": "https://creativecommons.org/licenses/by/2.0"
   },
-  "Âm Phủ": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Thuy_Son_Am_Phu_Cave_2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Thuy_Son_Am_Phu_Cave_2.jpg",
-    "author": "Christophe95",
-    "license": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "Sông Hàn": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Han_River.jpg/960px-Han_River.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Han_River.jpg",
@@ -325,88 +320,78 @@ export const sourcePages:Record<string,string>={
   "Trà Nam": "https://baodanang.vn/phat-trien-vung-sam-va-duoc-lieu-quang-nam-huong-den-san-pham-hang-hoa-3025727.html",
   "Trà Tập": "https://baodanang.vn/khao-sat-doi-song-dong-bao-dan-toc-thieu-so-tai-xa-tra-tap-3300492.html"
 };
+// Facts are deliberately limited to existing lesson text or verified source
+// captions. Missing images never stand in for a different place.
+const galleryFacts:Record<string,string>={
+ 'Huyền Không':'Động Huyền Không nằm trên ngọn Thủy Sơn, thuộc danh thắng Ngũ Hành Sơn.',
+ 'Âm Phủ':'Động Âm Phủ là một hang động trong danh thắng Ngũ Hành Sơn.',
+ 'Sông Thu Bồn':'Sông Thu Bồn là một dòng sông gắn với đời sống và giao thương của vùng đất Quảng. Quan sát mặt nước, bờ sông và các hoạt động ven sông.',
+ 'Thúng chai Thọ Quang':'Thuyền thúng là phương tiện gắn với nghề biển. Ảnh minh họa thuyền thúng ven biển Thọ Quang, không phải ảnh công đoạn đan.',
+ 'Cơ Tu':'Quan sát trang phục Cơ Tu ở bên phải ảnh; bên trái là trang phục Ê Đê. Đây là hiện vật bảo tàng, không phải ảnh sinh hoạt đương thời.',
+ 'Lụa Mã Châu':'Từ sợi tơ, người thợ dệt thành những tấm lụa. Ảnh là sản phẩm lụa, không phải công đoạn dệt.'
+};
 export function QuickGallery({id,group,photo,switchGroup,pick,speak}:{
   id:string;group:number;photo:string;switchGroup:(i:number)=>void;pick:(name:string)=>void;speak?:(text:string)=>void
 }) {
-  const groups=shelves[id];
-  const external=online[photo];
-  const pageUrl=sourcePages[photo];
-  const reference=galleryReferences[photo];
-  const credit=galleryPhotoCredits[pictures[photo]];
-  const itemIndex=groups[group][1].indexOf(photo);
+  const groups=shelves[id],items=groups[group][1];
+  const selected=items.includes(photo)?photo:(items.find(name=>pictures[name])||items.find(name=>online[name])||items[0]);
+  const itemIndex=items.indexOf(selected);
+  const local=pictures[selected],external=online[selected],pageUrl=sourcePages[selected];
+  const reference=galleryReferences[selected];
+  const credit=galleryPhotoCredits[local];
+  const [zoom,setZoom]=useState(false);
+  const [creditOpen,setCreditOpen]=useState(false);
+  const [failed,setFailed]=useState('');
+  const asset=local||external?.url;
   const streamRef=id==='g1-station-3' && itemIndex>=0 ? streamRefs[group]?.[itemIndex] : undefined;
-  const focusPhoto=useRef<HTMLDivElement>(null);
-  useEffect(()=>{
-    if(photo) focusPhoto.current?.scrollIntoView({block:'nearest'});
-  },[photo]);
-  return <>
-    {groups.length>1 && <div style={{display:'flex',gap:6,flexWrap:'wrap',paddingBottom:8}}>
-      {groups.map(([title],i)=><button type="button" key={title} aria-pressed={i===group}
-        style={{flexShrink:0,borderRadius:14,padding:'8px 12px',minHeight:44,background:i===group?'#ffdf85':'#fff'}}
-        onClick={()=>switchGroup(i)}>{title}</button>)}
-    </div>}
-    <p style={{fontSize:14}}>Chạm vào tên để nghe đọc. {group+1}/{groups.length}</p>
-    <div ref={focusPhoto} style={{scrollMarginTop:60}}>
-    {reference && <article aria-label={'Kiến thức về '+photo} style={{background:'#e0f6fa',padding:12,borderRadius:16,marginBottom:8}}>
-      <strong>{photo}</strong>
-      <p>{reference[0]}</p>
-      {speak && <button type="button" onClick={()=>speak(reference[0])}
-        style={{minHeight:44,color:'#075e75',fontWeight:700}}>🔊 Nghe kiến thức</button>}
-      <p style={{fontSize:14}}>Chưa có ảnh riêng được đối chiếu. Em có thể đọc tư liệu cùng thầy cô hoặc ba mẹ.</p>
-      <details style={{fontSize:14}}>
-        <summary style={{cursor:'pointer',padding:'10px 0'}}>Nguồn kiến thức</summary>
-        <SourceLink href={reference[2]}>{reference[1]}</SourceLink>
-      </details>
-    </article>}
-    {pageUrl && <aside style={{background:'#e0f6fa',padding:12,borderRadius:16}}>
-      <strong>{photo}</strong>
-      <p>Em cùng thầy cô hoặc ba mẹ đọc tư liệu tại trang nguồn nhé! Ảnh trong bài có thể là ảnh bối cảnh.</p>
-      <SourceLink href={pageUrl}>Xem tư liệu tại {new URL(pageUrl).hostname}</SourceLink>
-    </aside>}
-    {external && <figure>
-      <LearningImage key={photo} src={external.url} referrerPolicy="no-referrer" honestFallback alt={photo} style={{width:'100%',height:'27vh',objectFit:'contain'}}/>
-      <figcaption style={{textAlign:'center'}}>{onlineNotes[photo]||photo} · {external.author} · <a href={external.source} target="_blank" rel="noreferrer" style={{textDecoration:'underline'}}>Wikimedia Commons</a> · <a href={external.license} target="_blank" rel="noreferrer" style={{textDecoration:'underline'}}>CC {external.license.split('/licenses/')[1].toUpperCase().replace('/',' ')}</a></figcaption>
-    </figure>}
-    {photo && pictures[photo] && <figure>
-      <LearningImage key={photo} src={pictures[photo]} honestFallback alt={photo}
-        style={{width:'100%',height:'28vh',objectFit:'contain'}}/>
-      <figcaption style={{textAlign:'center',fontWeight:700,overflowWrap:'anywhere'}}>{credit?.caption||photoNotes[photo]||photo}</figcaption>
-      <details style={{fontSize:14,overflowWrap:'anywhere'}}>
-        <summary style={{cursor:'pointer',padding:'10px 0'}}>Nguồn ảnh</summary>
-        {credit ? <>
-          {credit.author && <p>Ghi công theo hồ sơ: {credit.author}</p>}
-          {credit.credit && <p>{credit.credit}</p>}
-          {credit.sourceUrl && <SourceLink href={credit.sourceUrl}>Trang nguồn ảnh</SourceLink>}
-          {credit.license && <p>Quyền sử dụng: {credit.license}</p>}
-          {credit.licenseUrl && <SourceLink href={credit.licenseUrl}>Điều khoản giấy phép</SourceLink>}
-          {credit.changes && <p style={{fontSize:12}}>Xử lý ảnh: {credit.changes}</p>}
-          {credit.reviewNeeded && <p>Chưa xác nhận được nguồn ảnh gốc; không dùng ảnh này làm minh chứng nguồn độc lập.</p>}
-        </> : <p>{photoNotes[photo]||'Chưa có hồ sơ nguồn ảnh chi tiết.'}</p>}
-      </details>
-    </figure>}
-    {!reference && streamRef!==undefined && <details style={{fontSize:14}}>
-      <summary style={{cursor:'pointer',padding:'10px 0'}}>Nguồn tên địa danh</summary>
-      {typeof streamRef==='number' && streamSources[streamRef] ?
-        <SourceLink href={streamSources[streamRef]}>Tư liệu địa danh · {new URL(streamSources[streamRef]).hostname}</SourceLink> :
-        <p>{sourceLabel(String(streamRef))}</p>}
-    </details>}
+  const caption=local?(credit?.caption||photoNotes[selected]||selected):external?(onlineNotes[selected]||selected):'';
+  const fact=galleryFacts[selected]||reference?.[0]||caption||'Em cùng thầy cô tìm hiểu thêm qua tư liệu của địa danh này.';
+  const hasOpenRecord=!!credit?.licenseUrl&&!credit?.reviewNeeded&&(/creativecommons\.org|commons\.wikimedia\.org/.test(credit.licenseUrl));
+  const change=(name:string)=>{setZoom(false);setCreditOpen(false);setFailed('');pick(name);};
+  const move=(step:number)=>change(items[moveIndex(itemIndex,step,items.length)]);
+  const changeGroup=(i:number)=>{setZoom(false);setCreditOpen(false);setFailed('');switchGroup(i);};
+  // No autoplay or scrollIntoView when the selected item changes. The fixed
+  // image viewport reserves its space even while an image is loading or failing.
+  return <div className={'discovery-gallery'+(zoom?' is-zoomed':'')} aria-label="Góc ảnh">
+    {groups.length>1&&<nav className="discovery-groups" aria-label="Nhóm học liệu">
+      {groups.map(([title],i)=><button type="button" key={title} aria-pressed={i===group} onClick={()=>changeGroup(i)}>{title}</button>)}
+    </nav>}
+    <div className="discovery-photo-layout">
+      <figure className="discovery-photo-figure">
+        <div className="discovery-photo-frame" data-photo-name={selected}>
+          {asset&&failed!==asset?<button className="discovery-photo-zoom" type="button" aria-label={zoom?'Thu nhỏ ảnh':'Phóng lớn ảnh'} aria-pressed={zoom} onClick={()=>setZoom(v=>!v)}>
+            <img key={asset} src={asset} alt={caption||selected} decoding="async" referrerPolicy="no-referrer" onError={()=>setFailed(asset)}/>
+            <span className="discovery-photo-zoom-icon">{zoom?<Minimize2 size={18}/>:<Maximize2 size={18}/>} {zoom?'Thu nhỏ':'Phóng lớn'}</span>
+          </button>:<div className="discovery-photo-placeholder" role="status"><ImageOff size={42}/><strong>{asset?'Ảnh chưa tải được':'Chưa có ảnh riêng được đối chiếu'}</strong><span>{asset?'Em vẫn có thể đọc nội dung bên cạnh.':'Không dùng ảnh của địa danh khác để thay thế.'}</span>{asset&&<button type="button" onClick={()=>setFailed('')}>Thử tải lại</button>}</div>}
+        </div>
+        <figcaption>{asset?caption:'Ảnh đang được bổ sung'}</figcaption>
+      </figure>
+      <article className="discovery-photo-information" aria-label={'Kiến thức về '+selected}>
+        <p className="discovery-item-position">{groups[group][0]} · {itemIndex+1}/{items.length}</p>
+        <h2>{selected}</h2>
+        <p className="discovery-photo-fact">{fact}</p>
+        {asset&&<p className="discovery-photo-state">{external?'Ảnh trực tuyến · cần kết nối mạng':hasOpenRecord?'Ảnh cục bộ · có hồ sơ giấy phép mở':'Ảnh tư liệu · cần kiểm duyệt nguồn/quyền sử dụng'}</p>}
+        {speak&&<button type="button" className="discovery-listen" onClick={()=>speak(selected+'. '+fact)}><Volume2 size={18}/> Nghe kiến thức</button>}
+        {asset&&<details className="discovery-source" open={creditOpen} onToggle={e=>setCreditOpen(e.currentTarget.open)}>
+          <summary>Nguồn ảnh</summary>
+          {credit?<><p>{credit.author&&'Tác giả: '+credit.author}</p>{credit.credit&&<p>{credit.credit}</p>}{credit.sourceUrl&&<SourceLink href={credit.sourceUrl}>Trang nguồn ảnh</SourceLink>}{credit.license&&<p>Quyền sử dụng: {credit.license}</p>}{credit.licenseUrl&&<SourceLink href={credit.licenseUrl}>Điều khoản giấy phép</SourceLink>}{credit.changes&&<p>Xử lý: {credit.changes}</p>}{credit.reviewNeeded&&<p>Chưa xác nhận được nguồn ảnh gốc; không dùng ảnh này làm minh chứng nguồn độc lập.</p>}</>:external?<><p>Tác giả: {external.author}</p><SourceLink href={external.source}>Wikimedia Commons – ảnh và thông tin gốc</SourceLink><SourceLink href={external.license}>Giấy phép sử dụng</SourceLink></>:<p>{photoNotes[selected]||'Chưa có hồ sơ nguồn ảnh chi tiết.'}</p>}
+        </details>}
+        {reference&&<details className="discovery-source"><summary>Nguồn kiến thức</summary><SourceLink href={reference[2]}>{reference[1]}</SourceLink></details>}
+        {pageUrl&&<details className="discovery-source"><summary>Đọc tư liệu cùng người lớn</summary><SourceLink href={pageUrl}>Xem tư liệu tại {new URL(pageUrl).hostname}</SourceLink><p>Ảnh tại nguồn có thể là ảnh bối cảnh.</p></details>}
+        {!reference&&streamRef!==undefined&&<details className="discovery-source"><summary>Nguồn tên địa danh</summary>{typeof streamRef==='number'&&streamSources[streamRef]?<SourceLink href={streamSources[streamRef]}>Tư liệu địa danh</SourceLink>:<p>{sourceLabel(String(streamRef))}</p>}</details>}
+      </article>
     </div>
-    {([1,2,3,4] as const).map(withImage=>{
-      const items=groups[group][1].filter(name=>(pictures[name]?1:online[name]?2:sourcePages[name]?3:4)===withImage);
-      if(!items.length)return null;
-      return <React.Fragment key={String(withImage)}>
-      <h3 style={{marginTop:12,fontWeight:800}}>{withImage===1?'Góc ảnh':withImage===2?'Chạm để xem ảnh trực tuyến':withImage===3?'Đọc tư liệu cùng người lớn':'Tìm hiểu và nghe tên'}</h3>
-    <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(126px,100%),1fr))',gap:8,marginTop:8}}>
-      {items.map(name=><button type="button" key={name} aria-pressed={photo===name}
-        onClick={()=>pick(name)} style={{background:photo===name?'#d4f3fa':'white',border:'1px solid #9ecdd7',minHeight:48,
-          fontSize:16,lineHeight:1.3,padding:7,borderRadius:12,fontWeight:600}}>
-        {pictures[name] && <LearningImage src={pictures[name]} alt="" loading="lazy" honestFallback
-          style={{width:'100%',height:78,objectFit:'cover',borderRadius:8,marginBottom:5}}/>}
-        {online[name]?"📷 ":""}{name}
+    <div className="discovery-gallery-controls">
+      <button type="button" aria-label="Ảnh trước" onClick={()=>move(-1)}><ChevronLeft size={20}/> Trước</button>
+      <span>Chọn địa danh hoặc ảnh · {itemIndex+1}/{items.length}</span>
+      <button type="button" aria-label="Ảnh tiếp theo" onClick={()=>move(1)}>Tiếp <ChevronRight size={20}/></button>
+    </div>
+    <div className="discovery-gallery-choices" aria-label="Danh sách địa danh">
+      {items.map(name=><button type="button" key={name} aria-pressed={selected===name} onClick={()=>change(name)}>
+        {pictures[name]?<div className="discovery-choice-thumb"><LearningImage src={pictures[name]} alt="" thumbnail honestFallback/></div>:<div className="discovery-choice-thumb discovery-choice-text">{online[name]?'Ảnh online':'Tư liệu'}</div>}
+        <span>{name}</span>
       </button>)}
     </div>
-    </React.Fragment>;})}
-    {groups.length>1 && <button type="button" style={{minHeight:44,color:'#075e75',fontWeight:700}}
-      onClick={()=>switchGroup((group+1)%groups.length)}>Xem nhóm tiếp theo ›</button>}
-  </>;
+    {groups.length>1&&<button type="button" className="discovery-next-group" onClick={()=>changeGroup((group+1)%groups.length)}>Xem nhóm tiếp theo ›</button>}
+  </div>;
 }

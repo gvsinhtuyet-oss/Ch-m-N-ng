@@ -6,12 +6,17 @@ import {GRADE3_MEDIA} from '../data/grade3Media';
 import {GRADE45_MEDIA} from '../data/grade45Media';
 import {GRADE5_MEDIA} from '../data/grade5Media';
 import type {Station,ExplorationHotspot} from '../types';
+import {galleryPhotoCredits} from '../components/station/galleryKnowledge';
 
 type RecordMedia = {src:string;id?:string;subject?:string;caption?:string;author?:string;date?:string;license?:string;licenseUrl?:string;sourceUrl?:string;kind?:string;rights?:string;changes?:string;document?:string;credit?:string};
 export type TeachingPhoto={src:string;caption:string;author:string;date:string;license:string;licenseUrl:string;sourceUrl:string;changes:string;local:boolean};
 export type MediaAudit={status:'open-local'|'source-only'|'unclassified'|'illustration'|'external-unverified';original:string;source:string;credit:string;license:string;caption:string};
 
 const registry:RecordMedia[]=[...REAL_PHOTOS,...GRADE1_MEDIA,...GRADE2_MEDIA,...GRADE3_MEDIA,...GRADE45_MEDIA,...GRADE5_MEDIA] as RecordMedia[];
+for(const [id,date] of [['huyen-khong','01/08/2024'],['am-phu','29/07/2018'],['my-son','03/04/2024'],['chua-cau','01/08/2024']]){
+ const src='/learning/discovery/reviewed/'+id+'.jpg',credit=galleryPhotoCredits[src];
+ if(credit)registry.push({...credit,src,id:'reviewed-'+id,date});
+}
 const isHttps=(url:string|undefined):url is string=>!!url&&/^https:\/\//i.test(url);
 export function openLicense(value:string|undefined){
  return !!value&&/^(CC BY(?:-SA)?(?: [\d.]+)?|CC0(?: 1\.0)?|PUBLIC_DOMAIN)$/i.test(value.trim());
@@ -27,13 +32,15 @@ export const teacherPhotoCandidates:Record<string,TeachingPhoto[]> = {
  'hoi-an-pho-co':[{src:'',caption:'Toàn cảnh sông Thu Bồn ở Hội An, ảnh năm 2020.',author:'Kuroczynski',date:'06/01/2020',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',sourceUrl:'https://commons.wikimedia.org/wiki/File:Thu_Bon_river_IMG_3966.jpg',changes:'Chưa tải tệp',local:false}],
  'hoi-an-cong-trinh':[{src:'',caption:'Chùa Cầu, Hội An; ảnh tư liệu trước đợt tu bổ gần đây.',author:'Ljuba brank',date:'23/10/2023',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',sourceUrl:'https://commons.wikimedia.org/wiki/File:16_Hoi_An_(7).jpg',changes:'Chưa tải tệp',local:false}],
  'hoi-an-hoat-dong':[{src:'',caption:'Đèn lồng đỏ tại Hội An; không đại diện toàn bộ hoạt động lễ hội.',author:'Lishuilynn',date:'17/02/2018',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',sourceUrl:'https://commons.wikimedia.org/wiki/File:Hoi_An_lanterns.jpg',changes:'Chưa tải tệp',local:false}],
- 'g4-station-2-textbook-point-1':[{src:'',caption:'Khu đền tháp Mỹ Sơn.',author:'© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)',date:'03/04/2024',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',sourceUrl:'https://commons.wikimedia.org/wiki/File:2024-04-03-My_Son-3824.jpg',changes:'Chưa tải tệp',local:false}],
  'g4-station-2-textbook-point-3':[{src:'',caption:'Chi tiết mặt đứng và hình chạm ở khu đền tháp Mỹ Sơn, không phải hiện vật tại bảo tàng.',author:'© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)',date:'03/04/2024',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',sourceUrl:'https://commons.wikimedia.org/wiki/File:2024-04-03-My_Son-3834167A3834.jpg',changes:'Chưa tải tệp',local:false}],
  'g4-thu-bon-hon-kem-textbook-point-2':[{src:'',caption:'Một đoạn sông Thu Bồn giữa Mỹ Sơn và Hội An, ảnh tư liệu năm 2018.',author:'Christophe95',date:'27/07/2018',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',sourceUrl:'https://commons.wikimedia.org/wiki/File:Thu_Bon_River_1.jpg',changes:'Chưa tải tệp',local:false}],
 };
 // Additional uses of already shipped open photographs; each is curated for
 // the specific point, with the original caption (including its limitations).
 const teachingGalleryBindings:Record<string,string[]> = {
+ 'hoi-an-cong-trinh':['reviewed-chua-cau'],
+ 'g4-station-2-textbook-point-1':['reviewed-my-son'],
+ 'nghs-hang-dong-chua':['reviewed-huyen-khong','reviewed-am-phu'],
  'g2s3-huynh':['huynh-thuc-khang'],
  'g3-4-point-1':['nam-o'], // village context, not a production workshop
  'g3-5-point-1':['tho-quang-2024','tho-quang-day'], // actual local shore

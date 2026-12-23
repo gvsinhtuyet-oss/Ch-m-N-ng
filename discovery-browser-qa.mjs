@@ -1,5 +1,6 @@
 import {build} from 'esbuild';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 
 // Mount the actual station component on a local test document, without a pupil session.
 export async function checkDiscovery(browser, url) {
@@ -24,6 +25,7 @@ export async function checkDiscovery(browser, url) {
         return r.abort();
       });
       await page.goto(url+'/discovery-check');
+      await page.addStyleTag({content:readFileSync('src/components/station/DiscoveryGallery.css','utf8')});
       await page.addScriptTag({content:js.outputFiles[0].text});
       const tap=async text=>{
         const handle=await page.waitForFunction(q=>Array.from(document.querySelectorAll('button')).find(el=>el.textContent.includes(q)),{timeout:5000},text);
@@ -44,7 +46,8 @@ export async function checkDiscovery(browser, url) {
       await tap('Suối Hoa');
       await page.waitForSelector('dialog article[aria-label="Kiến thức về Suối Hoa"]');
       const fact='dialog article[aria-label="Kiến thức về Suối Hoa"]';
-      assert.ok(await page.$eval(fact,el=>el.textContent.includes('Chưa có ảnh riêng được đối chiếu')&&el.textContent.includes('Nghe kiến thức')));
+      assert.ok(await page.$eval('dialog',el=>el.textContent.includes('Chưa có ảnh riêng được đối chiếu')));
+      assert.ok(await page.$eval(fact,el=>el.textContent.includes('Nghe kiến thức')));
       await page.$eval(fact+' summary',el=>el.click());
       assert.ok(await page.$eval(fact+' details',el=>el.open));
       assert.equal(await page.$eval(fact+' a',a=>a.hostname),'hoavang.danang.gov.vn');

@@ -1,10 +1,10 @@
 {
   "stations": 25,
   "cards": 159,
-  "cardsWithPhoto": 58,
-  "cardsWithoutPhoto": 101,
-  "uniquePhotoPaths": 49,
-  "newPhotoFiles": 7,
+  "cardsWithPhoto": 59,
+  "cardsWithoutPhoto": 100,
+  "uniquePhotoPaths": 50,
+  "newPhotoFiles": 17,
   "sourceLinks": 58,
   "stationBreakdown": {
     "g1-station-1": {
@@ -35,7 +35,7 @@
     "g2-station-4": {
       "title": "Di sản văn hóa thế giới Hội An",
       "cards": 6,
-      "withPhoto": 3
+      "withPhoto": 4
     },
     "g2-station-3": {
       "title": "Nhà thờ Nguyễn Văn Thoại – Nhà lưu niệm Huỳnh Thúc Kháng",

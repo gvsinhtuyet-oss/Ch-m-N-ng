@@ -28,15 +28,15 @@
         "lead": "Nhìn đầu rồng ở phía cuối cây cầu, em thấy có điều gì đặc biệt? Hình dáng cây cầu khiến thành phố bên sông Hàn có thêm một dấu ấn dễ nhớ.",
         "prompt": "Em hãy miêu tả đầu rồng trong ảnh.",
         "photo": {
-          "src": "/learning/discovery/reviewed/cau-rong.webp",
+          "src": "/learning/discovery/guided/dragon-bridge-hd.webp",
           "caption": "Đầu rồng trên cầu Rồng ở Đà Nẵng, ảnh 29/07/2018.",
           "author": "Christophe95",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge_Da_Nang_2.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "1b4f430706249bc2e18c24814c3a2907b539bc14ca6cf6e1edf36b71d8924322"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "99a2aa3988fb95c494f7126539d1e9c4319ddf7d6ac8c91793522043941a2106"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -47,15 +47,15 @@
         "lead": "Hãy quan sát những sợi dây trên cầu và mặt sông phía dưới. Cầu nối các khu phố, giúp mọi người đi lại và đến trường thuận tiện hơn.",
         "prompt": "Em đi qua cầu bằng phương tiện gì cùng người lớn?",
         "photo": {
-          "src": "/learning/discovery/reviewed/cau-tran-thi-ly.webp",
+          "src": "/learning/discovery/guided/tran-thi-ly-hd.webp",
           "caption": "Cầu Trần Thị Lý nhìn từ cầu Rồng qua mặt sông Hàn, 29/07/2018.",
           "author": "Christophe95",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tran_Thi_Ly_Bridge.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "3bf26f7672d2be0f6e5463c7ab1e877da5c161c86b107ef3878c100f9688cbe8"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "b902d53c260269d8205ce0f945ec3c090a63b512763c99e9feb1bf97865fd304"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -286,15 +286,15 @@
         "lead": "Em đã nghe đến suối nước nóng chưa? Hình ảnh này là một góc công viên suối khoáng nóng, không phải ảnh mọi dòng suối tự nhiên.",
         "prompt": "Suối nóng khác suối thường ở điểm nào?",
         "photo": {
-          "src": "/learning/discovery/reviewed/nui-than-tai.webp",
+          "src": "/learning/discovery/guided/nui-than-tai-hd.webp",
           "caption": "Một góc công viên suối khoáng nóng Núi Thần Tài, 16/03/2017.",
           "author": "Linhvvn",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "5253c0ea1f39dcc73ac010876c14c6e43894eff4e973182370a7918bc336b0f8"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "0da946e450f8da07974198076320bdcb589f376c00797b1f2bc0c9ce82e8f07b"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -332,15 +332,15 @@
         "lead": "Hãy nhìn dòng thác bên cây cầu tại Cổng Trời Đông Giang. Nước và núi rừng tạo nên cảnh quan khác với biển mà em từng học.",
         "prompt": "Em mô tả dòng nước trong ảnh.",
         "photo": {
-          "src": "/learning/discovery/reviewed/thac-tien.webp",
+          "src": "/learning/discovery/guided/thac-tien-hd.webp",
           "caption": "Thác Tiên và cầu tại khu du lịch Cổng Trời Đông Giang, ảnh 23/04/2022.",
           "author": "Congtroidonggiang",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "5e03f16ce85ed4bd89c4171b8d9ff00a708a69fe5a779dea2155a7bcc7aa8614"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "769311c35a13d1e8d032ee9d3529fdae16359e509fd8f8da98c192fe316f0f64"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -351,15 +351,15 @@
         "lead": "Dừng chân trên trang ảnh, em có thể quan sát nước đổ qua đá ở Cổng Trời Đông Giang. Cảnh đẹp này cần được giữ sạch.",
         "prompt": "Em nhận ra những màu nào trong ảnh?",
         "photo": {
-          "src": "/learning/discovery/reviewed/thac-trung-rong.webp",
+          "src": "/learning/discovery/guided/thac-trung-rong-hd.webp",
           "caption": "Thác Trứng Rồng tại Cổng Trời Đông Giang, ảnh 03/06/2022; không dùng ảnh để đánh giá an toàn dưới nước.",
           "author": "Congtroidonggiang",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "ce516df798ae4f47c275dff1f68a64abd82e2f7849f2d74b2e46fae444695673"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "14c6b6b13cc1adcc47accaa1543a4cd8666f750448520340174882eef015b7a7"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -481,9 +481,19 @@
       {
         "id": "g2-station-4-3",
         "title": "Hội quán Phúc Kiến",
-        "lead": "Một hội quán là nơi gắn với đời sống cộng đồng và tín ngưỡng. Tìm hiểu tên gọi, kiến trúc và trang trí giúp em thấy Hội An có nhiều dấu ấn văn hóa.",
-        "prompt": "Em quan sát hoa văn nào khi xem tư liệu?",
-        "photo": null,
+        "lead": "Mời các em dừng chân trước cổng Hội quán Phúc Kiến. Hãy quan sát màu ngói, hàng cột và hoa văn: những chi tiết này gợi lên dấu ấn kiến trúc của cộng đồng người Hoa tại Hội An.",
+        "prompt": "Em hãy tìm một chi tiết trang trí em thích nhất trên cổng.",
+        "photo": {
+          "src": "/learning/discovery/guided/phuc-kien-hd.webp",
+          "caption": "Cổng Hội quán Phúc Kiến tại Hội An, ảnh năm 2019.",
+          "author": "Suicasmo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fujian_Assembly_Hall%2C_Hoi_An_20190920.jpg",
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "41e3adbb75d1d8cb8ce9a77ba5481f9c728ccf9732aa75ef23ccac4fa16fa4f5"
+        },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
       },
@@ -1505,15 +1515,15 @@
         "lead": "Bước vào không gian chợ trong bức ảnh tư liệu, em sẽ gặp những quầy hàng và hoạt động trao đổi. Chợ là một mắt xích đưa sản phẩm tới người tiêu dùng.",
         "prompt": "Một người bán và một người mua có vai trò gì?",
         "photo": {
-          "src": "/learning/discovery/reviewed/cho-han.webp",
+          "src": "/learning/discovery/guided/cho-han-hd.webp",
           "caption": "Không gian bên trong chợ Hàn, Đà Nẵng, ảnh 03/05/2009.",
           "author": "Dragfyre",
           "license": "CC BY-SA 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHan_Market_Da_Nang.JPG",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "db55a26847f6fb37531b3e4a2976c6a38fe4eff514e39f5ecf017a009596de07"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "b9c0f1e2cc70ad0b1d05b0645cea1dbae6761a9df174aecfbec80521c70b8091"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -1614,15 +1624,15 @@
         "lead": "Ảnh tư liệu năm 2011 cho em hình dung công trình bảo tàng, nơi giúp kết nối câu chuyện di sản với việc học ngày nay. Để xem hiện vật riêng, cần tra đúng hồ sơ của bảo tàng.",
         "prompt": "Vì sao hiện vật cần có chú thích?",
         "photo": {
-          "src": "/learning/grade45/photos/cham.webp",
+          "src": "/learning/discovery/guided/bao-tang-cham-hd.webp",
           "caption": "Bảo tàng Điêu khắc Chăm, Đà Nẵng, ảnh tư liệu năm 2011; không phải ảnh một hiện vật cụ thể.",
           "author": "Phó Nháy",
           "license": "Phạm vi công cộng (theo hồ sơ)",
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Cham_Sculpture.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "488959d04bcaa4abeafdf6a2dea29a8c623dfdcfdd993a8f72c22e63a2b6fd21"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "654cf0f119e88c1753c13c568c1288736213f1950310bf8b6c769f6118487e64"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -2048,15 +2058,15 @@
         "lead": "Hãy quan sát bề mặt tấm lụa trong ảnh. Đây là sản phẩm theo chú thích của tác giả, không phải ảnh công đoạn dệt. Từng sợi vải gợi nhắc công sức của người trồng dâu, nuôi tằm và dệt lụa.",
         "prompt": "Em mô tả màu sắc và chất liệu nhìn thấy.",
         "photo": {
-          "src": "/learning/grade45/photos/ma-chau.webp",
+          "src": "/learning/discovery/guided/lua-ma-chau-hd.webp",
           "caption": "Sản phẩm lụa Mã Châu theo chú thích của tác giả; không phải ảnh xưởng hay công đoạn dệt.",
           "author": "Ptdtch",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_m%C3%A3_ch%C3%A2u_2.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "39641ef0f7398bf148c3fca157641ea8230ca2e8a754490436be4c94af2999f8"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "bdd8b0cdeb38afce93e0771e8997699dd62c5dc13f09de933b9abae63d631151"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."
@@ -2109,15 +2119,15 @@
         "lead": "Ảnh tư liệu cây sâm tại Măng Ri giúp em quan sát đặc điểm hình thái. Đây là tư liệu ngoài Đà Nẵng, không phải bằng chứng nhận biết sâm thật hoặc xác nhận công dụng chữa bệnh.",
         "prompt": "Em mô tả những phần cây quan sát được.",
         "photo": {
-          "src": "/learning/grade45/photos/sam.webp",
+          "src": "/learning/discovery/guided/sam-ngoc-linh-hd.webp",
           "caption": "Cây sâm Ngọc Linh tại Măng Ri theo nguồn ảnh; ảnh tham khảo ngoài Đà Nẵng, không dùng xác thực cây/sản phẩm thật giả.",
           "author": "Sâm Ngọc Linh K5",
           "license": "CC0",
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cay_Sam_Ngoc_Linh_Panax_vietnamensis_tai_Mang_Ri.jpg",
-          "changes": "Ảnh cục bộ đã lưu từ bộ học liệu; xem hồ sơ nguồn.",
-          "review": "Hồ sơ giấy phép mở hiện có",
-          "sha256": "5560c8904b3b369f2969d40ba62891cfefe44f7d649d849c2d99df7cdd51867a"
+          "changes": "Chuyển từ bản gốc sang WebP, cạnh dài tối đa 1920px; giữ khung hình và tỷ lệ; không cắt/che dấu nguồn. Nếu CC BY-SA, áp dụng cùng giấy phép cho bản tối ưu.",
+          "review": "Đã kiểm tra trang nguồn, tác giả, giấy phép và xem trực quan 23/12/2026.",
+          "sha256": "d625fb96ade26dbe69c6f57e0903cb7b9181489e5bdc4adf1a5726886045b330"
         },
         "sourceUrl": null,
         "sourceNote": "Biên soạn theo chủ đề GDĐP; cần giáo viên đối chiếu trước phát hành."

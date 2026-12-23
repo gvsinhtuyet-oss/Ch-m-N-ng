@@ -1,0 +1,68 @@
+name: Learning UI release validation (no deploy)
+on:
+  push:
+    branches: [release/learning-ui-20261223]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AUTH_FIRESTORE_PROJECT: ''
+      AUTH_FIRESTORE_DATABASE: ''
+      FIRESTORE_PROJECT_ID: ''
+      GOOGLE_CLOUD_PROJECT: ''
+      GEMINI_API_KEY: ''
+      VITE_EFFECTIVENESS_ENABLED: "true"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+      - run: npm run lint
+      - name: Learning materials and compatibility regression
+        run: |
+          node --import tsx --test discovery-test.tsx quick-names-test.tsx grade4-review-test.ts grade5-review-test.ts audio-narration-test.ts journey-maps-test.ts stage-access-test.ts
+          node --test mobile-layout-regression-test.mjs auth-test.mjs student-sync-test.cjs production-staff-ui-test.mjs deployment-test.mjs
+      - run: npm run build
+      - name: Chromium preview with all external and API traffic blocked
+        run: |
+          npm install --no-save --no-package-lock --no-audit --no-fund puppeteer-core
+          npm run preview -- --host 127.0.0.1 --port 4173 >/tmp/cham-preview.log 2>&1 &
+          for i in $(seq 1 40); do
+            if curl --silent --fail http://127.0.0.1:4173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node journey-extension-browser-qa.mjs
+          node discovery-gallery-browser-qa.mjs
+      - name: Browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: learning-ui-release-evidence
+          path: smart-teaching-evidence/
+          if-no-files-found: ignore
+  production-readonly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify production branch, exact prior commit and rollback deployment ID
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node scripts/learning-ui-cloudflare-readonly.mjs
+      - name: Rollback evidence (metadata only)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: previous-deployment-metadata
+          path: dot7-preflight/cloudflare.json

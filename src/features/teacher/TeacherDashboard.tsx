@@ -1,3 +1,4 @@
+import {TeacherSmartClassroom} from './TeacherSmartClassroom';
 import {LearningFeedbackForm} from '../../components/station/LearningFeedbackForm';
 import {learningThumbnail} from '../../utils/learningThumbnail';
 import {TeacherLessonTasks} from './TeacherLessonTasks';
@@ -30,7 +31,7 @@ import {
 } from 'lucide-react';
 
 const teacherSections = [
-  {id:'gddp',label:'Dạy học ngay',icon:Presentation,description:'Tra cứu kế hoạch tích hợp và mở bài học đúng khối'},
+  {id:'gddp',label:'Dạy học ngay',icon:Presentation,description:'Chọn một hoặc nhiều trạm liên khối để dạy ngay; giữ tra cứu SGK và kế hoạch tích hợp'},
   {id:'lesson-tasks',label:'Tiết dạy · Nhiệm vụ',icon:Clock,description:'Soạn tiết 35 phút, giao nhiệm vụ cho lớp và xuất phiếu nhận xét'},
   {id:'workspace',label:'Kế hoạch bài dạy',icon:FileEdit,description:'Quản lý kế hoạch và hoạt động đã chuẩn bị'},
   {id:'classrooms',label:'Lớp của tôi · Mã QR',icon:Users,description:'Tạo lớp, danh sách, thẻ QR và tiến độ học sinh'},
@@ -133,7 +134,13 @@ const TeacherDashboardCore: React.FC<{demoClassPanel?:React.ReactNode;demoResult
 
       {activeTab === 'lesson-tasks' && <TeacherLessonTasks key={currentUser?.id}/>}
       {activeTab === 'workspace' && <TeacherWorkspace onOpenClassroom={()=>navigateSection('classrooms')} initialStationId={integrationStationId}/>}
-      {activeTab === 'gddp' && <GddpTeacherLookup stations={allStationsInCurrentGrade} currentGrade={currentGrade} onGradeChange={setCurrentGrade} onOpenStudentStage1={station=>openStation(station,1)} />}
+      {activeTab === 'gddp' && <>
+        <TeacherSmartClassroom key={currentUser?.id||'teacher'} teacherId={currentUser?.id||'teacher'} initialGrade={currentGrade}/>
+        <details open className="rounded-2xl border border-sky-100 bg-white p-4 shadow-sm">
+          <summary className="cursor-pointer font-black text-blue-950">Tra cứu SGK và kế hoạch tích hợp (công cụ hiện có)</summary>
+          <div className="mt-3"><GddpTeacherLookup stations={allStationsInCurrentGrade} currentGrade={currentGrade} onGradeChange={setCurrentGrade} onOpenStudentStage1={station=>openStation(station,1)} /></div>
+        </details>
+      </>}
 
       {/* TAB 1: DẠY HỌC */}
       {activeTab === 'teaching' && (

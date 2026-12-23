@@ -1,0 +1,3731 @@
+{
+  "scope": "Kho Khám phá thêm, 25 trạm; không phải danh mục 121 điểm chính",
+  "reviewedOn": "2026-12-23",
+  "counts": {
+    "local-open-license-record": 40,
+    "reading-card-no-photo": 20,
+    "local-needs-source-rights-review": 55,
+    "reading-link-no-photo": 25
+  },
+  "limitations": "Tệp cục bộ đã đọc được; giấy phép là hồ sơ ghi nhận (20 tệp mới đã đối chiếu trang nguồn và nội dung ảnh); không đồng nghĩa toàn bộ ảnh cũ đã được xác minh độc lập. Không phát hành.",
+  "items": [
+    {
+      "name": "Cầu Sông Hàn",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Cầu qua sông"
+        },
+        {
+          "station": "g4-station-1",
+          "group": "Cầu qua sông"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Cầu qua sông"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade1/media/han-river-bridge.webp",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "367985161b1ee852680e2968ae0f5850bf8d5f0cb1ca7e56fdc5c28759e00912",
+      "bytes": 106374,
+      "caption": "Cầu Sông Hàn, Đà Nẵng, ảnh năm 2018; cảnh tham khảo để em liên hệ nơi mình sống.",
+      "author": "Christophe95",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Han_River_Bridge.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Cầu Rồng",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Cầu qua sông"
+        },
+        {
+          "station": "g4-station-1",
+          "group": "Cầu qua sông"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Cầu qua sông"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/cau-rong.webp",
+      "dimensions": [
+        960,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "1b4f430706249bc2e18c24814c3a2907b539bc14ca6cf6e1edf36b71d8924322",
+      "bytes": 96650,
+      "caption": "Đầu rồng trên cầu Rồng ở Đà Nẵng, ảnh 29/07/2018.",
+      "author": "Christophe95",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADragon_Bridge_Da_Nang_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Cầu Trần Thị Lý",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Cầu qua sông"
+        },
+        {
+          "station": "g4-station-1",
+          "group": "Cầu qua sông"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Cầu qua sông"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/cau-tran-thi-ly.webp",
+      "dimensions": [
+        960,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "3bf26f7672d2be0f6e5463c7ab1e877da5c161c86b107ef3878c100f9688cbe8",
+      "bytes": 138130,
+      "caption": "Cầu Trần Thị Lý nhìn từ cầu Rồng qua mặt sông Hàn, 29/07/2018.",
+      "author": "Christophe95",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tran_Thi_Ly_Bridge.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Cầu Nguyễn Văn Trỗi",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Cầu qua sông"
+        },
+        {
+          "station": "g4-station-1",
+          "group": "Cầu qua sông"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Cầu qua sông"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Cây cầu có kết cấu giàn thép, hoàn thành năm 1965. Đây là một công trình gắn với lịch sử phát triển đô thị Đà Nẵng.",
+      "readingTitle": "Cổng thông tin du lịch Đà Nẵng – Cầu Nguyễn Văn Trỗi",
+      "readingUrl": "https://danangfantasticity.com/en/cay-cau-da-nang/cau-nguyen-van-troi"
+    },
+    {
+      "name": "Mì Quảng",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g1-station-5",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g3-station-4",
+          "group": "Món ngon"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade1/media/mi-quang.webp",
+      "dimensions": [
+        1280,
+        853
+      ],
+      "format": "WEBP",
+      "sha256": "531d834c2d6233d64329a1b64e180f6d12bc2c2f274b798637abaf19bc47614f",
+      "bytes": 56340,
+      "caption": "Mì Quảng chụp tại Đà Nẵng năm 2015; một cách trình bày tham khảo, không xác nhận đủ mọi nguyên liệu trong bài.",
+      "author": "Christopher Crouzet",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%AC_Qu%E1%BA%A3ng%2C_Da_Nang%2C_Vietnam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Bánh tráng Túy Loan",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g1-station-5",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g2-station-1",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g3-station-4",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Nghề quanh em"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src4_image3.webp",
+      "dimensions": [
+        876,
+        618
+      ],
+      "format": "WEBP",
+      "sha256": "4b45a0b3e6d3ad087ecfc0d70f737858ae1c8913aa06801e77856428402af06a",
+      "bytes": 83616,
+      "caption": "Làng nghề bánh tráng Túy Loan · Hình 5.3 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Cơm gà",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g1-station-5",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g3-station-4",
+          "group": "Món ngon"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image148.webp",
+      "dimensions": [
+        828,
+        635
+      ],
+      "format": "WEBP",
+      "sha256": "ec4cc5f5c35c72ca9bc10a158c2086607fa126f4d856d12cee520103e3502564",
+      "bytes": 56346,
+      "caption": "Cơm gà · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Bánh đập",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g1-station-5",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g3-station-4",
+          "group": "Món ngon"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image147.webp",
+      "dimensions": [
+        829,
+        582
+      ],
+      "format": "WEBP",
+      "sha256": "fd44081c6af204e106600255cb4101cee27801923933d362ab79dd803e7fe557",
+      "bytes": 58650,
+      "caption": "Bánh đập · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Bánh tét",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g1-station-5",
+          "group": "Món ngon"
+        },
+        {
+          "station": "g3-station-4",
+          "group": "Món ngon"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/banh-tet.webp",
+      "dimensions": [
+        960,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "786d815b17fc52ecb0206793e2b95489c1e5e9ecad192ee7f4cfa90ee871cf9e",
+      "bytes": 69454,
+      "caption": "Bánh tét đã cắt khoanh, 01/04/2009; ảnh minh họa món ăn, không xác nhận nơi sản xuất tại Đà Nẵng.",
+      "author": "Ron Diggity",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_Tet.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Mỹ Khê",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-2",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Bờ biển"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/my-khe.webp",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "6fae4b16daa6a56acd18eb9815a705bbc3b92b5b264b2cff31f1fd08c2f3c428",
+      "bytes": 157100,
+      "caption": "Bãi biển Mỹ Khê, Đà Nẵng, chụp tháng 5/2009. Ảnh tư liệu cảnh biển; không dùng để kết luận điều kiện tắm biển hoặc hiện trạng công trình hôm nay.",
+      "author": "Dragfyre",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Da_Nang.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Bàn Than",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-2",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Bờ biển"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/ban-than.webp",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "997415613e59bd8659b91b37ffccad7214b0f12990590be2928bf98b5f84060b",
+      "bytes": 225966,
+      "caption": "Ghềnh đá Bàn Than, Tam Hải; tên Quảng Nam trong hồ sơ ảnh là địa danh tại thời điểm chụp.",
+      "author": "Giám Định",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ban_Than_cliff%2C_Nui_Thanh%2C_Quang_Nam%2C_Viet_Nam.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Bắc Mỹ An",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-2",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Bờ biển"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src2_image2.webp",
+      "dimensions": [
+        880,
+        516
+      ],
+      "format": "WEBP",
+      "sha256": "8a20307ba05b0d6fab0bb3095f6b3e47fe35553455e210a1661a03d36953e544",
+      "bytes": 49172,
+      "caption": "Bãi biển Bắc Mỹ An · Hình 3.2 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Tam Thanh",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-2",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Bờ biển"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/tam-thanh.webp",
+      "dimensions": [
+        1440,
+        928
+      ],
+      "format": "WEBP",
+      "sha256": "e1f6da6b816bd3fc2ab4c319964a9625742c59fbe5735587357b5da71cbd3cfd",
+      "bytes": 183156,
+      "caption": "Bãi biển Tam Thanh, ảnh chụp ngày 28/09/2026.",
+      "author": "Darklight786",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AB%C3%A3i_bi%E1%BB%83n_Tam_Thanh.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": false,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "An Bàng",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-2",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-4",
+          "group": "Quanh Hội An"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Bờ biển"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/an-bang.webp",
+      "dimensions": [
+        1440,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "f2b884d213682038476f7f138953d1087fefdecafc44e9a54a40db64323c27cd",
+      "bytes": 118866,
+      "caption": "Bãi biển An Bàng, Hội An, 23/11/2024.",
+      "author": "Alexkom000",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-23_An_Bang_Beach_in_Hoi_An_in_November.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "lowResolution": false,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Cửa Đại",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-2",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-4",
+          "group": "Quanh Hội An"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Bờ biển"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/cua-dai.webp",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "33101038c11f04f1ee0585201ffff7a712bc150a23e023427bcf84cba0bda5a5",
+      "bytes": 134032,
+      "caption": "Bãi biển Cửa Đại, Hội An, ảnh 09/05/2009; ảnh tư liệu, không phản ánh hiện trạng bờ biển.",
+      "author": "Dragfyre",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACua_Dai_Beach_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "lowResolution": false,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Hà My",
+      "uses": [
+        {
+          "station": "g1-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g2-station-2",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Bờ biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Bờ biển"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Bãi biển Hà My nằm về phía bắc phố cổ Hội An. Nơi đây còn gắn với sinh hoạt của người dân làng chài.",
+      "readingTitle": "Cổng thông tin du lịch Đà Nẵng – Những điểm đến không nên bỏ lỡ quanh phố cổ Hội An",
+      "readingUrl": "https://danangfantasticity.com/kham-pha/nhung-diem-den-khong-nen-bo-lo-quanh-pho-co-hoi-an"
+    },
+    {
+      "name": "Bịt mắt bắt dê",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Trò chơi"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Trò chơi"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/bit-mat-bat-de.webp",
+      "dimensions": [
+        645,
+        430
+      ],
+      "format": "WEBP",
+      "sha256": "4ddf2cc7a29cfb234be990592ca3c692bf85f556423f053730bcf15fdb8185cf",
+      "bytes": 107234,
+      "caption": "Học sinh chơi bịt mắt bắt dê trong ngày hội văn hóa dân gian",
+      "author": "Phương Trà / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/vui-he-voi-tro-choi-dan-gian-3191760.html",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Ô làng",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Trò chơi"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Trò chơi"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image60.webp",
+      "dimensions": [
+        766,
+        680
+      ],
+      "format": "WEBP",
+      "sha256": "a16ed7350cd9f7afbdba74fe12c9db8e39666a5dca1c48b8caf56e3ccc471da6",
+      "bytes": 67156,
+      "caption": "Trò chơi ô làng · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Kéo co",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Trò chơi"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Trò chơi"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/240-van-dong-vien-du-giai-keo-co-dai-hoi-the-duc-the-thao-thanh-pho-da-nang-3335813.html"
+    },
+    {
+      "name": "Nhảy bao bố",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Trò chơi"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Trò chơi"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image61.webp",
+      "dimensions": [
+        773,
+        680
+      ],
+      "format": "WEBP",
+      "sha256": "ee5bdeb67538b81688c6dc6df93693e496af185326031c205676df5bb0458ead",
+      "bytes": 79686,
+      "caption": "Nhảy bao bố · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Đập niêu đất",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Trò chơi"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Trò chơi"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://commons.wikimedia.org/wiki/File%3AB%E1%BB%8Bt_m%E1%BA%AFt_%C4%91%E1%BA%ADp_ni%C3%AAu_-_H%E1%BB%99i_Lim%2C_B%E1%BA%AFc_Ninh.JPG"
+    },
+    {
+      "name": "Bài chòi",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Trò chơi"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Trò chơi"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/bai-choi.webp",
+      "dimensions": [
+        960,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "5a13db7e02dfb8b08895ce0ed864ac8d519bb30bcf032ff7f61c2d29eafbcb49",
+      "bytes": 145050,
+      "caption": "Một buổi chơi bài chòi tại Hội An, 08/05/2012.",
+      "author": "LÊ TẤN LỘC",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Cầu ngư",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Ngày hội"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Ngày hội"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/2-src2_image3.webp",
+      "dimensions": [
+        880,
+        587
+      ],
+      "format": "WEBP",
+      "sha256": "6ea065d0ac448c89cc8e0acdda244bc5832f08a839052613a99e8ed8416ddae2",
+      "bytes": 78962,
+      "caption": "Lễ hội Cầu ngư · Hình 1 · GDĐP Đà Nẵng lớp 2",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Mục Đồng",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Ngày hội"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Ngày hội"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/2-src2_image10.webp",
+      "dimensions": [
+        861,
+        680
+      ],
+      "format": "WEBP",
+      "sha256": "2f8eff8e61e830d8169814e2210231e8798406f155746047b729a23b96513e0e",
+      "bytes": 87008,
+      "caption": "Lễ hội Mục Đồng · Hình 3 · GDĐP Đà Nẵng lớp 2",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Cầu Bông",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Ngày hội"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Ngày hội"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/2-src2_image12.webp",
+      "dimensions": [
+        879,
+        627
+      ],
+      "format": "WEBP",
+      "sha256": "9d1bb6ec5440445a6cdc004788d5469ffc9474c83d1065c8d068aa26a20e2a68",
+      "bytes": 123878,
+      "caption": "Lễ hội Cầu bông · Hình 5 · GDĐP Đà Nẵng lớp 2",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Mừng lúa mới",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Ngày hội"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Ngày hội"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/2-src2_image9.webp",
+      "dimensions": [
+        876,
+        618
+      ],
+      "format": "WEBP",
+      "sha256": "04376a81c628342454fd45f87ea28f9474f925a36e46047aff050f2d54e70e32",
+      "bytes": 107670,
+      "caption": "Lễ hội Mừng lúa mới · Hình 4 · GDĐP Đà Nẵng lớp 2",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Lễ hội đình làng Túy Loan",
+      "uses": [
+        {
+          "station": "g1-station-2",
+          "group": "Ngày hội"
+        },
+        {
+          "station": "g2-station-5",
+          "group": "Ngày hội"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/2-src2_image11.webp",
+      "dimensions": [
+        876,
+        672
+      ],
+      "format": "WEBP",
+      "sha256": "591e1dc32da3afa72e21bf8928f6bf4e61a2bcd52adb75c208eeca7c425514e3",
+      "bytes": 133532,
+      "caption": "Lễ hội đình làng Túy Loan · Hình 2 · GDĐP Đà Nẵng lớp 2",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Suối Tiên – Quế Sơn Trung",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối quen thuộc"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/suoi-tien-official-1.webp",
+      "dimensions": [
+        1000,
+        667
+      ],
+      "format": "WEBP",
+      "sha256": "6384008438e0118d1c61e51e35f0b2b84d62cedb02ee6e78fbef1825faae81e6",
+      "bytes": 95028,
+      "caption": "Suối Tiên, Quế Sơn: cảnh dòng suối giữa rừng",
+      "author": "Trung tâm Thông tin du lịch – Cục Du lịch Quốc gia Việt Nam",
+      "sourceUrl": "https://vietnamtourism.vn/index.php/tourism/items/1056/5",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Suối Lương",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối quen thuộc"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image100.webp",
+      "dimensions": [
+        656,
+        500
+      ],
+      "format": "WEBP",
+      "sha256": "73ea177a9a2499dd345e0d62d8c17d09f13b0e95a537d8dd78f5df342c9bf7d1",
+      "bytes": 61918,
+      "caption": "Suối Lương, phường Hải Vân · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Suối Hoa",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối quen thuộc"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Dòng suối đầu nguồn ở vùng Hòa Vang, có ghềnh thác và cây rừng.",
+      "readingTitle": "Cổng thông tin xã Hòa Vang – Khu sinh thái Suối Hoa",
+      "readingUrl": "https://hoavang.danang.gov.vn/vi/w/khu-sinh-thai-suoi-hoa-53050"
+    },
+    {
+      "name": "Suối Mơ – Hà Nha",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối quen thuộc"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image93.webp",
+      "dimensions": [
+        880,
+        680
+      ],
+      "format": "WEBP",
+      "sha256": "985bedfdf5ff637d6c76cd19e0ca016c3c6c01d964fc9b58f43887095f2b480e",
+      "bytes": 100124,
+      "caption": "Suối Mơ, xã Hà Nha · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Suối Mơ – Bà Nà",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối quen thuộc"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image101.webp",
+      "dimensions": [
+        880,
+        525
+      ],
+      "format": "WEBP",
+      "sha256": "3d6f920e45af193496a78d5756da037604f129caf6c0f8cd5ee1d2f48c557415",
+      "bytes": 107956,
+      "caption": "Suối Mơ, xã Bà Nà · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Suối Mơ Loong",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối giữa rừng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://namgiang.danang.gov.vn/du-lich/xa-nam-giang-khao-sat-tiem-nang-du-lich-sinh-thai-348831"
+    },
+    {
+      "name": "Suối Nà Nghệ",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối giữa rừng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/la-lam-ho-giang-thom-suoi-na-nghe-3305710.html"
+    },
+    {
+      "name": "Suối Vũng Bọt",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối giữa rừng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/kham-pha-ve-dep-quyen-ru-cua-ta-lang-gian-bi-3196191.html"
+    },
+    {
+      "name": "Suối Sông Hương",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối giữa rừng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/suoi-song-huong-3195786.html"
+    },
+    {
+      "name": "Suối Nước Ví",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối giữa rừng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/hoang-so-thac-nuoc-vi-3082345.html"
+    },
+    {
+      "name": "Suối Khe Me",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối giữa rừng"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Suối Khe Me là một trong những dòng suối được nhắc đến khi tìm hiểu thiên nhiên miền núi Đà Nẵng. Em chỉ nên quan sát cùng người lớn ở nơi an toàn.",
+      "readingTitle": "Báo Đà Nẵng – Trekking mùa mưa: khi đam mê vượt qua giới hạn an toàn",
+      "readingUrl": "https://baodanang.vn/trekking-mua-mua-khi-dam-me-vuot-qua-gioi-han-an-toan-3308350.html"
+    },
+    {
+      "name": "Suối khoáng nóng Núi Thần Tài",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối nóng"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/nui-than-tai.webp",
+      "dimensions": [
+        960,
+        640
+      ],
+      "format": "WEBP",
+      "sha256": "5253c0ea1f39dcc73ac010876c14c6e43894eff4e973182370a7918bc336b0f8",
+      "bytes": 342502,
+      "caption": "Một góc công viên suối khoáng nóng Núi Thần Tài, 16/03/2017.",
+      "author": "Linhvvn",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACVKSN_N%C3%BAi_Th%E1%BA%A7n_T%C3%A0i.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Suối nước nóng Tây Viên",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối nóng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/huyen-tich-suoi-nuoc-nong-tay-vien-3235490.html"
+    },
+    {
+      "name": "Suối nước nóng A Păng",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Suối nóng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/suoi-nong-a-pang-3082455.html"
+    },
+    {
+      "name": "Khe Răm",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Khe nước"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/hoang-so-khe-ram-3196581.html"
+    },
+    {
+      "name": "Khe Hội Yên",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Khe nước"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Khe Hội Yên là một địa điểm sinh thái tự nhiên được giới thiệu trong vùng Hòa Vang.",
+      "readingTitle": "Cổng thông tin xã Hòa Vang – Điểm hẹn ngày nắng lên",
+      "readingUrl": "https://hoavang.danang.gov.vn/vi/w/diem-hen-ngay-nang-len-440918"
+    },
+    {
+      "name": "Thác Ồ Ồ",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác trong bài"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image96.webp",
+      "dimensions": [
+        880,
+        674
+      ],
+      "format": "WEBP",
+      "sha256": "400301b97a9197a6f7edab03ce43a0f1dded05fcda8e168dbdbf8d5d644008bf",
+      "bytes": 172776,
+      "caption": "Thác Ồ Ồ, xã Sơn Cẩm Hà · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Thác Grăng",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác trong bài"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image110.webp",
+      "dimensions": [
+        880,
+        587
+      ],
+      "format": "WEBP",
+      "sha256": "3b03f137e3d047f8688b27e6ad991c750060668a7315ef55fbffa5ed54fe3933",
+      "bytes": 115092,
+      "caption": "Thác Grăng, xã Bến Giằng · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Thác Hòa Phú Thành",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác trong bài"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image112.webp",
+      "dimensions": [
+        726,
+        355
+      ],
+      "format": "WEBP",
+      "sha256": "ae783db5876312f32ce6eb283b073854b0517fd58df04bf86377f1bb636099b3",
+      "bytes": 78264,
+      "caption": "Thác Hòa Phú Thành, xã Hòa Vang · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Thác ở Hố Giang Thơm",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác trong bài"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/1-image97.webp",
+      "dimensions": [
+        880,
+        678
+      ],
+      "format": "WEBP",
+      "sha256": "60d429e82bea0d67e1d2bbf0729ee1310a22d2a27f51ff890f08ae33c60adb29",
+      "bytes": 137496,
+      "caption": "Thác ở Hố Giang Thơm, xã Tam Mỹ · GDĐP Đà Nẵng lớp 1",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Thác Hạ",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác gần suối"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Thác Hạ nằm trong khu sinh thái Suối Hoa. Em có thể nghe tên và liên hệ với bài học về dòng nước đổ từ cao xuống thấp.",
+      "readingTitle": "Cổng thông tin xã Hòa Vang – Khu sinh thái Suối Hoa",
+      "readingUrl": "https://hoavang.danang.gov.vn/vi/w/khu-sinh-thai-suoi-hoa-53050"
+    },
+    {
+      "name": "Thác Rù Rì",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác gần suối"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Thác Rù Rì cũng là một thác được giới thiệu ở khu Suối Hoa.",
+      "readingTitle": "Cổng thông tin xã Hòa Vang – Khu sinh thái Suối Hoa",
+      "readingUrl": "https://hoavang.danang.gov.vn/vi/w/khu-sinh-thai-suoi-hoa-53050"
+    },
+    {
+      "name": "Thác Bạch Lan",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác gần suối"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/suoi-song-huong-3195786.html"
+    },
+    {
+      "name": "Thác Gieo",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác gần suối"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Nước từ vùng núi Hàng Mồ đổ xuống tạo thành thác Gieo và chảy về suối Nà Nghệ.",
+      "readingTitle": "Báo Đà Nẵng – Lạ lẫm hố Giang Thơm, suối Nà Nghệ",
+      "readingUrl": "https://baodanang.vn/la-lam-ho-giang-thom-suoi-na-nghe-3305710.html"
+    },
+    {
+      "name": "Thác Khe Mun",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác gần suối"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Thác Khe Mun là một trong những cảnh quan tự nhiên được giới thiệu ở vùng Hòa Vang.",
+      "readingTitle": "Cổng thông tin xã Hòa Vang – Điểm hẹn ngày nắng lên",
+      "readingUrl": "https://hoavang.danang.gov.vn/vi/w/diem-hen-ngay-nang-len-440918"
+    },
+    {
+      "name": "Thác Xà Nây",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác gần suối"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Thác Xà Nây là một địa điểm thiên nhiên khác ở vùng Hòa Vang được ghi trong bài giới thiệu của địa phương.",
+      "readingTitle": "Cổng thông tin xã Hòa Vang – Điểm hẹn ngày nắng lên",
+      "readingUrl": "https://hoavang.danang.gov.vn/vi/w/diem-hen-ngay-nang-len-440918"
+    },
+    {
+      "name": "Thác Mây Treo",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác giữa núi"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/hung-vi-thac-may-treo-3287039.html"
+    },
+    {
+      "name": "Thác Rơ-cung",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác giữa núi"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Thác Rơ-cung là thắng cảnh ở vùng Tây Giang, giữa thiên nhiên miền núi.",
+      "readingTitle": "Cổng thông tin xã Hùng Sơn – Say đắm Tây Giang",
+      "readingUrl": "https://hungson.danang.gov.vn/du-lich/say-dam-tay-giang-311567"
+    },
+    {
+      "name": "Thác Tiên",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác giữa núi"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/thac-tien.webp",
+      "dimensions": [
+        960,
+        539
+      ],
+      "format": "WEBP",
+      "sha256": "5e03f16ce85ed4bd89c4171b8d9ff00a708a69fe5a779dea2155a7bcc7aa8614",
+      "bytes": 252574,
+      "caption": "Thác Tiên và cầu tại khu du lịch Cổng Trời Đông Giang, ảnh 23/04/2022.",
+      "author": "Congtroidonggiang",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-tien-tai-khu-du-lich-cong-troi-dong-giang.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Thác Trứng Rồng",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác giữa núi"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/thac-trung-rong.webp",
+      "dimensions": [
+        960,
+        640
+      ],
+      "format": "WEBP",
+      "sha256": "ce516df798ae4f47c275dff1f68a64abd82e2f7849f2d74b2e46fae444695673",
+      "bytes": 197856,
+      "caption": "Thác Trứng Rồng tại Cổng Trời Đông Giang, ảnh 03/06/2022; không dùng ảnh để đánh giá an toàn dưới nước.",
+      "author": "Congtroidonggiang",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThac-trung-rong-t%E1%BA%A1i-kdl-cong-troi-dong-giang.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Thác Khe Lim",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác giữa núi"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodaklak.vn/channel/8427/201906/ky-thu-thac-khe-lim-5635520/"
+    },
+    {
+      "name": "Thác Ba Đờ Phò",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác giữa núi"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Bài viết về thiên nhiên Đà Nẵng nhắc đến thác Ba Đờ Phò ở vùng Hòa Bắc. Em không tự ý đến gần thác.",
+      "readingTitle": "Báo Đà Nẵng – Trekking mùa mưa: khi đam mê vượt qua giới hạn an toàn",
+      "readingUrl": "https://baodanang.vn/trekking-mua-mua-khi-dam-me-vuot-qua-gioi-han-an-toan-3308350.html"
+    },
+    {
+      "name": "Thác Làng Vân",
+      "uses": [
+        {
+          "station": "g1-station-3",
+          "group": "Thác giữa núi"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Thác Làng Vân là một trong những thác được nhắc đến trong bài giới thiệu thiên nhiên Đà Nẵng. Em tìm hiểu qua tư liệu và không tự đi vào nơi hoang vắng.",
+      "readingTitle": "Báo Đà Nẵng – Trekking mùa mưa: khi đam mê vượt qua giới hạn an toàn",
+      "readingUrl": "https://baodanang.vn/trekking-mua-mua-khi-dam-me-vuot-qua-gioi-han-an-toan-3308350.html"
+    },
+    {
+      "name": "Thành Điện Hải",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Di tích"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Di tích"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Di tích"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Di tích"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Di tích"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Di tích"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade1/media/dien-hai-gate.webp",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "44008217a16e2b5d62bc7551b7d2d94eb684bcd3e043bc7ac0d34d86d7f9c3a9",
+      "bytes": 430754,
+      "caption": "Cửa Đông Thành Điện Hải theo chú thích nguồn ảnh, năm 2024.",
+      "author": "Botminh24",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dien_Hai_Citadel_East_Gate.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Hải Vân Quan",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Di tích"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Di tích"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Di tích"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Di tích"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Di tích"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Di tích"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade5/photos/hai-van-2024.webp",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "b3db8447e2f024a744cfc6d8f94782299f93ba2079aba70299be4b9592795482",
+      "bytes": 345000,
+      "caption": "Một góc công trình trong khu di tích Hải Vân Quan, chụp ngày 01/08/2024 sau đợt tu bổ; không phải ảnh cận cảnh chữ trên cổng. Ảnh tư liệu theo thời điểm, không thay thông báo tham quan hiện hành.",
+      "author": "Chainwit.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fortress_on_top_of_the_Hai_Van_Pass_-_H%E1%BA%A3i_V%C3%A2n_Quan_%282024%29_-_img_22.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Địa đạo Kỳ Anh",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Di tích"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Di tích"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Di tích"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Di tích"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Di tích"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Di tích"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/ky-anh-loi-vao.webp",
+      "dimensions": [
+        1000,
+        750
+      ],
+      "format": "WEBP",
+      "sha256": "31d2af57b7ea4729a52a55d1c091191f4e35776509f98596da9c9506ff70212c",
+      "bytes": 264814,
+      "caption": "Ảnh tư liệu địa đạo Kỳ Anh (hồ sơ ảnh ghi lối ra địa đạo).",
+      "author": "Nguyễn Cường / SGGP",
+      "sourceUrl": "https://www.sggp.org.vn/doc-dao-phao-dai-trong-cat-hon-32km-post805662.html",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Khu lưu niệm Mẹ Nhu",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Di tích"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Di tích"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Di tích"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Di tích"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Di tích"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Di tích"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/me-nhu-luu-niem.webp",
+      "dimensions": [
+        980,
+        735
+      ],
+      "format": "WEBP",
+      "sha256": "f2ed60bf05aa0b2dd209bc441e055f98b560491c9ff4c1f8883386cdbb748d55",
+      "bytes": 134404,
+      "caption": "Khu lưu niệm nhà Mẹ Nhu và 7 dũng sĩ",
+      "author": "Thục Nhân / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/uy-nghiem-tuong-dai-me-dung-si-thanh-khe-3196042.html",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Mỹ Sơn",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Đền tháp và bảo tàng"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/my-son.jpg",
+      "dimensions": [
+        1280,
+        853
+      ],
+      "format": "JPEG",
+      "sha256": "89496f0f78a794d226211413a9b9a669c0cd13770b91df0776c14944e1d8307a",
+      "bytes": 401760,
+      "caption": "Tháp gạch tại Khu đền tháp Mỹ Sơn (ảnh 03/04/2024).",
+      "author": "© Superbass / CC-BY-SA-4.0 (via Wikimedia Commons)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-04-03-My_Son-3824.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": false,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Tháp Chiên Đàn",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Đền tháp và bảo tàng"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/4-src2_image7.webp",
+      "dimensions": [
+        880,
+        639
+      ],
+      "format": "WEBP",
+      "sha256": "292bf420ee5ea56fe5a5fc82d8a7a5fbce2bb1f0453d125887a24af4555d342a",
+      "bytes": 182280,
+      "caption": "Tháp Chiên Đàn · Hình 3.1 · GDĐP Đà Nẵng lớp 4",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Tháp Khương Mỹ",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Đền tháp và bảo tàng"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/4-src2_image12.webp",
+      "dimensions": [
+        877,
+        641
+      ],
+      "format": "WEBP",
+      "sha256": "f8e82ad13e7e9594f85d64e0334f11277a927b892390f05676211deb29c11cd2",
+      "bytes": 95168,
+      "caption": "Tháp Khương Mỹ · Chủ đề 3 · GDĐP Đà Nẵng lớp 4",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Bảo tàng Điêu khắc Chăm",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Đền tháp và bảo tàng"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade45/photos/cham.webp",
+      "dimensions": [
+        1000,
+        750
+      ],
+      "format": "WEBP",
+      "sha256": "488959d04bcaa4abeafdf6a2dea29a8c623dfdcfdd993a8f72c22e63a2b6fd21",
+      "bytes": 162204,
+      "caption": "Bảo tàng Điêu khắc Chăm, Đà Nẵng, ảnh tư liệu năm 2011; không phải ảnh một hiện vật cụ thể.",
+      "author": "Phó Nháy",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Cham_Sculpture.jpg",
+      "license": "Phạm vi công cộng (theo hồ sơ)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Bảo tàng Đà Nẵng",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g4-station-2",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Đền tháp và bảo tàng"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Đền tháp và bảo tàng"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade45/photos/museum-old.webp",
+      "dimensions": [
+        1200,
+        673
+      ],
+      "format": "WEBP",
+      "sha256": "c7e0538f29074e02c11e19a039825592881e9aaeec1aa0d9327676d89f06e4fb",
+      "bytes": 111532,
+      "caption": "Bảo tàng Đà Nẵng trong ảnh năm 2018 tại địa điểm cũ; không dùng xác nhận địa chỉ hay trưng bày hiện hành.",
+      "author": "Linhcandng",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_%C4%90%C3%A0_N%E1%BA%B5ng.jpeg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Nguyễn Tri Phương",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Người có công"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Người có công"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Người có công"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Người có công"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade1/media/nguyen-tri-phuong.webp",
+      "dimensions": [
+        540,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "03fa2ac41c16ed74f64d20c5e7601dd360bbb5f5cb41a963c056299b9eb549a3",
+      "bytes": 71416,
+      "caption": "Tượng Nguyễn Tri Phương tại Thành Điện Hải, ảnh tư liệu năm 2015; không phải ảnh chân dung sống.",
+      "author": "Vuong Tri Binh",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Nguyen_Tri_Phuong_in_Da_Nang_in_2015.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Nguyễn Văn Thoại",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Người có công"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Người có công"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Người có công"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Người có công"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/g2s3-thoai.webp",
+      "dimensions": [
+        977,
+        1156
+      ],
+      "format": "WEBP",
+      "sha256": "a6b851cf2c8613d3a681c223a079777704ebcf9ce911d826f991d40d025f5b1e",
+      "bytes": 194974,
+      "caption": "Tượng danh tướng Nguyễn Văn Thoại",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Huỳnh Thúc Kháng",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Người có công"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Người có công"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Người có công"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Người có công"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/huynh-thuc-khang.webp",
+      "dimensions": [
+        765,
+        1294
+      ],
+      "format": "WEBP",
+      "sha256": "f3494c48e23343c4411688d48fa04eed7424f05e7ea77898d3d891633a2a90de",
+      "bytes": 76582,
+      "caption": "Chân dung Huỳnh Thúc Kháng năm 1937; không phải ảnh Nhà lưu niệm.",
+      "author": "Không rõ người chụp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mr_Hu%E1%BB%B3nh_Th%C3%BAc_Kh%C3%A1ng.jpg",
+      "license": "Phạm vi công cộng (theo hồ sơ)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Vietnam",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Hoàng Diệu",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Người có công"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Người có công"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Người có công"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Người có công"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/hoang-dieu-lang.webp",
+      "dimensions": [
+        1440,
+        942
+      ],
+      "format": "WEBP",
+      "sha256": "e63c1258187bcb914cc557604b6d014085184be5ac138838bc5c5e6405c34e9b",
+      "bytes": 149120,
+      "caption": "Khu lăng mộ Tổng đốc Hoàng Diệu tại Điện Bàn",
+      "author": "Báo Đắk Lắk",
+      "sourceUrl": "https://baodaklak.vn/channel/9803/202105/en-quang-nam-tham-nha-luu-niem-tong-doc-hoang-dieu-5734778/",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Phan Châu Trinh",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Người có công"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Người có công"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Người có công"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Người có công"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/phan-chau-trinh.webp",
+      "dimensions": [
+        900,
+        1212
+      ],
+      "format": "WEBP",
+      "sha256": "1be525ade8ee557774c066c604599bd1a7e25a1b7ea4e4625b9138bb9b906808",
+      "bytes": 185584,
+      "caption": "Chân dung tư liệu Phan Châu Trinh, khoảng năm 1910. Giữ nguyên ảnh gốc; không tô màu hoặc phục dựng khuôn mặt bằng AI.",
+      "author": "Không rõ người chụp",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phan_Ch%C3%A2u_Trinh_at_the_age_of_37.jpg",
+      "license": "Phạm vi công cộng (theo hồ sơ)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Phan_Ch%C3%A2u_Trinh_at_the_age_of_37.jpg",
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Trần Quý Cáp",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Người có công"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Người có công"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Người có công"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Người có công"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/tran-quy-cap.webp",
+      "dimensions": [
+        263,
+        350
+      ],
+      "format": "WEBP",
+      "sha256": "11e37361a52f8d1e0db2373c8b6f7c72c631778687d3287ad4c5dcfde4724fc2",
+      "bytes": 7248,
+      "caption": "Bản chân dung tư liệu Trần Quý Cáp, nguồn Cổng thông tin thành phố Đà Nẵng qua Wikimedia Commons; không phải ảnh chụp sự kiện Duy Tân. Bản gốc 263 × 350 px.",
+      "author": "Không rõ tác giả",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tr%E1%BA%A7n_Qu%C3%BD_C%C3%A1p_%28%E9%99%B3%E5%AD%A3%E6%81%B0%29.jpg",
+      "license": "Phạm vi công cộng (theo hồ sơ)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tr%E1%BA%A7n_Qu%C3%BD_C%C3%A1p_%28%E9%99%B3%E5%AD%A3%E6%81%B0%29.jpg",
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Mẹ Nhu",
+      "uses": [
+        {
+          "station": "g1-station-4",
+          "group": "Người có công"
+        },
+        {
+          "station": "g2-station-3",
+          "group": "Người có công"
+        },
+        {
+          "station": "g3-station-2",
+          "group": "Người có công"
+        },
+        {
+          "station": "g5-ky-anh-me-nhu",
+          "group": "Người có công"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/me-nhu-tuong.webp",
+      "dimensions": [
+        980,
+        657
+      ],
+      "format": "WEBP",
+      "sha256": "9dd128aa692aa51d99fe1b8d17ef8995ce87d782be43fb12ff57a84190684855",
+      "bytes": 44564,
+      "caption": "Tượng đài Mẹ Dũng sĩ Thanh Khê",
+      "author": "Thục Nhân / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/uy-nghiem-tuong-dai-me-dung-si-thanh-khe-3196042.html",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Túy Loan",
+      "uses": [
+        {
+          "station": "g1-station-5",
+          "group": "Làng làm món ngon"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/2-src2_image11.webp",
+      "dimensions": [
+        876,
+        672
+      ],
+      "format": "WEBP",
+      "sha256": "591e1dc32da3afa72e21bf8928f6bf4e61a2bcd52adb75c208eeca7c425514e3",
+      "bytes": 133532,
+      "caption": "Đình làng Túy Loan trong ngày hội · Hình 2 · GDĐP Đà Nẵng lớp 2",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Nam Ô",
+      "uses": [
+        {
+          "station": "g1-station-5",
+          "group": "Làng làm món ngon"
+        },
+        {
+          "station": "g2-station-2",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-4",
+          "group": "Làng biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Ven thành phố"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/nam-o.webp",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "ce349930717c4502ad9ccb42e1bcef9ce436fdc3753746263da1302a92d6fe34",
+      "bytes": 175466,
+      "caption": "Làng chài Nam Ô, Đà Nẵng – ảnh bối cảnh địa phương, không phải ảnh cơ sở sản xuất nước mắm.",
+      "author": "Bánhmỳchảo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nam_%C3%94%2C_%C4%90%C3%A0_N%E1%BA%B5ng.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Trà Quế",
+      "uses": [
+        {
+          "station": "g1-station-5",
+          "group": "Làng làm món ngon"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/hoi-an-tra-que.webp",
+      "dimensions": [
+        1600,
+        973
+      ],
+      "format": "WEBP",
+      "sha256": "569ea5af6a217d834cb2655fa776f181842bb7f4fe77a8a5c0528a85a91eedc3",
+      "bytes": 432852,
+      "caption": "Làng rau Trà Quế",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Gốm Thanh Hà",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Làng nghề"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/hoi-an-thanh-ha.webp",
+      "dimensions": [
+        1419,
+        943
+      ],
+      "format": "WEBP",
+      "sha256": "7cc0b31c16735885c7dc69158b00cf4cf5fe78616206f61a1b61826257c9904c",
+      "bytes": 194820,
+      "caption": "Sản phẩm gốm Thanh Hà",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Rau Trà Quế",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Làng nghề"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/hoi-an-tra-que.webp",
+      "dimensions": [
+        1600,
+        973
+      ],
+      "format": "WEBP",
+      "sha256": "569ea5af6a217d834cb2655fa776f181842bb7f4fe77a8a5c0528a85a91eedc3",
+      "bytes": 432852,
+      "caption": "Làng rau Trà Quế",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Mộc Kim Bồng",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Làng nghề"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/4-src4_image3.webp",
+      "dimensions": [
+        880,
+        614
+      ],
+      "format": "WEBP",
+      "sha256": "d32e1e6826b10424abe9d226f643a1233ba07eda558a84c2b12f1657cfc6804e",
+      "bytes": 102232,
+      "caption": "Làng mộc Kim Bồng · Hình 5.2 · GDĐP Đà Nẵng lớp 4",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Lụa Mã Châu",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Làng nghề"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade45/photos/ma-chau.webp",
+      "dimensions": [
+        563,
+        1000
+      ],
+      "format": "WEBP",
+      "sha256": "39641ef0f7398bf148c3fca157641ea8230ca2e8a754490436be4c94af2999f8",
+      "bytes": 24922,
+      "caption": "Sản phẩm lụa Mã Châu theo chú thích của tác giả; không phải ảnh xưởng hay công đoạn dệt.",
+      "author": "Ptdtch",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_m%C3%A3_ch%C3%A2u_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Đúc đồng Phước Kiều",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Làng nghề"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/phuoc-kieu-san-pham.webp",
+      "dimensions": [
+        980,
+        680
+      ],
+      "format": "WEBP",
+      "sha256": "bb46b6fc3110ab79b9ef02f74d5a549d3436c943a95f172f780682f7c670d272",
+      "bytes": 125458,
+      "caption": "Thành phẩm đồng",
+      "author": "Lâm Quang Bình / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/channel/5433/202310/lang-duc-dong-phuoc-kieu-3958937/",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Đá mỹ nghệ Non Nước",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Làng nghề"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Làng nghề"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/non-nuoc-1.webp",
+      "dimensions": [
+        512,
+        911
+      ],
+      "format": "WEBP",
+      "sha256": "b0d4369520191bfa69d1bf3e8bf0a0419df0ffbe777b39b89494d6d07c46558d",
+      "bytes": 84692,
+      "caption": "Sản phẩm đá mỹ nghệ Non Nước",
+      "author": "Cổng thông tin du lịch Đà Nẵng",
+      "sourceUrl": "https://danangfantasticity.com/en/lang-da-my-nghe-non-nuoc",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Chiếu Cẩm Nê",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Nghề quanh em"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/g2s1-lang-chieu.webp",
+      "dimensions": [
+        893,
+        733
+      ],
+      "format": "WEBP",
+      "sha256": "d51d0dd91c24e9dfa4296c59b48690040e9ba301394d2e39bfb243eac8fc8496",
+      "bytes": 170450,
+      "caption": "Cổng làng Cẩm Nê",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Chiếu Bàn Thạch",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Nghề quanh em"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/2-src4_image9.webp",
+      "dimensions": [
+        880,
+        544
+      ],
+      "format": "WEBP",
+      "sha256": "9a49bbd1c8fd518b575e9a35ee091b44269da4592c177e827092d2869e0a4d07",
+      "bytes": 148882,
+      "caption": "Chợ chiếu Bàn Thạch · Hình 5.3 · GDĐP Đà Nẵng lớp 2",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Nước mắm Nam Ô",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Nghề quanh em"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/nam-o-chai.webp",
+      "dimensions": [
+        1440,
+        1045
+      ],
+      "format": "WEBP",
+      "sha256": "2496aa9d43797559295202c5e49f4636e8836efcc328c4062cacf222428d43c8",
+      "bytes": 252364,
+      "caption": "Nước mắm Nam Ô được đóng chai và xuất đi muôn nơi",
+      "author": "Diệp Trần / VietTimes",
+      "sourceUrl": "https://viettimes.vn/anh-ngam-quy-trinh-che-bien-ca-com-thanh-nuoc-mam-nam-o-tru-danh-post164376.html",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Thúng chai Thọ Quang",
+      "uses": [
+        {
+          "station": "g2-station-1",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-3",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g4-station-4",
+          "group": "Nghề quanh em"
+        },
+        {
+          "station": "g5-lua-ma-chau",
+          "group": "Nghề quanh em"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/tho-quang-2024.webp",
+      "dimensions": [
+        1280,
+        854
+      ],
+      "format": "WEBP",
+      "sha256": "8c785f4df8d002137ce46f90553875e723e022dad46795bf3e6aad683425b3d8",
+      "bytes": 338234,
+      "caption": "Bờ biển Thọ Quang, Đà Nẵng, năm 2024 – ảnh bối cảnh thuyền thúng ven biển, không phải ảnh công đoạn đan tại hộ nghề.",
+      "author": "Alexey Komarov (Alexkom000)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-30_Da_Nang%2C_Tho_Quang_Beach.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Sơn Trà",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Rừng và đảo"
+        },
+        {
+          "station": "g5-station-5",
+          "group": "Rừng và đảo"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/g2s2-son-tra.webp",
+      "dimensions": [
+        644,
+        343
+      ],
+      "format": "WEBP",
+      "sha256": "db3b851eb4110666d66920684d364d0804fa570faf8fdd4f06506e0e7e0ddb22",
+      "bytes": 45024,
+      "caption": "Đàn voọc chà vá chân nâu trong tài liệu về Sơn Trà",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Cù Lao Chàm",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Rừng và đảo"
+        },
+        {
+          "station": "g5-station-5",
+          "group": "Rừng và đảo"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/g2s2-cu-lao.webp",
+      "dimensions": [
+        376,
+        246
+      ],
+      "format": "WEBP",
+      "sha256": "45bac6c7f92f65631fa23d9c82c115b13cc31c12b0ce622a21a5ce2137fe9518",
+      "bytes": 24520,
+      "caption": "San hô ở biển Cù Lao Chàm theo tài liệu",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Hòn Lao",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Rừng và đảo"
+        },
+        {
+          "station": "g5-station-5",
+          "group": "Rừng và đảo"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://dt.gov.vn/data/chua-hai-tang"
+    },
+    {
+      "name": "Rừng dừa Bảy Mẫu",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Rừng và đảo"
+        },
+        {
+          "station": "g2-station-4",
+          "group": "Quanh Hội An"
+        },
+        {
+          "station": "g5-station-5",
+          "group": "Rừng và đảo"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/trong-10-thang-khu-du-lich-rung-dua-bay-mau-cam-thanh-don-1-65-trieu-luot-khach-3357456.html"
+    },
+    {
+      "name": "Bà Nà",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Rừng và đảo"
+        },
+        {
+          "station": "g4-station-1",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-5",
+          "group": "Rừng và đảo"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade45/photos/bana.webp",
+      "dimensions": [
+        1200,
+        800
+      ],
+      "format": "WEBP",
+      "sha256": "fc3328183dd93ccc3e0b8f135cd67f7812095cb25a166c56d7531521b83dd3d6",
+      "bytes": 131048,
+      "caption": "Bà Nà Hills trong ảnh năm 2019; phân biệt công trình du lịch với cảnh tự nhiên, không dùng xác định thời tiết hiện tại.",
+      "author": "Suicasmo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ba_Na_Hills_20190920.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Núi Ngọc Linh",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Rừng và đảo"
+        },
+        {
+          "station": "g4-station-1",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-5",
+          "group": "Rừng và đảo"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/5-src4_image7.webp",
+      "dimensions": [
+        731,
+        450
+      ],
+      "format": "WEBP",
+      "sha256": "93166311c0938e00827f0be4387cde9047e2cee28afddbe0d13a17343586074e",
+      "bytes": 92298,
+      "caption": "Khối núi Ngọc Linh nhìn từ Trà Linh · Hình 1.5 · GDĐP Đà Nẵng lớp 5",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Mân Thái",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-4",
+          "group": "Làng biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Ven thành phố"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/duoi-anh-binh-minh-3344908.html"
+    },
+    {
+      "name": "Non Nước",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Ven thành phố"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/non-nuoc.webp",
+      "dimensions": [
+        960,
+        640
+      ],
+      "format": "WEBP",
+      "sha256": "10d253b80d1b86c91a75a6c9ebab3ff4977fd5379258b53dbf227eb0e906a458",
+      "bytes": 92028,
+      "caption": "Thuyền thúng trên bãi biển Non Nước, Đà Nẵng, 03/03/2008.",
+      "author": "Vyacheslav Argenberg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANon_nuoc_Basket_boats.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Mỹ An",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Ven thành phố"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Khu vực biển Mỹ An – An Thượng nằm về phía nam bãi biển Mỹ Khê, dọc theo bờ biển thành phố.",
+      "readingTitle": "Cổng thông tin du lịch Đà Nẵng – Những bãi biển đẹp khiến bạn phải lòng Đà Nẵng",
+      "readingUrl": "https://danangfantasticity.com/kham-pha/top-bai-bien-dep-tai-da-nang"
+    },
+    {
+      "name": "Phạm Văn Đồng",
+      "uses": [
+        {
+          "station": "g2-station-2",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-1",
+          "group": "Ven thành phố"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Ven thành phố"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/soi-noi-phong-trao-luyen-tap-street-workout-3159833.html"
+    },
+    {
+      "name": "Chùa Cầu",
+      "uses": [
+        {
+          "station": "g2-station-4",
+          "group": "Quanh Hội An"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/chua-cau.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "JPEG",
+      "sha256": "28f6c2c40dd1c9d1fd379862628ba3d85817ffc45168baf4b7f06083b4efbddd",
+      "bytes": 442821,
+      "caption": "Chùa Cầu, Hội An sau đợt trùng tu (ảnh 01/08/2024).",
+      "author": "Chainwit.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_(Ch%C3%B9a_C%E1%BA%A7u)_after_renovation_-_img_03.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "lowResolution": false,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Làng gốm Thanh Hà",
+      "uses": [
+        {
+          "station": "g2-station-4",
+          "group": "Quanh Hội An"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/hoi-an-thanh-ha.webp",
+      "dimensions": [
+        1419,
+        943
+      ],
+      "format": "WEBP",
+      "sha256": "7cc0b31c16735885c7dc69158b00cf4cf5fe78616206f61a1b61826257c9904c",
+      "bytes": 194820,
+      "caption": "Sản phẩm gốm Thanh Hà",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Làng rau Trà Quế",
+      "uses": [
+        {
+          "station": "g2-station-4",
+          "group": "Quanh Hội An"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/grade2/media/hoi-an-tra-que.webp",
+      "dimensions": [
+        1600,
+        973
+      ],
+      "format": "WEBP",
+      "sha256": "569ea5af6a217d834cb2655fa776f181842bb7f4fe77a8a5c0528a85a91eedc3",
+      "bytes": 432852,
+      "caption": "Làng rau Trà Quế",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Làng mộc Kim Bồng",
+      "uses": [
+        {
+          "station": "g2-station-4",
+          "group": "Quanh Hội An"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/4-src4_image3.webp",
+      "dimensions": [
+        880,
+        614
+      ],
+      "format": "WEBP",
+      "sha256": "d32e1e6826b10424abe9d226f643a1233ba07eda558a84c2b12f1657cfc6804e",
+      "bytes": 102232,
+      "caption": "Làng mộc Kim Bồng · Hình 5.2 · GDĐP Đà Nẵng lớp 4",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Kinh",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Cộng đồng"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image1.webp",
+      "dimensions": [
+        700,
+        438
+      ],
+      "format": "WEBP",
+      "sha256": "ce0f58a5351c71c98d7a7e655fa10f2f4d371c5067bf9b3551249a2bdf026ae7",
+      "bytes": 90748,
+      "caption": "Đồng bào Kinh · Hình 2.1 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Cơ Tu",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Cộng đồng"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/co-tu-costumes.webp",
+      "dimensions": [
+        1146,
+        1440
+      ],
+      "format": "WEBP",
+      "sha256": "aac01d5b91cddeef63da05540fbf05e82292757abd920e0d7c4e60a0de06a8b1",
+      "bytes": 291214,
+      "caption": "Bên phải: trang phục Cơ Tu, Quảng Nam (1980); bên trái: Ê Đê, Đắk Lắk (1970). Ảnh chụp tại Bảo tàng Phụ nữ Việt Nam, Hà Nội; không phải ảnh sinh hoạt hiện nay ở Đà Nẵng.",
+      "author": "Daderot",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costumes%2C_%28left%29_E_De%2C_Dac_Lac%2C_1970%2C_handmade_cotton_%26_natural_dyes%2C_%28right%29_Co-tu%2C_Quang_Nam%2C_1980%2C_handmade_cotton%2C_indigo%2C_beads_strung_on_weft_-_Vietnamese_Women%27s_Museum_-_Hanoi%2C_Vietnam_-_DSC04067.JPG",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Co",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Cộng đồng"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image3.webp",
+      "dimensions": [
+        875,
+        656
+      ],
+      "format": "WEBP",
+      "sha256": "c879017e446130b6107da846947c6d8e0cef5ba4b25772a997068622c66c846e",
+      "bytes": 136012,
+      "caption": "Đồng bào Co · Hình 2.3 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Giẻ Triêng",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Cộng đồng"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image4.webp",
+      "dimensions": [
+        880,
+        584
+      ],
+      "format": "WEBP",
+      "sha256": "7d5b104a52bb099b4ccbbe7fa7ba70dda5b5b09de4c0b366db681f70d33e55d8",
+      "bytes": 235756,
+      "caption": "Đồng bào Giẻ Triêng · Hình 2.4 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Xơ Đăng",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Cộng đồng"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image5.webp",
+      "dimensions": [
+        600,
+        380
+      ],
+      "format": "WEBP",
+      "sha256": "16db94cb4f84d8a877adbf10fab2cff1311028823cc1b7c29cb4080d6f4d3f7f",
+      "bytes": 76506,
+      "caption": "Đồng bào Xơ Đăng · Hình 2.5 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Hoa",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Cộng đồng"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image6.webp",
+      "dimensions": [
+        762,
+        680
+      ],
+      "format": "WEBP",
+      "sha256": "5a6f5c4fade836f2277d7a80ba43b8ee86770d65039f07d32c6de700bdf4e452",
+      "bytes": 84610,
+      "caption": "Đồng bào Hoa · Hình 2.6 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Múa Tung tung – da dá",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Nét văn hóa"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image9.webp",
+      "dimensions": [
+        880,
+        662
+      ],
+      "format": "WEBP",
+      "sha256": "9a05afb291e0478408bea9778de199276cc2aaa7dd432de050141e495a6826fb",
+      "bytes": 119818,
+      "caption": "Múa Tung tung – da dá · Hình 2.7 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Cây nêu của người Co",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Nét văn hóa"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/co-cay-neu.webp",
+      "dimensions": [
+        960,
+        1440
+      ],
+      "format": "WEBP",
+      "sha256": "de306c123ee9094b26c87f4623927f9e162eb8780b5422c906b432fb68440c05",
+      "bytes": 168278,
+      "caption": "Nghệ thuật trang trí cây nêu của người Co ở Bắc Trà My",
+      "author": "Lê Trọng Khang / Báo Đà Nẵng",
+      "sourceUrl": "https://baodanang.vn/nghe-thuat-tao-hinh-tren-cot-le-cua-nguoi-co-3305716.html",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Dệt thổ cẩm",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Nét văn hóa"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image12.webp",
+      "dimensions": [
+        876,
+        672
+      ],
+      "format": "WEBP",
+      "sha256": "1180bc57824cc0315b7a8f15d588a5a75d300d74315ddbb48f0bd214e0d90a5a",
+      "bytes": 123884,
+      "caption": "Dệt thổ cẩm của đồng bào Cơ Tu · Hình 2.10 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Trống",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Nét văn hóa"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image11.webp",
+      "dimensions": [
+        880,
+        662
+      ],
+      "format": "WEBP",
+      "sha256": "666cc6ad00b9c46166664189ca9166b0bca6bbcf6e322d6b9d997566a057d113",
+      "bytes": 93348,
+      "caption": "Trống và chiêng trong lễ hội của người Cơ Tu · Hình 2.9 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Chiêng",
+      "uses": [
+        {
+          "station": "g3-station-3",
+          "group": "Nét văn hóa"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/3-src1_image11.webp",
+      "dimensions": [
+        880,
+        662
+      ],
+      "format": "WEBP",
+      "sha256": "666cc6ad00b9c46166664189ca9166b0bca6bbcf6e322d6b9d997566a057d113",
+      "bytes": 93348,
+      "caption": "Trống và chiêng trong lễ hội của người Cơ Tu · Hình 2.9 · GDĐP Đà Nẵng lớp 3",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Thọ Quang",
+      "uses": [
+        {
+          "station": "g3-station-4",
+          "group": "Làng biển"
+        },
+        {
+          "station": "g3-station-5",
+          "group": "Làng đan thúng"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade3/photos/tho-quang-2024.webp",
+      "dimensions": [
+        1280,
+        854
+      ],
+      "format": "WEBP",
+      "sha256": "8c785f4df8d002137ce46f90553875e723e022dad46795bf3e6aad683425b3d8",
+      "bytes": 338234,
+      "caption": "Bờ biển Thọ Quang, Đà Nẵng, năm 2024 – ảnh bối cảnh thuyền thúng ven biển, không phải ảnh công đoạn đan tại hộ nghề.",
+      "author": "Alexey Komarov (Alexkom000)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-11-30_Da_Nang%2C_Tho_Quang_Beach.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Hà Bình",
+      "uses": [
+        {
+          "station": "g3-station-5",
+          "group": "Làng đan thúng"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Làng Hà Bình có truyền thống đan thuyền thúng, một đồ dùng gắn với nghề đi biển.",
+      "readingTitle": "Báo Thời Đại – Làng thúng chai ven biển ở Quảng Nam với ngón nghề kỳ công",
+      "readingUrl": "https://thoidai.com.vn/lang-thung-chai-ven-bien-o-quang-nam-voi-ngon-nghe-ky-cong-92393.html"
+    },
+    {
+      "name": "Trà Nhiêu",
+      "uses": [
+        {
+          "station": "g3-station-5",
+          "group": "Làng đan thúng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/tra-nhieu-cang-thi-sam-uat-thoi-chua-nguyen-3110188.html"
+    },
+    {
+      "name": "Núi Chúa ở Bà Nà",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Núi và đèo"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/nui-ba-na-3236379.html"
+    },
+    {
+      "name": "Đèo Hải Vân",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Núi và đèo"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/deo-hai-van.webp",
+      "dimensions": [
+        681,
+        1024
+      ],
+      "format": "WEBP",
+      "sha256": "e92ae145398d349b8b052f8c02b634ec145c31e08cc514a3322db7f78dbdf90c",
+      "bytes": 287144,
+      "caption": "Đoạn đường đèo Hải Vân, 20/02/2007; ảnh tư liệu không phản ánh tình trạng giao thông hiện nay.",
+      "author": "terence",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hai_Van_pass.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Ngũ Hành Sơn",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Núi và đèo"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Núi và đèo"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade45/photos/ngu-hanh.webp",
+      "dimensions": [
+        1200,
+        734
+      ],
+      "format": "WEBP",
+      "sha256": "67e5dcc92c557dcbdfe7fee661920a4d549d24cd72eab42f324a97f1f0c0318c",
+      "bytes": 95458,
+      "caption": "Cảnh Ngũ Hành Sơn trong ảnh năm 1992; không phải ảnh cận cảnh ma nhai hay bản đồ hiện hành.",
+      "author": "Bernard Gagnon",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_Mountains%2C_Vietnam.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Huyền Không",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Hang động"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/huyen-khong.jpg",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "JPEG",
+      "sha256": "bb0fbee77b3ba0715dcaba0cdf48cdd9a1851b7623ef6a2282599a7dd148efc2",
+      "bytes": 409962,
+      "caption": "Không gian trong động Huyền Không, Thủy Sơn, Ngũ Hành Sơn (ảnh 01/08/2024).",
+      "author": "Chainwit.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Nang_-_%C3%90%E1%BB%99ng_Huy%E1%BB%81n_Kh%C3%B4ng_(2024)_-_img_07.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "lowResolution": false,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Âm Phủ",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Hang động"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/am-phu.jpg",
+      "dimensions": [
+        960,
+        1280
+      ],
+      "format": "JPEG",
+      "sha256": "605b1e57e0a33b085f4414aa3dd761f354c8cceb457d5cdb42d3c117fedc558d",
+      "bytes": 244277,
+      "caption": "Một pho tượng trong động Âm Phủ, ngọn Thủy Sơn (ảnh 29/07/2018); không phải toàn cảnh hang động.",
+      "author": "Christophe95",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuy_Son_Am_Phu_Cave_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": false,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Linh Nham",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Hang động"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Động Linh Nham thuộc danh thắng Ngũ Hành Sơn và còn lưu giữ những văn bản khắc trên đá gọi là ma nhai.",
+      "readingTitle": "Cổng thông tin du lịch Đà Nẵng – Bia Ma nhai tại Danh thắng Ngũ Hành Sơn",
+      "readingUrl": "https://danangfantasticity.com/bia-ma-nhai-tai-danh-thang-ngu-hanh-son"
+    },
+    {
+      "name": "Hoa Nghiêm",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Hang động"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/kham-pha-son-ky-thuy-tu-o-ngu-hanh-son-3195770.html"
+    },
+    {
+      "name": "Vân Thông",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-3",
+          "group": "Hang động"
+        },
+        {
+          "station": "g5-station-4",
+          "group": "Hang động"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Động Vân Thông là một hang động của Ngũ Hành Sơn có di sản ma nhai. Em hãy nhớ không viết hoặc khắc tên mình lên đá.",
+      "readingTitle": "Cổng thông tin du lịch Đà Nẵng – Bia Ma nhai tại Danh thắng Ngũ Hành Sơn",
+      "readingUrl": "https://danangfantasticity.com/bia-ma-nhai-tai-danh-thang-ngu-hanh-son"
+    },
+    {
+      "name": "Sông Hàn",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Sông quê"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Sông quê"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/song-han.webp",
+      "dimensions": [
+        960,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "53b8232494d6dbbfbfc20acaec5c6943e6dec1e11fe7e5d67848dfed8d121db4",
+      "bytes": 39356,
+      "caption": "Cảnh đô thị Đà Nẵng nhìn từ bên sông Hàn, ảnh tư liệu; không xác nhận hiện trạng.",
+      "author": "Pthhieubilly",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Han_River.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Sông Thu Bồn",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Sông quê"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Sông quê"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/grade5/photos/thu-bon-2018.webp",
+      "dimensions": [
+        1280,
+        950
+      ],
+      "format": "WEBP",
+      "sha256": "b2fd20e013182a08fbf666eea58ec30c9620fd1dbbdbd0fcfdb3001102bbb80c",
+      "bytes": 92872,
+      "caption": "Sông Thu Bồn và các giàn lưới nhìn từ một cây cầu ở vùng Duy Xuyên, ảnh năm 2018. Tên huyện/tỉnh trong hồ sơ gốc thuộc thời điểm chụp; không dùng ảnh xác định độ sâu, chất lượng nước hay an toàn bơi.",
+      "author": "Christophe95",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thu_Bon_River_in_the_Duy_Xuy%C3%AAn_District.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Sông Cu Đê",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Sông quê"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Sông quê"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/tram-tich-cu-de-3091590.html"
+    },
+    {
+      "name": "Sông Cổ Cò",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Sông quê"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Sông quê"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/song-co-co.webp",
+      "dimensions": [
+        960,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "700706bcdb44ece49e26aea8059fb651e09417060bbce9edd0d6c729aff929ab",
+      "bytes": 187698,
+      "caption": "Cầu Cổ Cò bắc qua sông Cổ Cò ở Hòa Hải, 06/05/2025; ảnh cầu và khu vực ven sông.",
+      "author": "Lê Huỳnh Bộ",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_C%E1%BB%95_C%C3%B2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Sông Túy Loan",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Sông quê"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Sông quê"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Ven sông Túy Loan có những làng quê như Thái Lai, nơi người dân gìn giữ nếp nhà và văn hóa truyền thống.",
+      "readingTitle": "Báo Đà Nẵng – Nếp làng trong diện mạo mới",
+      "readingUrl": "https://baodanang.vn/nep-lang-trong-dien-mao-moi-3299585.html"
+    },
+    {
+      "name": "Sông Lỗ Đông",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Sông quê"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Sông quê"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baovinhlong.com.vn/mon-ngon/202111/ruou-can-phu-tuc-ca-uc-lo-dong-3088144/"
+    },
+    {
+      "name": "Sông Vàng",
+      "uses": [
+        {
+          "station": "g4-station-1",
+          "group": "Sông quê"
+        },
+        {
+          "station": "g4-thu-bon-hon-kem",
+          "group": "Sông quê"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Sông Vàng là một nhánh của sông Kôn, thuộc hệ thống sông Vu Gia. Tên Sông Vàng còn được dùng để đặt tên cho một xã.",
+      "readingTitle": "Chuyên trang Công an Đà Nẵng – Bình yên đôi bờ Sông Vàng",
+      "readingUrl": "https://cadn.com.vn/binh-yen-doi-bo-song-vang-post317397.html"
+    },
+    {
+      "name": "Chợ Hàn",
+      "uses": [
+        {
+          "station": "g4-station-3",
+          "group": "Chợ và cảng"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/cho-han.webp",
+      "dimensions": [
+        960,
+        720
+      ],
+      "format": "WEBP",
+      "sha256": "db55a26847f6fb37531b3e4a2976c6a38fe4eff514e39f5ecf017a009596de07",
+      "bytes": 229016,
+      "caption": "Không gian bên trong chợ Hàn, Đà Nẵng, ảnh 03/05/2009.",
+      "author": "Dragfyre",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHan_Market_Da_Nang.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "lowResolution": true,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Chợ Cồn",
+      "uses": [
+        {
+          "station": "g4-station-3",
+          "group": "Chợ và cảng"
+        }
+      ],
+      "state": "local-open-license-record",
+      "src": "/learning/discovery/reviewed/cho-con.webp",
+      "dimensions": [
+        1280,
+        960
+      ],
+      "format": "WEBP",
+      "sha256": "40176490e7ed1287236a993bd58e1c1196fe4c70e57dfaee8ac033801c26d0f4",
+      "bytes": 341740,
+      "caption": "Các quầy hàng trong chợ Cồn, Đà Nẵng, ảnh 29/07/2018.",
+      "author": "Christophe95",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACon_Market_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "lowResolution": false,
+      "revision": "review-2026-12-23"
+    },
+    {
+      "name": "Cảng Tiên Sa",
+      "uses": [
+        {
+          "station": "g4-station-3",
+          "group": "Chợ và cảng"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/images/real-photos/tien-sa-9.webp",
+      "dimensions": [
+        1440,
+        874
+      ],
+      "format": "WEBP",
+      "sha256": "113431cbaab42083cddd3ec7b0521de159e1763cea255597c8360af134c416b0",
+      "bytes": 278646,
+      "caption": "Hoạt động bốc dỡ container tại cảng Tiên Sa",
+      "author": "Cảng Đà Nẵng",
+      "sourceUrl": "https://danangport.com/cau-ben/",
+      "license": "Bản quyền đơn vị xuất bản; hồ sơ chưa ghi giấy phép mở",
+      "licenseUrl": null,
+      "lowResolution": false,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Cảng Chu Lai",
+      "uses": [
+        {
+          "station": "g4-station-3",
+          "group": "Chợ và cảng"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://thangdien.danang.gov.vn/chi-tiet-tin/group/113/nid/4347/don-bay-tu-kinh-te-bien"
+    },
+    {
+      "name": "Trà Linh",
+      "uses": [
+        {
+          "station": "g5-station-5",
+          "group": "Vùng sâm"
+        }
+      ],
+      "state": "local-needs-source-rights-review",
+      "src": "/learning/discovery/5-src4_image7.webp",
+      "dimensions": [
+        731,
+        450
+      ],
+      "format": "WEBP",
+      "sha256": "93166311c0938e00827f0be4387cde9047e2cee28afddbe0d13a17343586074e",
+      "bytes": 92298,
+      "caption": "Khối núi Ngọc Linh tại Trà Linh · Hình 1.5 · GDĐP Đà Nẵng lớp 5",
+      "author": null,
+      "sourceUrl": null,
+      "license": null,
+      "licenseUrl": null,
+      "lowResolution": true,
+      "revision": "existing-asset"
+    },
+    {
+      "name": "Trà Nam",
+      "uses": [
+        {
+          "station": "g5-station-5",
+          "group": "Vùng sâm"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/phat-trien-vung-sam-va-duoc-lieu-quang-nam-huong-den-san-pham-hang-hoa-3025727.html"
+    },
+    {
+      "name": "Trà Tập",
+      "uses": [
+        {
+          "station": "g5-station-5",
+          "group": "Vùng sâm"
+        }
+      ],
+      "state": "reading-link-no-photo",
+      "readingUrl": "https://baodanang.vn/khao-sat-doi-song-dong-bao-dan-toc-thieu-so-tai-xa-tra-tap-3300492.html"
+    },
+    {
+      "name": "Tu Mơ Rông",
+      "uses": [
+        {
+          "station": "g5-station-5",
+          "group": "Vùng sâm"
+        }
+      ],
+      "state": "reading-card-no-photo",
+      "readingSummary": "Tu Mơ Rông là vùng trồng sâm Ngọc Linh ở phía Kon Tum trước đây, dùng để liên hệ mở rộng với vùng sâm Đà Nẵng; không phải địa danh thuộc thành phố Đà Nẵng.",
+      "readingTitle": "Báo Điện tử Chính phủ – Mở rộng khu vực địa lý cho sâm củ Ngọc Linh",
+      "readingUrl": "https://baochinhphu.vn/mo-rong-khu-vuc-dia-ly-cho-sam-cu-ngoc-linh-102242808.htm"
+    }
+  ]
+}

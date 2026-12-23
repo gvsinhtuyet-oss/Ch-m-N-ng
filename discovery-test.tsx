@@ -4,7 +4,8 @@ import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {ALL_25_STATIONS as stations} from './src/data/allStations';
 import {themes, connections, discoveryAnswer, norm} from './src/components/station/discovery';
-import {DiscoveryPanel, QuestionCard, moveIndex} from './src/components/station/SeaExtra';
+import {shelves} from './src/components/station/quickNames';
+import {DiscoveryPanel, QuestionCard, moveIndex, discoveryTabs, relatedGroupIndexes, firstDiscoveryGroup} from './src/components/station/SeaExtra';
 import {childSafetyResponse} from './src/services/DanangAssistantRetrievalService';
 import {maskStudentPrivateQuestion} from './src/components/common/DanangAssistantChat';
 assert.equal(stations.length,25);
@@ -22,8 +23,12 @@ for(const {id} of stations) {
  assert.equal(new Set(cards.map(c=>c.ref)).size,3);
  for(const c of cards) assert.ok(c.image && existsSync('public'+c.image) && c.label && c.keyFactVi && !c.ref.startsWith(id+':'),c.ref);
  const html=renderToStaticMarkup(<DiscoveryPanel id={id} close={()=>{}}/>);
- assert.equal(html.split('class="cdn-tile"').length-1,4,id);
- assert.ok(html.includes('Vì sao nhỉ?') && html.includes('Em kể nhé!') && html.includes('Em có biết?'),id);
+ assert.deepEqual(discoveryTabs.map(t=>t.label),['Quan sát','Tìm hiểu','Vận dụng']);
+ assert.ok(html.includes('aria-label="Các mục học liệu"') && html.includes('Quan sát') && html.includes('Tìm hiểu') && html.includes('Vận dụng'),id);
+ assert.ok(!html.includes('discovery-menu.webp')&&!html.includes('cdn-tile'),id);
+ const primary=firstDiscoveryGroup(id);
+ assert.ok(primary>=0&&primary<shelves[id].length&&!relatedGroupIndexes[id]?.includes(primary),id);
+ for(const index of relatedGroupIndexes[id]||[])assert.ok(index>=0&&index<shelves[id].length,id);
 }
 console.log('25 station panels, 50 prompts, 25 tasks, 75 linked facts passed');
 import {questionsFor,sourceLabel,sources} from './src/components/station/knowledge';
